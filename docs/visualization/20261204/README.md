@@ -11,7 +11,8 @@ cd /home/data2/XintongHu/SBA-Net
 git fetch personal analysis/s-eor-baseline-visualization-20261204
 git show FETCH_HEAD:tools/diagnostics/visualize_baseline.py > /tmp/visualize_sbanet_baseline.py
 PY=/home/data2/XintongHu/GeleNet/envs/sbanet_repro/bin/python
-"$PY" /tmp/visualize_sbanet_baseline.py --repo /home/data2/XintongHu/SBA-Net
+"$PY" /tmp/visualize_sbanet_baseline.py --repo /home/data2/XintongHu/SBA-Net \
+  --out /home/data2/XintongHu/SBA-Net/results/baseline_visualization_20261204_gtfix
 ```
 
 使用已有训练环境中的 Python，仅需 NumPy 和 Pillow，不需要 GPU。如果这个解释器路径已迁移，换成当前 `sbanet_repro` 环境的 Python。脚本会即时显示四个阶段及每 50 张的进度。
@@ -24,7 +25,7 @@ datasets/SBA-Net_S-EOR/inspection_extracted_v1/S-EOR/test/gt/
 results/sbanet_s_eor_normfix_tf030_20261203_061450/train_20261203_065536_retry/evaluation_test600_20261203/predictions/
 ```
 
-若默认数据目录不存在，会检查项目 `datasets/` 下几种常见迁移位置；只有唯一匹配时才使用并打印实际路径，多份匹配会停止。支持 `--images`、`--gt`、`--preds` 显式指定目录。要求三者 ID 集合相同且均为 600 张；重复 ID、尺寸不符或非二值 GT 会报错。不会自动缩放掩盖对齐问题。
+若默认数据目录不存在，会检查项目 `datasets/` 下几种常见迁移位置；只有唯一匹配时才使用并打印实际路径，多份匹配会停止。支持 `--images`、`--gt`、`--preds` 显式指定目录。要求三者 ID 集合相同且均为 600 张；重复 ID、尺寸不符或非灰度预测会报错。不会自动缩放掩盖对齐问题。
 
 输出到 `results/baseline_visualization_20261204/`，已存在时拒绝覆盖；可用 `--out` 指定新目录。生成：
 
@@ -38,6 +39,10 @@ results/sbanet_s_eor_normfix_tf030_20261203_061450/train_20261203_065536_retry/e
 六联图依次为原图、GT、保存的预测灰度图、0.5 阈值二值预测、错误图、原图上的错误叠加。错误图绿色为 TP，红色为 FP，蓝色为 FN，黑色为 TN。
 
 ## 保持显示与评价口径清楚
+
+GT 读取严格沿用用户在 2026-12-03 实际执行的正式评价代码：`np.asarray(im.convert("L"))`，随后 `g > 127` 二值化。RGB 通道不要求相同，调色板、灰度和 1-bit 文件也经同一转换；不使用任一通道非零、RGB 最大值或调色板索引判断前景。原 GT 文件不作修改。CSV 记录 GT 原始模式、转换后最小/最大值和中间灰度像素数，manifest 记录转换规则与模式计数。
+
+先前版本要求 GT 已是二值灰度，导致真实 `0006` RGB GT 被拒绝。此为可视化工具兼容修复，不改变原正式评价或训练结果。上面的重跑命令显式使用 `_gtfix` 输出目录，保留此前未完成目录。
 
 灰度预测用保存值除以 255，不做逐图 min-max 拉伸。预测显示范围统一为 0–255；不依据每张图的最佳阈值展示二值结果。此处 MAE、IoU、precision、recall 只作为诊断和筛选依据，不能替代原先已经归档的正式 S/F/E/Weighted-F 指标。
 

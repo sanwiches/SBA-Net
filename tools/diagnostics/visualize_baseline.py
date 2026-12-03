@@ -10,6 +10,7 @@ import random
 import sys
 import zipfile
 from datetime import datetime, timezone
+from collections import Counter
 
 try:
     import numpy as np
@@ -45,19 +46,19 @@ def load_sample(paths):
     if len({im.size for im in images.values()}) != 1:
         raise ValueError("图像/GT/预测尺寸不同，不做静默缩放: " + str({k: im.size for k, im in images.items()}))
     rgb = np.array(images["image"].convert("RGB"))
-    arrays = {}
-    for k in ("gt", "prediction"):
-        a = np.asarray(images[k])
-        if a.ndim == 3 and a.shape[2] in (3, 4) and np.all(a[..., 0] == a[..., 1]) and np.all(a[..., 0] == a[..., 2]):
-            a = a[..., 0]
-        if a.ndim != 2 or a.dtype != np.uint8:
-            raise ValueError(k + " 必须是 8 位灰度图（可接受三个相同通道），实际: " + str(a.shape) + " " + str(a.dtype))
-        arrays[k] = a
-    values = set(int(v) for v in np.unique(arrays["gt"]))
-    if len(values) > 2 or not values.issubset({0, 1, 255}):
-        raise ValueError("GT 不是预期的二值标注，像素值: " + str(sorted(values)))
+    # Match the evaluator actually run on 2026-12-03: Pillow L, then >127.
+    # RGB channels need not match; palette indices are not class labels here.
+    gt_gray = np.asarray(images["gt"].convert("L"))
+    pred = np.asarray(images["prediction"])
+    if pred.ndim == 3 and pred.shape[2] in (3, 4) and np.all(pred[..., 0] == pred[..., 1]) and np.all(pred[..., 0] == pred[..., 2]):
+        pred = pred[..., 0]
+    if pred.ndim != 2 or pred.dtype != np.uint8:
+        raise ValueError("prediction 必须是 8 位灰度图（可接受三个相同通道），实际: " + str(pred.shape) + " " + str(pred.dtype))
     hashes = {k + "_sha256": hashlib.sha256(b).hexdigest() for k, b in payload.items()}
-    return rgb, arrays["gt"] > 0, arrays["prediction"], hashes
+    hashes.update(gt_source_mode=images["gt"].mode,
+                  gt_gray_min=int(gt_gray.min()), gt_gray_max=int(gt_gray.max()),
+                  gt_intermediate_pixels=int(np.count_nonzero((gt_gray > 0) & (gt_gray < 255))))
+    return rgb, gt_gray > 127, pred, hashes
 
 
 def measure(gt, pred_u8, threshold):
@@ -184,6 +185,7 @@ def main():
     args = p.parse_args()
     threshold = .5
     say("[1/4] 检查 600 张测试输入。仅读取已保存预测，不使用 GPU。")
+    say("GT 读取与正式评价一致: Pillow convert('L')，再按灰度 >127 二值化。")
     repo = args.repo.resolve()
     data = repo / "datasets/SBA-Net_S-EOR/inspection_extracted_v1/S-EOR"
     if not args.images and not args.gt and not (data / "test/image").is_dir():
@@ -212,7 +214,7 @@ def main():
     out.mkdir(parents=True)
     (out / "candidate_panels").mkdir()
     rows = []
-    say("[2/4] 逐图检查尺寸、GT 语义，并计算固定阈值诊断统计。")
+    say("[2/4] 逐图检查尺寸、转换 GT，并计算固定阈值诊断统计。")
     for i, sid in enumerate(ids, 1):
         paths = {k: v[sid] for k, v in maps.items()}
         try:
@@ -237,6 +239,8 @@ def main():
                 "reported_training_run": RUN, "images_dir": str(image_dir), "gt_dir": str(gt_dir),
                 "predictions_dir": str(pred_dir), "count": len(rows), "threshold": threshold, "seed": args.seed,
                 "prediction_policy": "8-bit saved grayscale divided by 255; no per-image min-max normalization; no resizing",
+                "gt_policy": "Pillow Image.convert('L'), then gray >127; matches the user's executed 2026-12-03 evaluator",
+                "gt_source_mode_counts": dict(Counter(r["gt_source_mode"] for r in rows)),
                 "metric_scope": "Diagnostic MAE/IoU/precision/recall only; does not recalculate official S/F/E/weighted-F metrics",
                 "candidate_policy": "4 high-IoU, 4 middle-IoU, up to 4 high-FN, up to 4 high-FP, up to 4 small-target, up to 4 empty-GT, 6 random; deduplicated",
                 "random_overview_ids": random_ids, "candidate_ids": list(chosen),
@@ -245,6 +249,7 @@ def main():
     notes = """先查看 overview_random12.jpg，再查看 overview_candidates.jpg。
 候选六联图位于 candidate_panels/。红色=背景误报，蓝色=前景漏检，绿色=正确前景，错误图黑色=正确背景。
 预测始终采用保存灰度的 0..255 范围，不逐图拉伸；二值阈值固定为 0.5。
+GT 按实际正式评价代码读取：Pillow 转 L 灰度，再按 >127 二值化；兼容通道不完全相同的 RGB 和调色板文件，不修改原 GT。
 per_image_diagnostics.csv 的 MAE 为保存值/255 下的诊断统计，不冒充原正式评价协议结果。
 若 GT 和预测均为空，IoU 留空；GT 为空时 recall 留空，不人为填成满分。
 candidate_samples.csv 只是自动候选；小目标比例 <=1%，细长目标、断裂和复杂背景须人工看图确认。
