@@ -1,0 +1,58 @@
+# S-EOR 基线可视化与案例分析
+
+固定基线为 [`ef0a107`](https://github.com/sanwiches/SBA-Net/commit/ef0a10717683a2781c04c575b3ef1fd894b10829)，训练 run 为 `sbanet_s_eor_normfix_tf030_20261203_061450/train_20261203_065536_retry`。本分支用于追加诊断工具及后续案例分析，已运行的源码保持基线内容。
+
+## 先生成可视化
+
+在 Linux 服务器执行以下命令即可取得工具；不用切换当前分支或处理现有未提交代码：
+
+```bash
+cd /home/data2/XintongHu/SBA-Net
+git fetch personal analysis/s-eor-baseline-visualization-20261204
+git show FETCH_HEAD:tools/diagnostics/visualize_baseline.py > /tmp/visualize_sbanet_baseline.py
+PY=/home/data2/XintongHu/GeleNet/envs/sbanet_repro/bin/python
+"$PY" /tmp/visualize_sbanet_baseline.py --repo /home/data2/XintongHu/SBA-Net
+```
+
+使用已有训练环境中的 Python，仅需 NumPy 和 Pillow，不需要 GPU。如果这个解释器路径已迁移，换成当前 `sbanet_repro` 环境的 Python。脚本会即时显示四个阶段及每 50 张的进度。
+
+默认读取：
+
+```text
+datasets/SBA-Net_S-EOR/inspection_extracted_v1/S-EOR/test/image/
+datasets/SBA-Net_S-EOR/inspection_extracted_v1/S-EOR/test/gt/
+results/sbanet_s_eor_normfix_tf030_20261203_061450/train_20261203_065536_retry/evaluation_test600_20261203/predictions/
+```
+
+若默认数据目录不存在，会检查项目 `datasets/` 下几种常见迁移位置；只有唯一匹配时才使用并打印实际路径，多份匹配会停止。支持 `--images`、`--gt`、`--preds` 显式指定目录。要求三者 ID 集合相同且均为 600 张；重复 ID、尺寸不符或非二值 GT 会报错。不会自动缩放掩盖对齐问题。
+
+输出到 `results/baseline_visualization_20261204/`，已存在时拒绝覆盖；可用 `--out` 指定新目录。生成：
+
+- `overview_random12.jpg`：固定随机种子选取 12 张，先观察整体表现。
+- `overview_candidates.jpg` 和 `candidate_panels/`：自动候选及其六联图。
+- `per_image_diagnostics.csv`：全部 600 张的诊断统计和输入文件 SHA256。
+- `candidate_samples.csv`：候选 ID、筛选理由和待填写的人工分析字段。
+- `manifest.json`：基线提交、运行目录、路径、阈值、随机种子及分析范围。
+- `review_packet.zip`：两张总览、两个 CSV、manifest 和阅读说明，适合先传回对话讨论。
+
+六联图依次为原图、GT、保存的预测灰度图、0.5 阈值二值预测、错误图、原图上的错误叠加。错误图绿色为 TP，红色为 FP，蓝色为 FN，黑色为 TN。
+
+## 保持显示与评价口径清楚
+
+灰度预测用保存值除以 255，不做逐图 min-max 拉伸。预测显示范围统一为 0–255；不依据每张图的最佳阈值展示二值结果。此处 MAE、IoU、precision、recall 只作为诊断和筛选依据，不能替代原先已经归档的正式 S/F/E/Weighted-F 指标。
+
+不直接用 GT 为空的样本充当高 IoU 成功案例。两者均为空时 IoU 留空；GT 为空时 recall 留空。小目标候选定义为 GT 前景占比不超过 1%；这一阈值是预先选定的筛选规则，不是类别标签。
+
+## 人工选择约 12–20 个代表案例
+
+先看固定随机样本，再看高 IoU、中间 IoU、漏检、误报、小目标和空 GT 候选。保留有代表性的成功、一般和失败案例；细长目标断裂、边界偏移、相邻目标粘连及背景干扰需要人工看图确认，自动排序不能给出这些结论。
+
+逐例记录：样本 ID、自动筛选原因、人工场景类别、可直接观察的现象、对应诊断统计，以及需要进一步验证的解释。将“画面中观察到什么”与“可能为什么”分开。单个案例不证明全测试集存在同样问题，也不证明 NAMLab 一定能改善结果。
+
+旧目录 `train_20261203_065038/visualization/` 中的 CAM/伪边界拼图属于训练预处理材料，不作为完成 80 轮后的测试显著性预测。
+
+## 后续同步至 GitHub 的内容
+
+在本目录追加 `representative_samples.csv`、`analysis.md` 和少量 `figures/`，并保存诊断脚本与 manifest。每张图对应明确 ID、固定基线、保存预测来源及筛选理由。可将固定随机总览一并保留以展示选图背景；完整 600 张预测和大权重留在服务器。
+
+当前提交只准备工具和分析规范，未访问服务器上的真实 600 张预测，也未形成真实案例结论。收到总览、CSV 和需要细看的面板后，再完成代表案例与分析提交，并核验远端提交。
