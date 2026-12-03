@@ -1,5 +1,7 @@
 # S-EOR 基线可视化与案例分析
 
+已收到真实 600 张诊断包并完成总览级审阅：[分析报告](analysis.md)、[18 个初选案例](representative_samples.csv)、[18 张对照总览](figures/selected18_overview.jpg)。原始 PNG 和六联大图尚待补充；边界细节结论保持待核验状态。
+
 固定基线为 [`ef0a107`](https://github.com/sanwiches/SBA-Net/commit/ef0a10717683a2781c04c575b3ef1fd894b10829)，训练 run 为 `sbanet_s_eor_normfix_tf030_20261203_061450/train_20261203_065536_retry`。本分支用于追加诊断工具及后续案例分析，已运行的源码保持基线内容。
 
 ## 先生成可视化
@@ -60,4 +62,14 @@ GT 读取严格沿用用户在 2026-12-03 实际执行的正式评价代码：`n
 
 在本目录追加 `representative_samples.csv`、`analysis.md` 和少量 `figures/`，并保存诊断脚本与 manifest。每张图对应明确 ID、固定基线、保存预测来源及筛选理由。可将固定随机总览一并保留以展示选图背景；完整 600 张预测和大权重留在服务器。
 
-当前提交只准备工具和分析规范，未访问服务器上的真实 600 张预测，也未形成真实案例结论。收到总览、CSV 和需要细看的面板后，再完成代表案例与分析提交，并核验远端提交。
+真实诊断数据及总览级分析现已归档。继续补充详细材料时，可执行：
+
+```bash
+cd /home/data2/XintongHu/SBA-Net &&
+git fetch personal analysis/s-eor-baseline-visualization-20261204 &&
+git show FETCH_HEAD:tools/diagnostics/visualize_baseline.py > /tmp/visualize_sbanet_baseline.py &&
+git show FETCH_HEAD:tools/diagnostics/export_baseline_review_details.py > /tmp/export_baseline_review_details.py &&
+/home/data2/XintongHu/GeleNet/envs/sbanet_repro/bin/python /tmp/export_baseline_review_details.py
+```
+
+导出 `results/baseline_visualization_20261204_gtfix/detail_review_packet.zip`。它包含 18 个初选案例及另外五张高 MAE 样本的原图、原 GT、原预测和六联图；每个原始文件先与旧 CSV 的 SHA256 核对，输入变化会停止。完成后上传该 ZIP，可继续原分辨率复核。

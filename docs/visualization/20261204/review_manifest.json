@@ -1,0 +1,95 @@
+{
+  "review_date": "2026-12-04",
+  "baseline_commit": "ef0a10717683a2781c04c575b3ef1fd894b10829",
+  "input_packet_sha256": "f56eb57372b76133e56c12d4888394c68affea8e9d61140d6cf1e4bea4a04637",
+  "input_packet_bytes": 582795,
+  "selected_case_ids": [
+    "1927",
+    "0387",
+    "1856",
+    "1771",
+    "1012",
+    "0947",
+    "0825",
+    "1919",
+    "0249",
+    "0738",
+    "0820",
+    "1039",
+    "0015",
+    "0388",
+    "1935",
+    "0739",
+    "1863",
+    "0434"
+  ],
+  "selected_count": 18,
+  "evidence_resolution": "Only supplied JPEG overview cells and exact diagnostic CSV; no original PNG or six-panel files were supplied.",
+  "image_derivation": "Source overviews copied unchanged; montages crop 480x166 cells without resizing. New JPEG encoding is for presentation only.",
+  "metric_policy": "Statistics copied from saved-prediction diagnostics, threshold 0.5; not official normalized SOD metrics.",
+  "additional_high_mae_followup": [
+    "0054",
+    "1973",
+    "0192",
+    "0061",
+    "0060"
+  ],
+  "not_confirmed_tiny_annotation": {
+    "id": "1000",
+    "gt_pixels": 6
+  },
+  "artifacts": {
+    "data/candidate_samples.csv": {
+      "sha256": "1e28a988ecf91abcde76a80847140e383e24033e239b4d90feca25176193e180",
+      "bytes": 11227
+    },
+    "data/diagnostic_summary.json": {
+      "sha256": "c3cc35511edda7be4afc188828034ba84e89a85921918f39323847e660dba3e2",
+      "bytes": 8964
+    },
+    "data/manifest.json": {
+      "sha256": "1b6558a8d9aaff0ccd57872cf64ed6625b5a434d70d99b0344b155d1e3e22f20",
+      "bytes": 1877
+    },
+    "data/per_image_diagnostics.csv": {
+      "sha256": "bbac13709ec5290abe4dba90d71254d2c41d478482bdc35f309c4d9f1bfb3481",
+      "bytes": 229395
+    },
+    "figures/A_success.jpg": {
+      "sha256": "9d5712f9a18a06822ac8932f273efa874b3e21576bfd40bc8a442a3951de76c5",
+      "bytes": 78010
+    },
+    "figures/B_typical.jpg": {
+      "sha256": "e15909fe1a155da1a6376634b853874f10618c3c52f857ea587bcd6ebe0008e2",
+      "bytes": 75901
+    },
+    "figures/C_missed.jpg": {
+      "sha256": "1a936b75f27195aedc2f42884705a64ae9c170aed5f7a8c600dc0ef784807620",
+      "bytes": 74376
+    },
+    "figures/D_expansion.jpg": {
+      "sha256": "d567e28414fdd339c12fb53896f29e073a9151db4a4d8ad09caa96c4c9a84522",
+      "bytes": 92485
+    },
+    "figures/E_controls.jpg": {
+      "sha256": "e3aa20c637110536841d4413a8761e9cbb1b56498034cc00e1007de8dbbb456f",
+      "bytes": 39583
+    },
+    "figures/overview_candidates.jpg": {
+      "sha256": "8e9c967a55fdaca4b7dc933e1346399e4c5cfdfbde4590ebcee235e174dc7baf",
+      "bytes": 380300
+    },
+    "figures/overview_random12.jpg": {
+      "sha256": "7aa1c49e9ed84a8e167aec67c67bf08e427193def92e46521e2f361e9e670fc0",
+      "bytes": 170986
+    },
+    "figures/selected18_overview.jpg": {
+      "sha256": "3ed18965ed248601d6e064db691ae49eefe118c9b76f9734bffbc54f5bcaad31",
+      "bytes": 315258
+    },
+    "representative_samples.csv": {
+      "sha256": "893e8e25490521038013c66cb73f105713d4c1e144563903bb1229310e416993",
+      "bytes": 12055
+    }
+  }
+}
