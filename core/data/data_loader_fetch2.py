@@ -32,16 +32,66 @@ np.random.seed(cfg.CUDNN.SEED)
 logger = set_logger()
 
 
-def _make_dataset(im_dir, scr_dir):
-    imgs_image = []
-    imgs_scr = []
 
-    for f in os.listdir(im_dir):
-        if f.endswith(cfg.DATASET.FORMAT_TRAIN_SET):
-            imgs_image.append(os.path.join(im_dir, f))
-    for f in os.listdir(scr_dir):
-        if f.endswith(cfg.DATASET.FORMAT_MASK):
-            imgs_scr.append(os.path.join(scr_dir, f))
+def _make_dataset(im_dir, scr_dir):
+    # 建立文件名到完整路径的映射
+    def build_file_map(directory, suffix):
+        file_map = {}
+
+        for filename in os.listdir(directory):
+            if filename.endswith(suffix):
+                stem = os.path.splitext(filename)[0]
+
+                if stem in file_map:
+                    raise RuntimeError(
+                        "重复文件ID: {}".format(stem)
+                    )
+
+                file_map[stem] = os.path.join(
+                    directory, filename
+                )
+
+        return file_map
+
+    image_map = build_file_map(
+        im_dir, cfg.DATASET.FORMAT_TRAIN_SET
+    )
+
+    scr_map = build_file_map(
+        scr_dir, cfg.DATASET.FORMAT_MASK
+    )
+
+    # train.txt 位于 train 目录的上一级
+    data_root = os.path.dirname(os.path.dirname(im_dir))
+    train_txt = os.path.join(data_root, "train.txt")
+
+    if os.path.isfile(train_txt):
+        with open(train_txt, "r") as f:
+            ids = [
+                os.path.splitext(os.path.basename(line.strip()))[0]
+                for line in f if line.strip()
+            ]
+    else:
+        ids = sorted(image_map.keys())
+
+    if len(ids) != len(set(ids)):
+        raise RuntimeError("train.txt 中存在重复ID")
+
+    expected = set(ids)
+
+    if set(image_map) != expected:
+        raise RuntimeError(
+            "Image文件与train.txt不一致，缺失或多余文件存在"
+        )
+
+    if set(scr_map) != expected:
+        raise RuntimeError(
+            "Scribble文件与train.txt不一致，缺失或多余文件存在"
+        )
+
+    # 严格按照 train.txt 顺序组织
+    imgs_image = [image_map[sid] for sid in ids]
+    imgs_scr = [scr_map[sid] for sid in ids]
 
     return imgs_image, imgs_scr
 
@@ -143,10 +193,7 @@ class MyTestDataSet(Dataset):
 
         image, gt = self.transform(image, gt)
 
-        name = self.im_list[index].split('\\')[-1]
-        if name.endswith('.jpg'):
-            name = name.split('.jpg')[0] + '.png'
-
+        name = os.path.splitext(os.path.basename(self.im_list[index]))[0] + '.png'
         return image, gt, (H, W), name, im_path
 
     def __len__(self):
@@ -185,8 +232,16 @@ class MyTrainCamDataSet(Dataset):
         )
 
         self.im_list, _ = _make_dataset(im_dir=im_dir, scr_dir=scr_dir)
-        self.label_list = _load_image_label_list_from_npy(dataset_dir + r'\cls_labels.npy')
+        label_path = os.path.join(dataset_dir, "cls_labels.npy")
 
+        self.label_list = _load_image_label_list_from_npy(label_path)
+
+        if len(self.im_list) != len(self.label_list):
+            raise RuntimeError(
+                "图片数量与类别标签数量不一致: {} vs {}".format(
+                    len(self.im_list), len(self.label_list)
+                )
+            )
     def __getitem__(self, index):
         # load image
         im_filepath = self.im_list[index]
@@ -198,10 +253,8 @@ class MyTrainCamDataSet(Dataset):
 
         img = self.im_transform(img)
 
-        name = self.im_list[index].split('\\')[-1]
-        if name.endswith('.jpg'):
-            name = name.split('.jpg')[0]
-
+        name = os.path.splitext(
+    os.path.basename(self.im_list[index]))[0]
         label = torch.from_numpy(self.label_list[index])
 
         return name, img, label
@@ -238,6 +291,14 @@ class MyMakeCamDataSet(Dataset):
 
         self.im_list, _ = _make_dataset(im_dir=im_dir, scr_dir=scr_dir)
 
+        label_path = os.path.join(dataset_dir, "cls_labels.npy")
+        self.label_list = _load_image_label_list_from_npy(label_path)
+
+        if self.label_list.shape != (len(self.im_list), 17):
+            raise RuntimeError(
+                "CAM图片与17类标签数量或维度不一致"
+            )
+
     def __getitem__(self, index):
         # load image
         im_filepath = self.im_list[index]
@@ -259,11 +320,9 @@ class MyMakeCamDataSet(Dataset):
         if len(self.scales) == 1:
             ms_img_list = ms_img_list[0]
 
-        name = self.im_list[index].split('\\')[-1]
-        if name.endswith('.jpg'):
-            name = name.split('.jpg')[0]
-
-        label = torch.ones(1)
+        name = os.path.splitext(
+    os.path.basename(self.im_list[index]))[0]
+        label = torch.from_numpy(self.label_list[index])
 
         return name, ms_img_list, (img.shape[0], img.shape[1]), label
 
@@ -299,10 +358,8 @@ class MyMakeBoundaryLabelDataSet(Dataset):
 
         img = np.asarray(imageio.imread(im_filepath))
 
-        name = self.im_list[index].split('\\')[-1]
-        if name.endswith('.jpg'):
-            name = name.split('.jpg')[0]
-
+        name = os.path.splitext(
+    os.path.basename(self.im_list[index]))[0]
         return name, img
 
     def __len__(self):

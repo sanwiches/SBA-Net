@@ -59,18 +59,21 @@ class Trainer:
         for itr, (images, masks, gts, edges, grays) in enumerate(self.train_loader):
 
             images, masks, gts, edges, grays = images.cuda().float(), masks.cuda(), gts.cuda(), edges.cuda(
-                non_blocking=True).squeeze(), grays.cuda()
+                non_blocking=True).squeeze(1), grays.cuda()
 
             # forward
             self.optimizer.zero_grad()
 
             img_size = images.size(2) * images.size(3) * images.size(0)
-            ratio = img_size / torch.sum(masks)  # ratio约15.6
+            valid_pixel_count = torch.sum(masks).clamp_min(1.0)
+            ratio = img_size / valid_pixel_count
 
             boundary_map, sal_map = self.model(images)
 
             #  Boundary loss
-            boundary_map = boundary_map.squeeze().clamp(min=1e-4, max=1 - 1e-4)
+            boundary_map = torch.sigmoid(boundary_map).squeeze(1).clamp(
+                min=1e-4, max=1 - 1e-4
+            )
             mask_bg_ground = (edges == 0).type(torch.float32)
             mask_fg_ground = (edges == 50).type(torch.float32)
             mask_boundary = ((edges == 100) | (edges == 150)).type(torch.float32)
@@ -109,7 +112,7 @@ class Trainer:
             if cfg.TRAIN.LR_SCHEDULE.upper() == 'poly'.upper():
                 self.lr_scheduler.step()
 
-            batch_log = acc.cal_mini_batch_acc(pred=sal_ref_prob, target=gts, loss=loss.item())
+            batch_log = acc.cal_mini_batch_acc(pred=sal_map, target=gts, loss=loss.item())
             batch_log = "Training epochs:{}/{}, steps:{}/{}, {}".format(self.current_epoch, cfg.TRAIN.EPOCHS, itr + 1,
                                                                         self.train_dt_size, batch_log)
             logger.debug(batch_log)

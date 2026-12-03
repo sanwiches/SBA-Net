@@ -20,7 +20,8 @@ class Normalize(object):
         self.std  = std
 
     def __call__(self, image, scribble):
-        image = (image - self.mean)/self.std
+        image = np.asarray(image, dtype=np.float32) / np.float32(255.0)
+        image = (image - self.mean) / self.std
         # scribble /= 255
         return image, scribble
 

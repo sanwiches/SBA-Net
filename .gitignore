@@ -1,0 +1,34 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# 本地配置与密钥
+.env
+.env.*
+!.env.example
+
+# 临时文件和备份文件
+*.bak
+*.bak_*
+*.before_*
+*.pre_fix_*
+*.orig
+*.tmp
+*.swp
+*~
+
+# 数据集与完整实验产物
+/datasets/
+/results/
+
+# 系统文件
+.DS_Store
+Thumbs.db

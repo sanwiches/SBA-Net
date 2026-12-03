@@ -1,0 +1,26 @@
+{
+  "reported_run": "sbanet_s_eor_normfix_tf030_20261203_061450/train_20261203_065536_retry",
+  "files": {
+    "metrics": {
+      "path": "results/sbanet_s_eor_normfix_tf030_20261203_061450/train_20261203_065536_retry/evaluation_test600_20261203/metrics/metrics.json",
+      "exists": true,
+      "size": 313,
+      "sha256": "b705a7b484f03bf1d8b4df0398878d5d0d6b7f58b4c9e7df48b99d5c86c8fafb"
+    },
+    "checkpoint": {
+      "path": "results/sbanet_s_eor_normfix_tf030_20261203_061450/train_20261203_065536_retry/checkpoints/80-ckpt.pth",
+      "exists": true,
+      "size": 258996591,
+      "sha256": "a34fe231b8bc792898086b50c381f58d7c12f3a2824726b02167fc32a7986515"
+    },
+    "train_log": {
+      "path": "results/sbanet_s_eor_normfix_tf030_20261203_061450/train_20261203_065536_retry/train.log",
+      "exists": true,
+      "size": 3552718,
+      "sha256": "e1bb75544a4246d26c69d586a8c2b88a08ce75c2f9685f9f502ea94f9307b665"
+    }
+  },
+  "metrics_match_reported": true,
+  "validation_provenance": "用户提供的本地验证记录，随归档工具携带",
+  "server_validation_path": "results/sbanet_s_eor_normfix_tf030_20261203_061450/final_validation_20261203.txt"
+}

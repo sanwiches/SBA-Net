@@ -28,6 +28,23 @@ def _work(process_id, model, dataset, args):
             label = label[0]
             size = size
 
+            valid_cat = torch.nonzero(
+                label > 0, as_tuple=False
+            ).flatten()
+
+            # 纯背景图片：不运行CAM推理
+            if valid_cat.numel() == 0:
+                np.save(
+                    os.path.join(args.cam_out_dir, img_name + '.npy'),
+                    {
+                        "keys": valid_cat.cpu(),
+                        "cam": np.empty((0, 0, 0), dtype=np.float32),
+                        "high_res": np.empty((0, 0, 0), dtype=np.float32),
+                        "is_background": True
+                    }
+                )
+                continue
+
             strided_size = imutils.get_strided_size(size, 4)
             strided_up_size = imutils.get_strided_up_size(size, 16)
 
@@ -41,8 +58,6 @@ def _work(process_id, model, dataset, args):
                                          mode='bilinear', align_corners=False) for o in outputs]
             highres_cam = torch.sum(torch.stack(highres_cam, 0), 0)[:, 0, :size[0], :size[1]]
 
-            valid_cat = torch.nonzero(label)[:, 0]
-
             strided_cam = strided_cam[valid_cat]
             strided_cam /= F.adaptive_max_pool2d(strided_cam, (1, 1)) + 1e-5
 
@@ -50,10 +65,17 @@ def _work(process_id, model, dataset, args):
             highres_cam /= F.adaptive_max_pool2d(highres_cam, (1, 1)) + 1e-5
 
             # save cams
-            np.save(os.path.join(args.cam_out_dir, img_name + '.npy'),
-                    {"keys": valid_cat, "cam": strided_cam.cpu(), "high_res": highres_cam.cpu().numpy()})
+            np.save(
+                os.path.join(args.cam_out_dir, img_name + '.npy'),
+                {
+                    "keys": valid_cat.cpu(),
+                    "cam": strided_cam.cpu(),
+                    "high_res": highres_cam.cpu().numpy(),
+                    "is_background": False
+                }
+            )
 
-            if process_id == n_gpus - 1 and iter % (len(databin) // 20) == 0:
+            if process_id == n_gpus - 1 and iter % max(1, len(databin) // 20) == 0:
                 print("%d " % ((5 * iter + 1) // (len(databin) // 20)), end='')
 
 

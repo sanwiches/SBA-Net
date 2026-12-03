@@ -18,12 +18,20 @@ class Compose(object):
 
 class Normalize(object):
     def __init__(self, mean, std):
-        self.mean = mean
-        self.std = std
+        self.mean = np.asarray(mean, dtype=np.float32).reshape(1, 1, 3)
+        self.std = np.asarray(std, dtype=np.float32).reshape(1, 1, 3)
+
+        if np.any(self.std <= 0):
+            raise ValueError("Image std must be positive")
 
     def __call__(self, image, scribble, edge, grayimg):
+        # 原始RGB图像从[0,255]转换为[0,1]
+        image = np.asarray(image, dtype=np.float32) / np.float32(255.0)
+
+        # 使用数据集提供的均值和标准差进行归一化
         image = (image - self.mean) / self.std
-        return image, scribble, edge, grayimg
+
+        return image.astype(np.float32, copy=False), scribble, edge, grayimg
 
 
 class Resize(object):
@@ -33,8 +41,8 @@ class Resize(object):
 
     def __call__(self, image, scribble, edge, grayimg):
         image = cv2.resize(image, dsize=(self.W, self.H), interpolation=cv2.INTER_LINEAR)
-        scribble = cv2.resize(scribble, dsize=(self.W, self.H), interpolation=cv2.INTER_LINEAR)
-        edge = cv2.resize(edge, dsize=(self.W, self.H), interpolation=cv2.INTER_LINEAR)
+        scribble = cv2.resize(scribble, dsize=(self.W, self.H), interpolation=cv2.INTER_NEAREST)
+        edge = cv2.resize(edge, dsize=(self.W, self.H), interpolation=cv2.INTER_NEAREST)
         grayimg = cv2.resize(grayimg, dsize=(self.W, self.H), interpolation=cv2.INTER_LINEAR)
         return image, scribble, edge, grayimg
 

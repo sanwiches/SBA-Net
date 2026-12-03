@@ -1,0 +1,3380 @@
+diff --git a/config/__pycache__/config.cpython-36.pyc b/config/__pycache__/config.cpython-36.pyc
+deleted file mode 100644
+index 1c97b160ad07285d86822be2e363c7d643dd55eb..0000000000000000000000000000000000000000
+GIT binary patch
+literal 0
+HcmV?d00001
+
+literal 3636
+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
+
+diff --git a/core/data/__pycache__/data_loader_fetch2.cpython-36.pyc b/core/data/__pycache__/data_loader_fetch2.cpython-36.pyc
+deleted file mode 100644
+index 26b888c0411b44ac98c9dfc2e44450774b374a93..0000000000000000000000000000000000000000
+GIT binary patch
+literal 0
+HcmV?d00001
+
+literal 9457
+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
+H;+g*i5N@N8
+
+diff --git a/core/data/__pycache__/data_loader_fetch3.cpython-36.pyc b/core/data/__pycache__/data_loader_fetch3.cpython-36.pyc
+deleted file mode 100644
+index c1741e56a928770e098c06cb079aff297a363717..0000000000000000000000000000000000000000
+GIT binary patch
+literal 0
+HcmV?d00001
+
+literal 5157
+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
+E-@C(({Qv*}
+
+diff --git a/core/data/__pycache__/data_loader_fetch4.cpython-36.pyc b/core/data/__pycache__/data_loader_fetch4.cpython-36.pyc
+deleted file mode 100644
+index bbc8fb5a34be412c8b0b88d01150ea90611b7672..0000000000000000000000000000000000000000
+GIT binary patch
+literal 0
+HcmV?d00001
+
+literal 5800
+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
+
+diff --git a/core/data/__pycache__/transform.cpython-36.pyc b/core/data/__pycache__/transform.cpython-36.pyc
+deleted file mode 100644
+index 284765c1d5b06d90319266ac33f813e1fed33f76..0000000000000000000000000000000000000000
+GIT binary patch
+literal 0
+HcmV?d00001
+
+literal 4679
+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
+
+diff --git a/core/data/__pycache__/transform4cv2_fetch1.cpython-36.pyc b/core/data/__pycache__/transform4cv2_fetch1.cpython-36.pyc
+deleted file mode 100644
+index 6601ab6de486860fa46efe085824645a17a8f124..0000000000000000000000000000000000000000
+GIT binary patch
+literal 0
+HcmV?d00001
+
+literal 2734
+zcmbVONpIUm6rP3DX30?&I9pQ$Et*0F95k+hE+`5YPU-|GRKRu-Kv2Li8mg8mE*a86
+zEJ!EE=&3)X=l+&nc<sr5p_lf1BT|x=#)(MGkZ(9M@6GqUg<sTal|O&`>-o<%V}G-`
+z%fkBxT0BChnBoK0nml=n8(FmE7E?mWH%v*-I+QINvZZXuwvh{v3#tgYXyhW~k}5+k
+z8@U9zqLv^p8MzF(s%nsHMy@En!y3!Suz)o?)aRGL%LZEf0XmP7MJ=JY5^q>bDyb|y
+zVF^|j(&A?5M`7%BIOftti>Ym)#T9fTK4K0Ihv~f8;HeCwxFJ$2_6A)oG2suUfe-uV
+z%dKzP{=v>q58K;2t9YzNYpbu;+nrE*ZRI9zJJD_scSG&3cV4YIT`%eEJ-8noq$S7c
+z1--;^%A}K&Gd`?mhTYFUcFYHSBc0SX(aaHFuZ&oqJ!H?SV=)pVe#poCW$7s_&ulhk
+zHl!xnQoHB7zj&z#BV+cYE6^9%(QyX@$EniJG{krn_q;8W3C)I0vjf-n94D<fjvuQ1
+z0lilp=jFaTn0(PiY@rFnIaP#}rp+}SsDu`iT_s+UW~2jQdeM{(w0EJh+yu1lpf~h7
+z1P@*Gq%90ob-YZ-1W3$*S4`jmm%ir)sf-hqfut{CuBHWZh8vsdL|4#^&5RfL@XA!}
+zS*l3)RR1*yq`%K@F!cO38}pnZG1J%(h9^zPoYqcIuApVw>*A#LDLHzH788xSM%~+a
+zSjLpgXgLp-rjdntC~SN20wnOqDSw*dPY~;?)ERe~`3#+e!g_}PrHQ)p!Ka0W{15Sx
+z0CYnD=<my}fNUxLyUb`1O@y_r$o90>3ldL9;lNFLVE}KJ2-&ot&B-Q)k%?*bNpttn
+zw)5kY=A-YoFJkU4R%CYH62qC@3(`iE-Ojf}_*j}o7N)JT?FK6JH+2}jXZ+|XTkk~Q
+zz1(IKK38XI&r(QiPbqu>VZ{5aEyrRk$5z7oqAy1hWLh^+gRV0qK06yFitXuW0kjuz
+zW9&LR5+fToR?)jcYCjTPc{7hj(LAPFfZAZkdv1hG8AM>-fRh&K3E!BxK%+Ppu2UdV
+z?xfahzZay|0s7NkOmX}fnkg`pWLI$C<HM6+Ea(?EvGFIgd6rf!O(W;~1?8l(6%u*T
+zO0P|bc^vBAFbooR@WY@NO^Xm^wJ9^}5Gc6%sIrHsv%d=c`H21lGJKUhk~5t9@-WBR
+zY97-@`WCw5e{nS|P0_9IP)9MFTAeUDxG1vLFf%Jyb$(Y2@0@2l+$%@aI-MZ@w?=)0
+zogdKdWM_$MlHVK3(r&ox1#zfPz(@3$+(ajy<R+@zaB=gqqU2$onXIP%7;`lFrNOEp
+zQ#-+SdugSsL*EJZef&ohBTxJLiFXlNUt^mLtqNZj!^^pO3n4_|{1xq(Aw+UxNmH59
+zpQ1}`W1ZnOErc)nUMDey-c%Wrvy6ipXf>^#ixzS*^RtkazMcGId`GawRGN|UcuCaD
+K^$PB4z4#w~!{J8&
+
+diff --git a/core/data/__pycache__/transform4cv2_fetch2.cpython-36.pyc b/core/data/__pycache__/transform4cv2_fetch2.cpython-36.pyc
+deleted file mode 100644
+index 9efbdff7372b7f6e78552fffd863d715e288e610..0000000000000000000000000000000000000000
+GIT binary patch
+literal 0
+HcmV?d00001
+
+literal 2966
+zcmbVO%Wm676rBetQL^PIPLMcGQUrY%Pyu`41SlE=MOr6y0u*Xt8%QCjU}=%6rHGFV
+z=^z%QmEv9V7v1y|`YYUa<zMKgJ$EQklI;eGNX+Hj;XLk~bMM@_U#XP0{`l+H-6CUu
+zvzf<0{V_^BfN+`1d#sUtd4p?RG~_OGg)84OS9-=sHcaS-YeF}*UVvV3i_nW&FG9E6
+z67-VRE$C%;3Hp-OOVF3y3iOKB%P!w%wUski!0IiMlSiQP7$v>~;W4tPAzbc?x2z#u
+z=^FUL5{xdS#huWP!q{tZ^reReQ`tp{%Mb%TU^X^~?z~>(sSKmICQ>8zdTk}q;ZLSa
+zeE#`r_hHjN+5hoLb8mkWpUr4{^Yw#fD^y<7brPqUC?|;9q4FQJUT@oNFKHcZZ$&4m
+zW!s&glh}5N)}+N5?^nl$ZB2f*Xf1jOd@4IA@dm`3I|J5bPuMT3LphMJSBykc4Ea#J
+zvR;t=qAkYOYlCZsqVcKO@txni)QVfGb9mVEQV~XaE14)zAK2D%dOh1-rq!s4@nya`
+zXJ6K#UNfn8;P{?xr)AsrL-)8x^<~?Bb?o%AKMKCY)Dj6oZAQ@Kigs_I#AKnxEvZ`;
+zrngiF+)l64_j33MMp{L~S4AZwcpyMCJS77P{Q8~~q%uz2n$&P9>Z`7jm>RBarX8)K
+zXqy=?@cwGP>_z(K)?dRgTEENI7$m>VhJ2PVF<o_H2BD+KQ_h<~nBG7cn^6_>X5=g>
+zqEb~ztdMv=Ay?3aHa#K4P}H(8A%#6JUVsh$EafjI2wWqpuamfh2#WbB5m&P1E@y#8
+zYcF_&N&@sX6YztsYzydy%iqZ%*MF$>{2!4sCF(WNFkRYNTImFdr=qauB%LroP)J03
+zT2Ol5nc1{~boqJx;OU<I!}I#nZ}%o!doQ{7Fl-!x>wKN}r<+@lTXNdlH0e0l3`H#q
+zb6ehX0yp$`R2Y3^w5goZ2@rY1WgKrzY}UbcZMy75o(a&L=ii|Wc$YQhP!5funeeXY
+z%7FoHjWuMkn{32~g>kDytC_bJ!F3TY+HSH_F(}~0D5|?i4yU3mZ&B=u59l@PH)oW0
+zkcZ6p$cb<Q2N7IF!<ZK73ul`8OwGzpqN$hUFs0m1jW>QLNR1Q7^Qh6;@Fhx2u}>%X
+z4ZIt8`}626=t#FP=@&G8?nu;fxg$~FUQEh3c8&CU#^ke5b^2kDIKA(Coq1Qvsr(tU
+zP+)eE*hfh1FNOMPKv$13A+9`?Q)0Suq{*52Z(R64rNykDQHD_K5NH45QJ<rRv`L4H
+zx=Z2{h}39>(aFSPr=*aP838&y5cc;`V(P(omEXhLzkAtU;lC3GjPu9z|EA1OG3z#p
+zzByQ2k^a%pTL<BR7sR2Oi`*RU?=WX}LLx$NP7>^NyBp=_BihA4%(QDbyAr){*Ls&-
+zK?-&C8D>)C^cvj*+@z%2@zdf<&x=rj7nljGI7-WH75a8??Bj-1j6CHZ<5;B}{6T;}
+zL`QvnW4z2)bm?E6>~SHO>CpL_W+m4E%%s<r6lGjhgGfzntM-w!5FU2DR-!L2I$`RQ
+pRZ&!Ee)Q;>Ak{8I-jZ66vU}4v6iPAe7q=j8iE61@##^Zt{{vsw69fPN
+
+diff --git a/core/data/__pycache__/transform4cv2_fetch3.cpython-36.pyc b/core/data/__pycache__/transform4cv2_fetch3.cpython-36.pyc
+deleted file mode 100644
+index c2800d243fb30d4a8c9bf157dcc8d7affcb54fad..0000000000000000000000000000000000000000
+GIT binary patch
+literal 0
+HcmV?d00001
+
+literal 3158
+zcmbVOOK;mo5Z>jI5+%#F@~G`5O&jzH6}1mZfId(ZPMy>V5U7A{AcdfUrL|NoMSNr_
+z2eCk%6d&_LdhfA+qdoB2lm9>uy|mw~Buci`LJ^4_?#wQCXXl%lox97+#XtV~{iok-
+z#{OhekBR;^TAYALCV7X|hF@Oenm1}<mq|m4S4;}e9Eh3)-jo)2OY=GKIhhBa*L)tl
+zEeqfanzz9h<r4TM%@@Fz<TChW%@-x#XO)#RXuzrsqT|OvXB#bk2gGBfQO%HC8n0MQ
+zNFhypp$Y!ZrTLxEkHXk%aLlELex|mI78gMho-hZ8!*pJ)@Kl6RTrpBJ_Bu@^FyR-b
+zEPVd{eD|xmf3pAmgZke7CO(_doy`~b>Wxr&b?J89dRMtY+zgd}ukqrJ)AYKHqq|$t
+zNoqSzD`<5chqjApbH;n+kz!lp!3G(f9@>oB4qE&f$jjRaYqJOJ$F;thn9$cq#6Z+V
+zpZATvcy2$XGeFi9qcdo=E0&@aQ>*2>KYOViH&pBJu;ZnsC&3$Gq>nWuIhqMQ8*ZoL
+zILov%i5M^OwR5@-CsZpI%?@1ObDXs3IDROPJJc^Z&hulpGaONQETKw7=s;717FT46
+z0$NOZ+T0devM|(zDopQoT0O5pu+c+b+C`hPjLr~j7>haZnxVOXwePt>D&nrJ2yHZV
+z1#{I^A``{6&UB*dXj*5+bG&yo+x9Y)bTHCE?|%aw+P}><7%0EV`usd_#$?}$IaCCZ
+z$rKq$k@H;ChD^JGHqxeiL7NOLMTn{uBCACH9~UyzHMB7<rXooLEqlnQ+i3HIU~bQg
+z7XXDnO8L_<9%OR$7Lgfvyi1Dc=pj5-huh5tBa5pa@J|;YXh7f&ZP7Hqo07jqT<H;#
+zUL2u0JP|WS#1xc9wPMsPNvBSiTS3=TQP^?2tuR2`2qcFzr?gFmN20@}rN`BShkMSG
+z$JK}T_vT0ceL6ci3F9~PJ9YjA;V0;C(XykkG!;n}hQGMy1~T+_R2aQsT&fK9x!mB>
+zvCcXyuT8eS><Sc6nJfGXCgE*{glhJ!ey+>gMq4BnKsGmU_pP%5@8?HS6H+Ua+5p|g
+z3)wn5HIh7D{6&3<E9KN^inl4sjX7o^fzL7PyqlfTt%h69ijUj~IX#HrS=!ubp1$zC
+ziHlVVGgC@t<di$9`O<F%sd)l=G14g4Y@x-JMur!|8vj_oz4OLi(C;WeR%nCF??^J+
+z??~y(H$U>ZnO+|P|0q<gUKn)U&Uc+wlwGd0c7}Wp3<Y!>)x!Yw!!tug3Dq|v{G>P)
+z6CB%Ops}19H!qC?#i?=Y()cufx#}6^QFRmK>>oVpBVvgl0Z<4kN^R;rkko91(aHRI
+z;Y<9Z%Nxea{I-63w`N%e!7;|mym(Fg=gs{AR{w%_ApLEwh<{_C?1S*Y3*u0n1BY(e
+z9a_2xqO&cap^K70qJndf<!8u^#F&zgvNPl&5mRz)^tQm?C<|W$qDf!ZOu4H15W6Xg
+zCXL1c3P2%Sewu&gc@aABE2|4lkJ4gOg}xIU`zY-4k*EA)q<1P8=Evq+%pOHik+1M^
+z>s=WeWFbsG!K(LZ<q;;tSC-T|K8jLfYH6jlU!}S5u<bRvy5Q2cyUy{70#1Xe=<lfv
+hKp~?Dn$-S!SnGX5krY#5fXWTETe*n0R9-C?{sjnLJW~Jw
+
+diff --git a/core/data/__pycache__/transform4cv2_fetch4.cpython-36.pyc b/core/data/__pycache__/transform4cv2_fetch4.cpython-36.pyc
+deleted file mode 100644
+index 0f4405ab1d0b827bcf0aa6d64070b1094fa0bc72..0000000000000000000000000000000000000000
+GIT binary patch
+literal 0
+HcmV?d00001
+
+literal 3353
+zcmbVO+l~`Q5bd7s8IQedFqZ&<kf4a5I1xl5NRdbs5di_D$dQ(nkSs@&!94~Wk7wwa
+zMXWV`h!$QVA>{+|1Nnn|ODlQG)BZwUl2h&L+KbrT8TF;AZ`F0GtLn>Ywesio-#`CS
+zVeB8a@JaM<p=1Rr#T4(e=D6ieZfU0}?lI*k@ro%C$sN&jK}+R=b}j9J_EZUU$<igz
+zzAA$*TiOR*QEQ;rEL{e@uBxD`maZuNkkyavLIT!kQ$770bZ((!AE1gDNz`-{SI#Te
+z6iO(G7Ls7KXG*t|I8Cys%`ulgT1@30N``y0f)^~n<uIK$>fDGV&FYSkS=8@nfeC*w
+z?V|bjt9v(F@%F<X@3b}^UPW^?y?*t@jaEC+QA>q+*vfS{$U2FRZ?s=r4?0oaetP3t
+zx^4U*=nlGh5YTZM9nSc$HWBRFbg)f_(C1CcZM4~SR4*?VtjF%KpU#im!iBs}Aqu%8
+zTXMul&Pa^pbN><D!}2?FauX|j-O~i7al3K&Br<;1*4@XC`;n260$qBd!|iVT#5hT6
+zZ#k|=1QNR)_WMClB|(VA_&PtoNA&T8M%|^^gD{SQz*K@DPSjSP`s+dPd@JmaM|25W
+zXxeSzD7v+#%{3{ejFOSSKKF&?92xm?14xAZ?l5W-iu6%Sr&!I_&>3S7y|DmBG}arS
+zkE3v4M3$?%u-elnF;}0W%8EOenQn9%#mdaM$A>3p$F3qv>*#X!d@^1-zsJro)cgV)
+z@nsC1`N?&6EQ*h1n$)Dpn)Dh~OG1%`&!J3&sx1jM!%QEe#mA{4WxNBP6PQ9On8G79
+zaoQ-ek92zr<sc8!+laCwV8ibl{%8uzdpJv<p=wD31j~mc2x;5Ga(sN;{+Q5ei%E`7
+z4lFD#u!^4OIH0BCZ^Ve(5#lb7&>W68xjG{3h}>sH?!nq=)SafQNF%1&9psTtlYW?Y
+zlL4NVfIBgsw)z@hmo9GBA2c@aZUjF(Xx#m7<B;a@F*dN?kKsX&|KVIkN3;-n2p4JN
+z$pe;}I7haS%0@U)Nqk!;=^<aRo*Bl0Eamg5%+^v)&5vER7J73tYxxUA!F#MFM()TP
+zm2%#5dZO@vwmgTRd6w<)kw4+O;JPzz8R(bsgLjs_b_yRqR#9Ie7QJ>l;(hW5&H-kT
+z*MIk3h!_W$wQQBU6gCk?-Rx<YM#dSWFhmQBDNzekom*tR@^%+BL&WgF$d_?<VB|LH
+z<(Eso>kE{OJQBs5Gx)De{^4G1j%cPAu<>Vf#LP^Iv%i^=0k38l2o%zs9^1+NM0bbD
+zAP@WB_q*vVh?9}b4CQwa<Oq7mQg)E1JahDK1?5o_xRrP<=CJp~j)i_<T&|1*^o4PE
+zWgKuXjC(8Ndx0)BcFA{Zib=cw;nP=$oK<zH$(`ztsJev8$aa!$AJXZ3jfL4dD#mO4
+z(&Qgr+)s~qc~f-da+rE+0&y8T-$bz~md`cOhlbVPOg5uImgqfDQb4g0;#YL6PX~|`
+zuL)90gLh`}0eq)$7Wk9s0KO>10)G-4z?X$w;9F>V0=puKeFLBu`f}d4d7jtMpFko_
+z&(xx~iPTl7Zfr`=q9{cNmg?rX%~Mn9=p+sXTQO47QX1)a3t@&bn?u5Q7fUi)$9RPw
+z+f#-orrJ9afS+Q|JG46)BLF12zNRUc(d49!Yo)igXuRZcFKXvDNwlemjW(LzvPIsm
+jUT`n;8f~I!{BOqj>9^zntfN7;iF~tG!C$S_YL)*1Qj27q
+
+diff --git a/core/data/data_loader_fetch2.py b/core/data/data_loader_fetch2.py
+index f382a18..3582ec2 100644
+--- a/core/data/data_loader_fetch2.py
++++ b/core/data/data_loader_fetch2.py
+@@ -1,314 +1,371 @@
+-# -*- coding: utf-8 -*-
+-import os
+-import scipy.io as io
+-import cv2
+-from core.libs import imutils
+-import torch
+-import imageio
+-
+-from config.config import cfg
+-from core.libs.logger import set_logger
+-
+-try:
+-    from . import transform4cv2_fetch2 as tf
+-    from . import transform4cv2_fetch1 as tf1
+-except:
+-    from torchvision.transforms import transforms as tf
+-
+-from torchvision.transforms import transforms as tf2
+-
+-from torch.utils.data import DataLoader
+-from torch.utils.data import Dataset
+-import random
+-
+-random.seed(cfg.CUDNN.SEED)
+-
+-import math
+-from core.data import transform
+-import numpy as np
+-
+-np.random.seed(cfg.CUDNN.SEED)
+-
+-logger = set_logger()
+-
+-
+-def _make_dataset(im_dir, scr_dir):
+-    imgs_image = []
+-    imgs_scr = []
+-
+-    for f in os.listdir(im_dir):
+-        if f.endswith(cfg.DATASET.FORMAT_TRAIN_SET):
+-            imgs_image.append(os.path.join(im_dir, f))
+-    for f in os.listdir(scr_dir):
+-        if f.endswith(cfg.DATASET.FORMAT_MASK):
+-            imgs_scr.append(os.path.join(scr_dir, f))
+-
+-    return imgs_image, imgs_scr
+-
+-
+-class MyDataSet(Dataset):
+-    def __init__(self, dataset_dir, aug_is_need=True, p=None):
+-        im_dir = os.path.join(dataset_dir, "image")
+-        scr_dir = os.path.join(dataset_dir, "scribble")
+-
+-        mean_std = io.loadmat(cfg.DATASET.MEAN_STD)
+-        mean = mean_std['mean'][0]
+-        std = mean_std['std'][0]
+-
+-        self.train_img_size = cfg.TRAIN.TRAIN_IMG_SIZE
+-
+-        self.im_scr_transform = tf.Compose(
+-            tf.Normalize(mean=mean, std=std),
+-            tf.Resize(self.train_img_size, self.train_img_size),
+-            tf.RandomHorizontalFlip(),
+-            # tf.RandomCrop(288, 288),
+-            tf.ToTensor()
+-        )
+-
+-        self.im_list, self.scr_list = _make_dataset(im_dir=im_dir, scr_dir=scr_dir)
+-
+-    def __getitem__(self, index):
+-        # load image
+-        im_filepath = self.im_list[index]
+-        scr_filepath = self.scr_list[index]
+-
+-        im = cv2.imread(im_filepath).astype(np.float32)[:, :, ::-1]
+-        scr = cv2.imread(scr_filepath).astype(np.float32)[:, :, ::-1]
+-
+-        if im is None or scr is None:
+-            print(im_filepath)
+-
+-        im, scr = self.im_scr_transform(im, scr)
+-
+-        mask = scr.clone()
+-        gt = mask.clone()
+-
+-        mask[mask == 2.0] = 255.0
+-        mask[mask == 1.0] = 255.0
+-        mask = mask / 255
+-
+-        gt[gt == 2.0] = 0.
+-        gt[gt == 1.0] = 255.0
+-        gt = gt / 255
+-
+-        return im, mask, gt
+-
+-    def __len__(self):
+-        return len(self.im_list)
+-
+-
+-def load_train_data():
+-    dataset = MyDataSet(dataset_dir=cfg.DATASET.TRAIN_SET, p=cfg.TRAIN.DEFAULT_AUG_P)
+-    dataloader = DataLoader(dataset=dataset, batch_size=cfg.TRAIN.BATCH_SIZE, shuffle=True,
+-                            num_workers=cfg.DATALOADER.NUM_WORKERS, drop_last=True, pin_memory=True)
+-    dt_size = math.floor(len(dataloader.dataset) / cfg.TRAIN.BATCH_SIZE)
+-
+-    logger.warning('Training set: total {} images in dir: {}'.format(dataset.__len__(), cfg.DATASET.TRAIN_SET))
+-    return dataloader, dt_size
+-
+-
+-def load_val_data():
+-    dataset = MyDataSet(dataset_dir=cfg.DATASET.VAL_SET, aug_is_need=False)
+-    dataloader = DataLoader(dataset=dataset, batch_size=cfg.TRAIN.BATCH_SIZE, shuffle=True,
+-                            num_workers=cfg.DATALOADER.NUM_WORKERS, drop_last=True, pin_memory=True)
+-    dt_size = math.floor(len(dataloader.dataset) / cfg.TRAIN.BATCH_SIZE)
+-    logger.warning('Validation set: total {} images in dir: {}'.format(dataset.__len__(), cfg.DATASET.VAL_SET))
+-    return dataloader, dt_size
+-
+-
+-class MyTestDataSet(Dataset):
+-    def __init__(self, dataset_dir, test_size=352):
+-        im_dir = os.path.join(dataset_dir, 'image')
+-        gt_dir = os.path.join(dataset_dir, 'mask')
+-
+-        mean_std = io.loadmat(cfg.DATASET.MEAN_STD)
+-        mean = mean_std['mean'][0]
+-        std = mean_std['std'][0]
+-
+-        self.transform = tf.Compose(
+-            tf.Normalize(mean=mean, std=std),
+-            tf.Resize(test_size, test_size),
+-            tf.ToTensor()
+-        )
+-
+-        self.im_list, self.gt_list = _make_dataset(im_dir=im_dir, scr_dir=gt_dir)
+-
+-    def __getitem__(self, index):
+-        im_path = self.im_list[index]
+-        gt_path = self.gt_list[index]
+-
+-        image = cv2.imread(im_path).astype(np.float32)[:, :, ::-1]
+-        gt = cv2.imread(gt_path).astype(np.float32)[:, :, ::-1]
+-        H, W, C = gt.shape
+-
+-        image, gt = self.transform(image, gt)
+-
+-        name = self.im_list[index].split('\\')[-1]
+-        if name.endswith('.jpg'):
+-            name = name.split('.jpg')[0] + '.png'
+-
+-        return image, gt, (H, W), name, im_path
+-
+-    def __len__(self):
+-        return len(self.im_list)
+-
+-
+-def load_test_data():
+-    dataset = MyTestDataSet(dataset_dir=cfg.DATASET.TEST_SET)
+-    dataloader = DataLoader(dataset=dataset, batch_size=1, shuffle=True, num_workers=0)
+-    logger.warning('Test set: total {} images in dir: {}'.format(dataset.__len__(), cfg.DATASET.TEST_SET))
+-
+-    return dataloader
+-
+-
+-def _load_image_label_list_from_npy(npy_path):
+-    return np.load(npy_path, allow_pickle=True).astype(np.float32)
+-
+-
+-class MyTrainCamDataSet(Dataset):
+-    def __init__(self, dataset_dir, aug_is_need=True, p=None):
+-        im_dir = os.path.join(dataset_dir, "image")
+-        scr_dir = os.path.join(dataset_dir, "scribble")
+-
+-        mean_std = io.loadmat(cfg.DATASET.MEAN_STD)
+-        mean = mean_std['mean'][0]
+-        std = mean_std['std'][0]
+-
+-        self.train_img_size = cfg.TRAIN.TRAIN_IMG_SIZE
+-
+-        self.im_transform = tf1.Compose(
+-            tf1.Normalize(mean=mean, std=std),
+-            tf1.Resize(self.train_img_size, self.train_img_size),
+-            tf1.RandomHorizontalFlip(),
+-            # tf.RandomCrop(288, 288),
+-            tf1.ToTensor()
+-        )
+-
+-        self.im_list, _ = _make_dataset(im_dir=im_dir, scr_dir=scr_dir)
+-        self.label_list = _load_image_label_list_from_npy(dataset_dir + r'\cls_labels.npy')
+-
+-    def __getitem__(self, index):
+-        # load image
+-        im_filepath = self.im_list[index]
+-
+-        img = np.asarray(imageio.imread(im_filepath))
+-
+-        if img is None:
+-            print(im_filepath)
+-
+-        img = self.im_transform(img)
+-
+-        name = self.im_list[index].split('\\')[-1]
+-        if name.endswith('.jpg'):
+-            name = name.split('.jpg')[0]
+-
+-        label = torch.from_numpy(self.label_list[index])
+-
+-        return name, img, label
+-
+-    def __len__(self):
+-        return len(self.im_list)
+-
+-
+-def load_train_CAM_data():
+-    dataset = MyTrainCamDataSet(dataset_dir=cfg.DATASET.TRAIN_SET, p=cfg.TRAIN.DEFAULT_AUG_P)
+-    dataloader = DataLoader(dataset=dataset, batch_size=cfg.TRAIN.BATCH_SIZE, shuffle=True,
+-                            num_workers=cfg.DATALOADER.NUM_WORKERS, drop_last=True, pin_memory=True)
+-    dt_size = math.floor(len(dataloader.dataset) / cfg.TRAIN.BATCH_SIZE)
+-
+-    logger.warning('Training set: total {} images in dir: {}'.format(dataset.__len__(), cfg.DATASET.TRAIN_SET))
+-    return dataloader, dt_size
+-
+-
+-class MyMakeCamDataSet(Dataset):
+-    def __init__(self, dataset_dir, aug_is_need=True, p=None, scales=(1.0,)):
+-        self.scales = scales
+-        im_dir = os.path.join(dataset_dir, "image")
+-        scr_dir = os.path.join(dataset_dir, "scribble")
+-
+-        mean_std = io.loadmat(cfg.DATASET.MEAN_STD)
+-        mean = mean_std['mean'][0]
+-        std = mean_std['std'][0]
+-
+-        self.train_img_size = cfg.TRAIN.TRAIN_IMG_SIZE
+-
+-        self.im_transform = tf1.Compose(
+-            tf1.Normalize(mean=mean, std=std)
+-        )
+-
+-        self.im_list, _ = _make_dataset(im_dir=im_dir, scr_dir=scr_dir)
+-
+-    def __getitem__(self, index):
+-        # load image
+-        im_filepath = self.im_list[index]
+-        # img = cv2.imread(im_filepath).astype(np.float32)[:, :, ::-1]
+-        img = imageio.imread(im_filepath)
+-
+-        ms_img_list = []
+-        for s in self.scales:
+-            if s == 1:
+-                s_img = img
+-            else:
+-                s_img = imutils.pil_rescale(img, s, order=3)
+-
+-            s_img = self.im_transform(s_img)
+-
+-            s_img = imutils.HWC_to_CHW(s_img)
+-            ms_img_list.append(np.stack([s_img, np.flip(s_img, -1)], axis=0))
+-            # ms_img_list.append(s_img)
+-        if len(self.scales) == 1:
+-            ms_img_list = ms_img_list[0]
+-
+-        name = self.im_list[index].split('\\')[-1]
+-        if name.endswith('.jpg'):
+-            name = name.split('.jpg')[0]
+-
+-        label = torch.ones(1)
+-
+-        return name, ms_img_list, (img.shape[0], img.shape[1]), label
+-
+-    def __len__(self):
+-        return len(self.im_list)
+-
+-
+-def make_CAM_dataset():
+-    dataset = MyMakeCamDataSet(dataset_dir=cfg.DATASET.TRAIN_SET, p=cfg.TRAIN.DEFAULT_AUG_P)
+-    return dataset
+-
+-
+-class MyMakeBoundaryLabelDataSet(Dataset):
+-    def __init__(self, dataset_dir):
+-        im_dir = os.path.join(dataset_dir, "image")
+-        scr_dir = os.path.join(dataset_dir, "scribble")
+-
+-        mean_std = io.loadmat(cfg.DATASET.MEAN_STD)
+-        mean = mean_std['mean'][0]
+-        std = mean_std['std'][0]
+-
+-        self.train_img_size = cfg.TRAIN.TRAIN_IMG_SIZE
+-
+-        self.im_transform = tf1.Compose(
+-            tf1.Normalize(mean=mean, std=std)
+-        )
+-
+-        self.im_list, _ = _make_dataset(im_dir=im_dir, scr_dir=scr_dir)
+-
+-    def __getitem__(self, index):
+-        # load image
+-        im_filepath = self.im_list[index]
+-
+-        img = np.asarray(imageio.imread(im_filepath))
+-
+-        name = self.im_list[index].split('\\')[-1]
+-        if name.endswith('.jpg'):
+-            name = name.split('.jpg')[0]
+-
+-        return name, img
+-
+-    def __len__(self):
+-        return len(self.im_list)
+-
+-
+-def make_boundary_label_dataset():
+-    dataset = MyMakeBoundaryLabelDataSet(dataset_dir=cfg.DATASET.TRAIN_SET)
+-    return dataset
++# -*- coding: utf-8 -*-
++import os
++import scipy.io as io
++import cv2
++from core.libs import imutils
++import torch
++import imageio
++
++from config.config import cfg
++from core.libs.logger import set_logger
++
++try:
++    from . import transform4cv2_fetch2 as tf
++    from . import transform4cv2_fetch1 as tf1
++except:
++    from torchvision.transforms import transforms as tf
++
++from torchvision.transforms import transforms as tf2
++
++from torch.utils.data import DataLoader
++from torch.utils.data import Dataset
++import random
++
++random.seed(cfg.CUDNN.SEED)
++
++import math
++from core.data import transform
++import numpy as np
++
++np.random.seed(cfg.CUDNN.SEED)
++
++logger = set_logger()
++
++
++
++def _make_dataset(im_dir, scr_dir):
++    # 建立文件名到完整路径的映射
++    def build_file_map(directory, suffix):
++        file_map = {}
++
++        for filename in os.listdir(directory):
++            if filename.endswith(suffix):
++                stem = os.path.splitext(filename)[0]
++
++                if stem in file_map:
++                    raise RuntimeError(
++                        "重复文件ID: {}".format(stem)
++                    )
++
++                file_map[stem] = os.path.join(
++                    directory, filename
++                )
++
++        return file_map
++
++    image_map = build_file_map(
++        im_dir, cfg.DATASET.FORMAT_TRAIN_SET
++    )
++
++    scr_map = build_file_map(
++        scr_dir, cfg.DATASET.FORMAT_MASK
++    )
++
++    # train.txt 位于 train 目录的上一级
++    data_root = os.path.dirname(os.path.dirname(im_dir))
++    train_txt = os.path.join(data_root, "train.txt")
++
++    if os.path.isfile(train_txt):
++        with open(train_txt, "r") as f:
++            ids = [
++                os.path.splitext(os.path.basename(line.strip()))[0]
++                for line in f if line.strip()
++            ]
++    else:
++        ids = sorted(image_map.keys())
++
++    if len(ids) != len(set(ids)):
++        raise RuntimeError("train.txt 中存在重复ID")
++
++    expected = set(ids)
++
++    if set(image_map) != expected:
++        raise RuntimeError(
++            "Image文件与train.txt不一致，缺失或多余文件存在"
++        )
++
++    if set(scr_map) != expected:
++        raise RuntimeError(
++            "Scribble文件与train.txt不一致，缺失或多余文件存在"
++        )
++
++    # 严格按照 train.txt 顺序组织
++    imgs_image = [image_map[sid] for sid in ids]
++    imgs_scr = [scr_map[sid] for sid in ids]
++
++    return imgs_image, imgs_scr
++
++
++class MyDataSet(Dataset):
++    def __init__(self, dataset_dir, aug_is_need=True, p=None):
++        im_dir = os.path.join(dataset_dir, "image")
++        scr_dir = os.path.join(dataset_dir, "scribble")
++
++        mean_std = io.loadmat(cfg.DATASET.MEAN_STD)
++        mean = mean_std['mean'][0]
++        std = mean_std['std'][0]
++
++        self.train_img_size = cfg.TRAIN.TRAIN_IMG_SIZE
++
++        self.im_scr_transform = tf.Compose(
++            tf.Normalize(mean=mean, std=std),
++            tf.Resize(self.train_img_size, self.train_img_size),
++            tf.RandomHorizontalFlip(),
++            # tf.RandomCrop(288, 288),
++            tf.ToTensor()
++        )
++
++        self.im_list, self.scr_list = _make_dataset(im_dir=im_dir, scr_dir=scr_dir)
++
++    def __getitem__(self, index):
++        # load image
++        im_filepath = self.im_list[index]
++        scr_filepath = self.scr_list[index]
++
++        im = cv2.imread(im_filepath).astype(np.float32)[:, :, ::-1]
++        scr = cv2.imread(scr_filepath).astype(np.float32)[:, :, ::-1]
++
++        if im is None or scr is None:
++            print(im_filepath)
++
++        im, scr = self.im_scr_transform(im, scr)
++
++        mask = scr.clone()
++        gt = mask.clone()
++
++        mask[mask == 2.0] = 255.0
++        mask[mask == 1.0] = 255.0
++        mask = mask / 255
++
++        gt[gt == 2.0] = 0.
++        gt[gt == 1.0] = 255.0
++        gt = gt / 255
++
++        return im, mask, gt
++
++    def __len__(self):
++        return len(self.im_list)
++
++
++def load_train_data():
++    dataset = MyDataSet(dataset_dir=cfg.DATASET.TRAIN_SET, p=cfg.TRAIN.DEFAULT_AUG_P)
++    dataloader = DataLoader(dataset=dataset, batch_size=cfg.TRAIN.BATCH_SIZE, shuffle=True,
++                            num_workers=cfg.DATALOADER.NUM_WORKERS, drop_last=True, pin_memory=True)
++    dt_size = math.floor(len(dataloader.dataset) / cfg.TRAIN.BATCH_SIZE)
++
++    logger.warning('Training set: total {} images in dir: {}'.format(dataset.__len__(), cfg.DATASET.TRAIN_SET))
++    return dataloader, dt_size
++
++
++def load_val_data():
++    dataset = MyDataSet(dataset_dir=cfg.DATASET.VAL_SET, aug_is_need=False)
++    dataloader = DataLoader(dataset=dataset, batch_size=cfg.TRAIN.BATCH_SIZE, shuffle=True,
++                            num_workers=cfg.DATALOADER.NUM_WORKERS, drop_last=True, pin_memory=True)
++    dt_size = math.floor(len(dataloader.dataset) / cfg.TRAIN.BATCH_SIZE)
++    logger.warning('Validation set: total {} images in dir: {}'.format(dataset.__len__(), cfg.DATASET.VAL_SET))
++    return dataloader, dt_size
++
++
++class MyTestDataSet(Dataset):
++    def __init__(self, dataset_dir, test_size=352):
++        im_dir = os.path.join(dataset_dir, 'image')
++        gt_dir = os.path.join(dataset_dir, 'mask')
++
++        mean_std = io.loadmat(cfg.DATASET.MEAN_STD)
++        mean = mean_std['mean'][0]
++        std = mean_std['std'][0]
++
++        self.transform = tf.Compose(
++            tf.Normalize(mean=mean, std=std),
++            tf.Resize(test_size, test_size),
++            tf.ToTensor()
++        )
++
++        self.im_list, self.gt_list = _make_dataset(im_dir=im_dir, scr_dir=gt_dir)
++
++    def __getitem__(self, index):
++        im_path = self.im_list[index]
++        gt_path = self.gt_list[index]
++
++        image = cv2.imread(im_path).astype(np.float32)[:, :, ::-1]
++        gt = cv2.imread(gt_path).astype(np.float32)[:, :, ::-1]
++        H, W, C = gt.shape
++
++        image, gt = self.transform(image, gt)
++
++        name = os.path.splitext(os.path.basename(self.im_list[index]))[0] + '.png'
++        return image, gt, (H, W), name, im_path
++
++    def __len__(self):
++        return len(self.im_list)
++
++
++def load_test_data():
++    dataset = MyTestDataSet(dataset_dir=cfg.DATASET.TEST_SET)
++    dataloader = DataLoader(dataset=dataset, batch_size=1, shuffle=True, num_workers=0)
++    logger.warning('Test set: total {} images in dir: {}'.format(dataset.__len__(), cfg.DATASET.TEST_SET))
++
++    return dataloader
++
++
++def _load_image_label_list_from_npy(npy_path):
++    return np.load(npy_path, allow_pickle=True).astype(np.float32)
++
++
++class MyTrainCamDataSet(Dataset):
++    def __init__(self, dataset_dir, aug_is_need=True, p=None):
++        im_dir = os.path.join(dataset_dir, "image")
++        scr_dir = os.path.join(dataset_dir, "scribble")
++
++        mean_std = io.loadmat(cfg.DATASET.MEAN_STD)
++        mean = mean_std['mean'][0]
++        std = mean_std['std'][0]
++
++        self.train_img_size = cfg.TRAIN.TRAIN_IMG_SIZE
++
++        self.im_transform = tf1.Compose(
++            tf1.Normalize(mean=mean, std=std),
++            tf1.Resize(self.train_img_size, self.train_img_size),
++            tf1.RandomHorizontalFlip(),
++            # tf.RandomCrop(288, 288),
++            tf1.ToTensor()
++        )
++
++        self.im_list, _ = _make_dataset(im_dir=im_dir, scr_dir=scr_dir)
++        label_path = os.path.join(dataset_dir, "cls_labels.npy")
++
++        self.label_list = _load_image_label_list_from_npy(label_path)
++
++        if len(self.im_list) != len(self.label_list):
++            raise RuntimeError(
++                "图片数量与类别标签数量不一致: {} vs {}".format(
++                    len(self.im_list), len(self.label_list)
++                )
++            )
++    def __getitem__(self, index):
++        # load image
++        im_filepath = self.im_list[index]
++
++        img = np.asarray(imageio.imread(im_filepath))
++
++        if img is None:
++            print(im_filepath)
++
++        img = self.im_transform(img)
++
++        name = os.path.splitext(
++    os.path.basename(self.im_list[index]))[0]
++        label = torch.from_numpy(self.label_list[index])
++
++        return name, img, label
++
++    def __len__(self):
++        return len(self.im_list)
++
++
++def load_train_CAM_data():
++    dataset = MyTrainCamDataSet(dataset_dir=cfg.DATASET.TRAIN_SET, p=cfg.TRAIN.DEFAULT_AUG_P)
++    dataloader = DataLoader(dataset=dataset, batch_size=cfg.TRAIN.BATCH_SIZE, shuffle=True,
++                            num_workers=cfg.DATALOADER.NUM_WORKERS, drop_last=True, pin_memory=True)
++    dt_size = math.floor(len(dataloader.dataset) / cfg.TRAIN.BATCH_SIZE)
++
++    logger.warning('Training set: total {} images in dir: {}'.format(dataset.__len__(), cfg.DATASET.TRAIN_SET))
++    return dataloader, dt_size
++
++
++class MyMakeCamDataSet(Dataset):
++    def __init__(self, dataset_dir, aug_is_need=True, p=None, scales=(1.0,)):
++        self.scales = scales
++        im_dir = os.path.join(dataset_dir, "image")
++        scr_dir = os.path.join(dataset_dir, "scribble")
++
++        mean_std = io.loadmat(cfg.DATASET.MEAN_STD)
++        mean = mean_std['mean'][0]
++        std = mean_std['std'][0]
++
++        self.train_img_size = cfg.TRAIN.TRAIN_IMG_SIZE
++
++        self.im_transform = tf1.Compose(
++            tf1.Normalize(mean=mean, std=std)
++        )
++
++        self.im_list, _ = _make_dataset(im_dir=im_dir, scr_dir=scr_dir)
++
++        label_path = os.path.join(dataset_dir, "cls_labels.npy")
++        self.label_list = _load_image_label_list_from_npy(label_path)
++
++        if self.label_list.shape != (len(self.im_list), 17):
++            raise RuntimeError(
++                "CAM图片与17类标签数量或维度不一致"
++            )
++
++    def __getitem__(self, index):
++        # load image
++        im_filepath = self.im_list[index]
++        # img = cv2.imread(im_filepath).astype(np.float32)[:, :, ::-1]
++        img = imageio.imread(im_filepath)
++
++        ms_img_list = []
++        for s in self.scales:
++            if s == 1:
++                s_img = img
++            else:
++                s_img = imutils.pil_rescale(img, s, order=3)
++
++            s_img = self.im_transform(s_img)
++
++            s_img = imutils.HWC_to_CHW(s_img)
++            ms_img_list.append(np.stack([s_img, np.flip(s_img, -1)], axis=0))
++            # ms_img_list.append(s_img)
++        if len(self.scales) == 1:
++            ms_img_list = ms_img_list[0]
++
++        name = os.path.splitext(
++    os.path.basename(self.im_list[index]))[0]
++        label = torch.from_numpy(self.label_list[index])
++
++        return name, ms_img_list, (img.shape[0], img.shape[1]), label
++
++    def __len__(self):
++        return len(self.im_list)
++
++
++def make_CAM_dataset():
++    dataset = MyMakeCamDataSet(dataset_dir=cfg.DATASET.TRAIN_SET, p=cfg.TRAIN.DEFAULT_AUG_P)
++    return dataset
++
++
++class MyMakeBoundaryLabelDataSet(Dataset):
++    def __init__(self, dataset_dir):
++        im_dir = os.path.join(dataset_dir, "image")
++        scr_dir = os.path.join(dataset_dir, "scribble")
++
++        mean_std = io.loadmat(cfg.DATASET.MEAN_STD)
++        mean = mean_std['mean'][0]
++        std = mean_std['std'][0]
++
++        self.train_img_size = cfg.TRAIN.TRAIN_IMG_SIZE
++
++        self.im_transform = tf1.Compose(
++            tf1.Normalize(mean=mean, std=std)
++        )
++
++        self.im_list, _ = _make_dataset(im_dir=im_dir, scr_dir=scr_dir)
++
++    def __getitem__(self, index):
++        # load image
++        im_filepath = self.im_list[index]
++
++        img = np.asarray(imageio.imread(im_filepath))
++
++        name = os.path.splitext(
++    os.path.basename(self.im_list[index]))[0]
++        return name, img
++
++    def __len__(self):
++        return len(self.im_list)
++
++
++def make_boundary_label_dataset():
++    dataset = MyMakeBoundaryLabelDataSet(dataset_dir=cfg.DATASET.TRAIN_SET)
++    return dataset
+diff --git a/core/data/data_loader_fetch4.py b/core/data/data_loader_fetch4.py
+index 11cb118..d4d4919 100644
+--- a/core/data/data_loader_fetch4.py
++++ b/core/data/data_loader_fetch4.py
+@@ -1,192 +1,221 @@
+-# -*- coding: utf-8 -*-
+-
+-import os
+-import scipy.io as io
+-import cv2
+-from . import transform4cv2_fetch4 as mytf_fetch4
+-from . import transform4cv2_fetch1 as mytf_fetch1
+-from torch.utils.data import DataLoader
+-from torch.utils.data import Dataset
+-import random
+-
+-from config.config import cfg
+-from core.libs.logger import set_logger
+-
+-random.seed(cfg.CUDNN.SEED)
+-
+-import math
+-import numpy as np
+-
+-np.random.seed(cfg.CUDNN.SEED)
+-
+-logger = set_logger()
+-
+-
+-def _make_dataset(*dir):
+-    if len(dir) == 1:
+-        im_dir = str(dir[0])
+-        imgs_image = []
+-        for f in os.listdir(im_dir):
+-            if f.endswith(cfg.DATASET.FORMAT_TRAIN_SET):
+-                imgs_image.append(os.path.join(im_dir, f))
+-        return imgs_image
+-
+-    if len(dir) == 3:
+-        im_dir = str(dir[0])
+-        scr_dir = str(dir[1])
+-        edge_dir = str(dir[2])
+-        imgs_image = []
+-        imgs_scr = []
+-        imgs_edge = []
+-        for f in os.listdir(im_dir):
+-            if f.endswith(cfg.DATASET.FORMAT_TRAIN_SET):
+-                imgs_image.append(os.path.join(im_dir, f))
+-        for f in os.listdir(scr_dir):
+-            if f.endswith(cfg.DATASET.FORMAT_MASK):
+-                imgs_scr.append(os.path.join(scr_dir, f))
+-        for f in os.listdir(edge_dir):
+-            if f.endswith(cfg.DATASET.FORMAT_MASK):
+-                imgs_edge.append(os.path.join(edge_dir, f))
+-        return imgs_image, imgs_scr, imgs_edge
+-
+-    if len(dir) == 4:
+-        im_dir = str(dir[0])
+-        scr_dir = str(dir[1])
+-        edge_dir = str(dir[2])
+-        grayimg_dir = str(dir[3])
+-        imgs_image = []
+-        imgs_scr = []
+-        imgs_edge = []
+-        imgs_grayimg = []
+-        for f in os.listdir(im_dir):
+-            if f.endswith(cfg.DATASET.FORMAT_TRAIN_SET):
+-                imgs_image.append(os.path.join(im_dir, f))
+-        for f in os.listdir(scr_dir):
+-            if f.endswith(cfg.DATASET.FORMAT_MASK):
+-                imgs_scr.append(os.path.join(scr_dir, f))
+-        for f in os.listdir(edge_dir):
+-            if f.endswith(cfg.DATASET.FORMAT_MASK):
+-                imgs_edge.append(os.path.join(edge_dir, f))
+-        for f in os.listdir(grayimg_dir):
+-            if f.endswith(cfg.DATASET.FORMAT_MASK):
+-                imgs_grayimg.append(os.path.join(grayimg_dir, f))
+-        return imgs_image, imgs_scr, imgs_edge, imgs_grayimg
+-
+-
+-class MyDataSet(Dataset):
+-    def __init__(self, dataset_dir, aug_is_need=True, p=None):
+-        im_dir = os.path.join(dataset_dir, "image")
+-        scr_dir = os.path.join(dataset_dir, "scribble")
+-        edge_dir = os.path.join(r'PATH_to_boundary_label\test_results', "boundary_label")
+-        grayimg_dir = os.path.join(dataset_dir, "gray")
+-
+-        mean_std = io.loadmat(cfg.DATASET.MEAN_STD)
+-        mean = mean_std['mean'][0]
+-        std = mean_std['std'][0]
+-
+-        self.train_img_size = cfg.TRAIN.TRAIN_IMG_SIZE
+-
+-        self.fetch4_transform = mytf_fetch4.Compose(
+-            mytf_fetch4.Normalize(mean=mean, std=std),
+-            mytf_fetch4.Resize(self.train_img_size, self.train_img_size),
+-            mytf_fetch4.RandomHorizontalFlip(),
+-            mytf_fetch4.ToTensor()
+-        )
+-
+-        self.im_list, self.scr_list, self.edge_list, self.grayimg_list = _make_dataset(im_dir, scr_dir, edge_dir,
+-                                                                                       grayimg_dir)
+-
+-    def __getitem__(self, index):
+-        # load image
+-        im_filepath = self.im_list[index]
+-        scr_filepath = self.scr_list[index]
+-        edge_filepath = self.edge_list[index]
+-
+-        im = cv2.imread(im_filepath).astype(np.float32)[:, :, ::-1]
+-        scr = cv2.imread(scr_filepath).astype(np.float32)[:, :, ::-1]
+-        edge = cv2.imread(edge_filepath).astype(np.float32)[:, :, ::-1]
+-        grayimg = cv2.cvtColor(cv2.cvtColor(im, cv2.COLOR_BGR2GRAY), cv2.COLOR_GRAY2BGR).astype(np.float32)[:, :, ::-1]
+-
+-        if im is None or scr is None:
+-            print(im_filepath)
+-
+-        im, scr, edge, grayimg = self.fetch4_transform(im, scr, edge, grayimg)
+-
+-        mask = scr.clone()
+-        gt = mask.clone()
+-
+-        mask[mask == 2.0] = 255.0
+-        mask[mask == 1.0] = 255.0
+-        mask = mask / 255
+-
+-        gt[gt == 2.0] = 0.
+-        gt[gt == 1.0] = 255.0
+-        gt = gt / 255
+-
+-        grayimg = grayimg / 255
+-
+-        return im, mask, gt, edge, grayimg
+-
+-    def __len__(self):
+-        return len(self.im_list)
+-
+-
+-def load_train_data():
+-    dataset = MyDataSet(dataset_dir=cfg.DATASET.TRAIN_SET, p=cfg.TRAIN.DEFAULT_AUG_P)
+-    dataloader = DataLoader(dataset=dataset, batch_size=cfg.TRAIN.BATCH_SIZE, shuffle=True,
+-                            num_workers=cfg.DATALOADER.NUM_WORKERS, drop_last=True, pin_memory=True)
+-    dt_size = math.floor(len(dataloader.dataset) / cfg.TRAIN.BATCH_SIZE)
+-
+-    logger.warning('Training set: total {} images in dir: {}'.format(dataset.__len__(), cfg.DATASET.TRAIN_SET))
+-    return dataloader, dt_size
+-
+-
+-def load_val_data():
+-    dataset = MyDataSet(dataset_dir=cfg.DATASET.VAL_SET, aug_is_need=False)
+-    dataloader = DataLoader(dataset=dataset, batch_size=cfg.TRAIN.BATCH_SIZE, shuffle=True,
+-                            num_workers=cfg.DATALOADER.NUM_WORKERS, drop_last=True, pin_memory=True)
+-    dt_size = math.floor(len(dataloader.dataset) / cfg.TRAIN.BATCH_SIZE)
+-    logger.warning('Validation set: total {} images in dir: {}'.format(dataset.__len__(), cfg.DATASET.VAL_SET))
+-    return dataloader, dt_size
+-
+-
+-class MyTestDataSet(Dataset):
+-    def __init__(self, dataset_dir, test_size=352):
+-        im_dir = os.path.join(dataset_dir, 'image')
+-
+-        mean_std = io.loadmat(cfg.DATASET.MEAN_STD)
+-        mean = mean_std['mean'][0]
+-        std = mean_std['std'][0]
+-
+-        self.transform = mytf_fetch1.Compose(
+-            mytf_fetch1.Normalize(mean=mean, std=std),
+-            mytf_fetch1.Resize(test_size, test_size),
+-            mytf_fetch1.ToTensor()
+-        )
+-
+-        self.im_list = _make_dataset(im_dir)
+-
+-    def __getitem__(self, index):
+-        im_path = self.im_list[index]
+-
+-        image = cv2.imread(im_path).astype(np.float32)[:, :, ::-1]
+-        H, W, C = image.shape
+-
+-        image = self.transform(image)
+-
+-        name = self.im_list[index].split('\\')[-1]
+-        if name.endswith('.jpg'):
+-            name = name.split('.jpg')[0] + '.png'
+-
+-        return image, (H, W), name, im_path
+-
+-    def __len__(self):
+-        return len(self.im_list)
+-
+-
+-def load_test_data():
+-    dataset = MyTestDataSet(dataset_dir=cfg.DATASET.TEST_SET)
+-    dataloader = DataLoader(dataset=dataset, batch_size=1, shuffle=False, num_workers=0)
+-    logger.warning('Test set: total {} images in dir: {}'.format(dataset.__len__(), cfg.DATASET.TEST_SET))
+-
+-    return dataloader
++# -*- coding: utf-8 -*-
++
++import os
++import scipy.io as io
++import cv2
++from . import transform4cv2_fetch4 as mytf_fetch4
++from . import transform4cv2_fetch1 as mytf_fetch1
++from torch.utils.data import DataLoader
++from torch.utils.data import Dataset
++import random
++
++from config.config import cfg
++from core.libs.logger import set_logger
++
++random.seed(cfg.CUDNN.SEED)
++
++import math
++import numpy as np
++
++np.random.seed(cfg.CUDNN.SEED)
++
++logger = set_logger()
++
++
++def _make_dataset(*dirs):
++
++    if not dirs:
++        raise ValueError("没有提供数据目录")
++
++    def build_map(directory, suffix):
++        result = {}
++
++        for filename in os.listdir(directory):
++            if not filename.endswith(suffix):
++                continue
++
++            sid = os.path.splitext(filename)[0]
++
++            if sid in result:
++                raise RuntimeError("重复图片ID: " + sid)
++
++            result[sid] = os.path.join(directory, filename)
++
++        return result
++
++    maps = [
++        build_map(directory,
++                  cfg.DATASET.FORMAT_TRAIN_SET
++                  if i == 0 else cfg.DATASET.FORMAT_MASK)
++        for i, directory in enumerate(dirs)
++    ]
++
++    split_dir = os.path.dirname(
++        os.path.normpath(str(dirs[0]))
++    )
++
++    if os.path.basename(split_dir).lower() == "train":
++        manifest = os.path.join(
++            os.path.dirname(split_dir), "train.txt"
++        )
++
++        if not os.path.isfile(manifest):
++            raise FileNotFoundError(manifest)
++
++        with open(manifest, "r") as f:
++            ids = [
++                os.path.splitext(
++                    os.path.basename(x.strip())
++                )[0]
++                for x in f if x.strip()
++            ]
++    else:
++        ids = sorted(maps[0].keys())
++
++    if len(ids) != len(set(ids)):
++        raise RuntimeError("数据列表存在重复ID")
++
++    expected = set(ids)
++
++    for directory, mapping in zip(dirs, maps):
++
++        missing = expected - set(mapping)
++        extra = set(mapping) - expected
++
++        if missing or extra:
++            raise RuntimeError(
++                "{}: missing={}, extra={}".format(
++                    directory, len(missing), len(extra)
++                )
++            )
++
++    results = [
++        [mapping[sid] for sid in ids]
++        for mapping in maps
++    ]
++
++    if len(results) == 1:
++        return results[0]
++
++    return tuple(results)
++
++
++
++
++class MyDataSet(Dataset):
++    def __init__(self, dataset_dir, aug_is_need=True, p=None):
++        im_dir = os.path.join(dataset_dir, "image")
++        scr_dir = os.path.join(dataset_dir, "scribble")
++        edge_dir = os.environ["SBANET_BOUNDARY_DIR"]
++        grayimg_dir = os.path.join(dataset_dir, "gray")
++
++        mean_std = io.loadmat(cfg.DATASET.MEAN_STD)
++        mean = mean_std['mean'][0]
++        std = mean_std['std'][0]
++
++        self.train_img_size = cfg.TRAIN.TRAIN_IMG_SIZE
++
++        self.fetch4_transform = mytf_fetch4.Compose(
++            mytf_fetch4.Normalize(mean=mean, std=std),
++            mytf_fetch4.Resize(self.train_img_size, self.train_img_size),
++            mytf_fetch4.RandomHorizontalFlip(),
++            mytf_fetch4.ToTensor()
++        )
++
++        self.im_list, self.scr_list, self.edge_list, self.grayimg_list = _make_dataset(im_dir, scr_dir, edge_dir,
++                                                                                       grayimg_dir)
++
++    def __getitem__(self, index):
++        # load image
++        im_filepath = self.im_list[index]
++        scr_filepath = self.scr_list[index]
++        edge_filepath = self.edge_list[index]
++
++        im = cv2.imread(im_filepath).astype(np.float32)[:, :, ::-1]
++        scr = cv2.imread(scr_filepath).astype(np.float32)[:, :, ::-1]
++        edge = cv2.imread(edge_filepath).astype(np.float32)[:, :, ::-1]
++        grayimg = cv2.cvtColor(cv2.cvtColor(im, cv2.COLOR_BGR2GRAY), cv2.COLOR_GRAY2BGR).astype(np.float32)[:, :, ::-1]
++
++        if im is None or scr is None:
++            print(im_filepath)
++
++        im, scr, edge, grayimg = self.fetch4_transform(im, scr, edge, grayimg)
++
++        mask = scr.clone()
++        gt = mask.clone()
++
++        mask[mask == 2.0] = 255.0
++        mask[mask == 1.0] = 255.0
++        mask = mask / 255
++
++        gt[gt == 2.0] = 0.
++        gt[gt == 1.0] = 255.0
++        gt = gt / 255
++
++        grayimg = grayimg / 255
++
++        return im, mask, gt, edge, grayimg
++
++    def __len__(self):
++        return len(self.im_list)
++
++
++def load_train_data():
++    dataset = MyDataSet(dataset_dir=cfg.DATASET.TRAIN_SET, p=cfg.TRAIN.DEFAULT_AUG_P)
++    dataloader = DataLoader(dataset=dataset, batch_size=cfg.TRAIN.BATCH_SIZE, shuffle=True,
++                            num_workers=cfg.DATALOADER.NUM_WORKERS, drop_last=True, pin_memory=True)
++    dt_size = math.floor(len(dataloader.dataset) / cfg.TRAIN.BATCH_SIZE)
++
++    logger.warning('Training set: total {} images in dir: {}'.format(dataset.__len__(), cfg.DATASET.TRAIN_SET))
++    return dataloader, dt_size
++
++
++def load_val_data():
++    dataset = MyDataSet(dataset_dir=cfg.DATASET.VAL_SET, aug_is_need=False)
++    dataloader = DataLoader(dataset=dataset, batch_size=cfg.TRAIN.BATCH_SIZE, shuffle=True,
++                            num_workers=cfg.DATALOADER.NUM_WORKERS, drop_last=True, pin_memory=True)
++    dt_size = math.floor(len(dataloader.dataset) / cfg.TRAIN.BATCH_SIZE)
++    logger.warning('Validation set: total {} images in dir: {}'.format(dataset.__len__(), cfg.DATASET.VAL_SET))
++    return dataloader, dt_size
++
++
++class MyTestDataSet(Dataset):
++    def __init__(self, dataset_dir, test_size=352):
++        im_dir = os.path.join(dataset_dir, 'image')
++
++        mean_std = io.loadmat(cfg.DATASET.MEAN_STD)
++        mean = mean_std['mean'][0]
++        std = mean_std['std'][0]
++
++        self.transform = mytf_fetch1.Compose(
++            mytf_fetch1.Normalize(mean=mean, std=std),
++            mytf_fetch1.Resize(test_size, test_size),
++            mytf_fetch1.ToTensor()
++        )
++
++        self.im_list = _make_dataset(im_dir)
++
++    def __getitem__(self, index):
++        im_path = self.im_list[index]
++
++        image = cv2.imread(im_path).astype(np.float32)[:, :, ::-1]
++        H, W, C = image.shape
++
++        image = self.transform(image)
++
++        name = self.im_list[index].split('\\')[-1]
++        if name.endswith('.jpg'):
++            name = name.split('.jpg')[0] + '.png'
++
++        return image, (H, W), name, im_path
++
++    def __len__(self):
++        return len(self.im_list)
++
++
++def load_test_data():
++    dataset = MyTestDataSet(dataset_dir=cfg.DATASET.TEST_SET)
++    dataloader = DataLoader(dataset=dataset, batch_size=1, shuffle=False, num_workers=0)
++    logger.warning('Test set: total {} images in dir: {}'.format(dataset.__len__(), cfg.DATASET.TEST_SET))
++
++    return dataloader
+diff --git a/core/data/transform4cv2_fetch1.py b/core/data/transform4cv2_fetch1.py
+index 1195935..e17d28c 100644
+--- a/core/data/transform4cv2_fetch1.py
++++ b/core/data/transform4cv2_fetch1.py
+@@ -20,9 +20,13 @@ class Normalize(object):
+         self.std  = std
+ 
+     def __call__(self, image):
+-        image = (image - self.mean)/self.std
++        # 与训练阶段保持一致：RGB图像先转换到[0,1]
++        image = np.asarray(image, dtype=np.float32) / np.float32(255.0)
+ 
+-        return image
++        # 使用S-EOR数据集提供的均值和标准差
++        image = (image - self.mean) / self.std
++
++        return image.astype(np.float32, copy=False)
+ 
+ class Resize(object):
+     def __init__(self, H, W):
+diff --git a/core/data/transform4cv2_fetch2.py b/core/data/transform4cv2_fetch2.py
+index caa5862..bc8cdc0 100644
+--- a/core/data/transform4cv2_fetch2.py
++++ b/core/data/transform4cv2_fetch2.py
+@@ -20,7 +20,8 @@ class Normalize(object):
+         self.std  = std
+ 
+     def __call__(self, image, scribble):
+-        image = (image - self.mean)/self.std
++        image = np.asarray(image, dtype=np.float32) / np.float32(255.0)
++        image = (image - self.mean) / self.std
+         # scribble /= 255
+         return image, scribble
+ 
+diff --git a/core/data/transform4cv2_fetch4.py b/core/data/transform4cv2_fetch4.py
+index e7441ed..a9957ae 100644
+--- a/core/data/transform4cv2_fetch4.py
++++ b/core/data/transform4cv2_fetch4.py
+@@ -18,12 +18,20 @@ class Compose(object):
+ 
+ class Normalize(object):
+     def __init__(self, mean, std):
+-        self.mean = mean
+-        self.std = std
++        self.mean = np.asarray(mean, dtype=np.float32).reshape(1, 1, 3)
++        self.std = np.asarray(std, dtype=np.float32).reshape(1, 1, 3)
++
++        if np.any(self.std <= 0):
++            raise ValueError("Image std must be positive")
+ 
+     def __call__(self, image, scribble, edge, grayimg):
++        # 原始RGB图像从[0,255]转换为[0,1]
++        image = np.asarray(image, dtype=np.float32) / np.float32(255.0)
++
++        # 使用数据集提供的均值和标准差进行归一化
+         image = (image - self.mean) / self.std
+-        return image, scribble, edge, grayimg
++
++        return image.astype(np.float32, copy=False), scribble, edge, grayimg
+ 
+ 
+ class Resize(object):
+@@ -33,8 +41,8 @@ class Resize(object):
+ 
+     def __call__(self, image, scribble, edge, grayimg):
+         image = cv2.resize(image, dsize=(self.W, self.H), interpolation=cv2.INTER_LINEAR)
+-        scribble = cv2.resize(scribble, dsize=(self.W, self.H), interpolation=cv2.INTER_LINEAR)
+-        edge = cv2.resize(edge, dsize=(self.W, self.H), interpolation=cv2.INTER_LINEAR)
++        scribble = cv2.resize(scribble, dsize=(self.W, self.H), interpolation=cv2.INTER_NEAREST)
++        edge = cv2.resize(edge, dsize=(self.W, self.H), interpolation=cv2.INTER_NEAREST)
+         grayimg = cv2.resize(grayimg, dsize=(self.W, self.H), interpolation=cv2.INTER_LINEAR)
+         return image, scribble, edge, grayimg
+ 
+diff --git a/core/inference/__pycache__/infer.cpython-36.pyc b/core/inference/__pycache__/infer.cpython-36.pyc
+deleted file mode 100644
+index e059b7fff17aa8ba52ade30c5ad8e6850be7501e..0000000000000000000000000000000000000000
+GIT binary patch
+literal 0
+HcmV?d00001
+
+literal 1538
+zcmaJ>UvJws5GVD|vST-CT68P06#}+B7+3@}UHf2cMT^8Mf;Dat2g4u);8c-zq{@;@
+z(JtbpPtIo<un)5@KwwXM%2(K4c1JmX&<3Nx<MEDn{PFZ7A9XsdumAk(*MD6?{wCL&
+z4f-?a)h{48;WQ@^j#f@5R%FrIW=A&I?A)2Sk!x&D?oAp|!{~1APnuDa65%dM)Ota<
+z#~WvaH<nhk#_5oB{d34p23@M{WHg4MRSCuNay%9iW`0_Xgk<wapm%EhP*iFlRDy9A
+z?Goz)um}=SP9lppxW(-=3J4wUo{`Am9`2}{dze%diI5c5Cm4;*fsXnP^eO^zN>2$R
+zie^@3D<^X^&qzT3!9FD!$$Zt!TBr7sa(bUEDJ90bwj`9OcGlrmb_*ibvyCM+UJLTw
+z<~E>k7QeTGReLs#WjqPqi#%sa#%Uoqo0MGSy<jyB%=F`c<n2`Tg5+3$Ql^Fa*pERy
+z6Z*r$UN9DgkZ~SNrQm6z(z5ur_HFk9p60O<{F?7Fm$nO`7QKDM6a4n!+I9dq9UrUU
+zIIe;>LKHz>#vGDVvm_B!HJau5Nf?HM?xuDPer=VNcBZj9)=mb1r3E$C&dyJ-54Ash
+z{&S!0?j7hm!~V<u&S8I-?G1kHA28!y$K0$^fRZ74?W$5HkO%GB5%W0LUd<Zq08dKo
+zjY>I*Vd4I(-Tq7M44&`zwSzdij&>@MkM!oJ6_=kQq_z5F459u(<QHK3XX{1pXmT=q
+zwR?0h+=5|iy1h03?kFjxI5NaUKGj+{J<&d6X^|?%ZbNX@20=WJ-m~t}7QJgNHZLg{
+zUMx(Ii`a0)$`~3Rf`X*t^sOZyAQicVR8mMl=Yn$F2JiNj*F-pAdu?p4iEu9>H~|8B
+zgLB+y@#HDAV5nlLg3EIRvnnmdH&7;+#0AhO2+tAWIo_7V<NwL<DX~@=!mej(E$=`I
+z-FP3%0(O+}2odR{z{}XB@;>VL18VUlXxf&uA^@e@070Oj@Y$<Q7oDrp!a8_a%q8!-
+z_)Cg-A{f&xhWBfhquyrh-7L;)kHq&weud&{Pov?+(gT5eRtV0gt#xDRwq+CMx|5W}
+zC>@9OV8|_TwcbFIgn9a=3Tui=tXuS%F<;g^G#Wg0=IGHkH+ol(ADcgB^YQrMle%D7
+dLj&a|)Y|{PKI~Kc-_<P;K5bL%ZM*Gy_J1|okzfD-
+
+diff --git a/core/inference/__pycache__/infer_libs.cpython-36.pyc b/core/inference/__pycache__/infer_libs.cpython-36.pyc
+deleted file mode 100644
+index 1c119811140c0521c7ab8ac8df56d6bbf202d549..0000000000000000000000000000000000000000
+GIT binary patch
+literal 0
+HcmV?d00001
+
+literal 6758
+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
+
+diff --git a/core/libs/__pycache__/__init__.cpython-36.pyc b/core/libs/__pycache__/__init__.cpython-36.pyc
+deleted file mode 100644
+index 5c7433e1fec51502245e0a4512edfb131da77482..0000000000000000000000000000000000000000
+GIT binary patch
+literal 0
+HcmV?d00001
+
+literal 347
+zcmYjL%}T^D5Kj8D+ZL;P@Fj}0D0&hR1z~Rr_7)05O~X=5?2=@QeIGAgd;#AiS5Llz
+zCo>h)f%!5sU%qeVG|#i_?HyhSAs;?}Bk<LgPjlv>BOR4QQASn30*ZYgLlv<|#Vl3}
+zwwPz3T&jd6zK&{A#GhVCiohk;obPnYC%13fQ9#Q%7(QrGgl?~Y>Me||glB17sve>1
+zwE^w&nXtlGWD4psBP_^avl05XNZASvD%n4nN(rlbuJK|WdSC~CoE-*fbc9rlu<+pi
+zX@3m$(vM$>PVo!E*U|dCQB!?))7;mkf6DDiIUYA?+~Cp%U_KD4?c|aRHFP^EE~%Fq
+JT(+Wz^c!FbUBdtX
+
+diff --git a/core/libs/__pycache__/imutils.cpython-36.pyc b/core/libs/__pycache__/imutils.cpython-36.pyc
+deleted file mode 100644
+index 16925898d7bfe8c0086f090e491d8ea56f21e545..0000000000000000000000000000000000000000
+GIT binary patch
+literal 0
+HcmV?d00001
+
+literal 6199
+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
+
+diff --git a/core/libs/__pycache__/logger.cpython-36.pyc b/core/libs/__pycache__/logger.cpython-36.pyc
+deleted file mode 100644
+index 3a805886947a82ffff643d70ef65854bdc896225..0000000000000000000000000000000000000000
+GIT binary patch
+literal 0
+HcmV?d00001
+
+literal 1201
+zcmYjQ&2G~`5Z+ze$;M6EM%>DQ0J2mcQWf=rB7`XYmr5!nAcRR}oa`ob>Yr-YY1Jw{
+zm22OCBNyI)0|#D!3&*{3;uSbC>-@B~Jp0Y;H#6U4Hyf3TZT<f4|0*K%2i<!LfM3BU
+z85o8bj*vH5v4<I91~Zw(3at3W@(3$4%1WQHXK<6*r$l_>#trf;ZVd};;Ra&_s5nP-
+zj!F~6a2vUmzt9Oam346vW?U7{M&c~u%IroX@Gf~2r57IUrV;Z6XRf8J?VZ=}_LO<h
+z+&xmo_nWQeL32-8JFV7HOVO>?!P|qa&BGqnW#O@=-xjR$Cm4nTl;I&^_y%8NK%n`W
+zj3Itn5-spe!1<)N1~Adkf>=RM18Z?I{VlmRV26$k9UtSIQ_3;9!<ju?U^FYU67bD2
+z0lqoqSL9d7S{#$ypY+Zn8JbpEx<OERvhxFaO?>@}*-f<&rGo(%eiFo7;Xs+AtpD6K
+z6zzu*&x2;1GOj33dMOK&!BzXCvl_@=7RKC_YtCvcc~83Q8|>Iw?T?aP6Dql~7KI6K
+zIIDU|QkT^rE8^!o(luRqTx--Il}i~6z`d$EAL>qAcUaBYZ#ZunPTM8Q=*O8VvLNFC
+zu2!HxI`DgGlnPfqy`Sz9QHAsH>^VWY%U)TJ;GYBui?~olJt*i`r2)?l^PyFxoe3Vq
+z`%}uoE+otxDuJd23%J=xm3C7R2U!M{%CIx{gudsB=Bl8Bx4fnGaW*HY>YXSMpY+3l
+zqEk^)*#Tp-j#e*9C3h{a0vXbuA3y<II3jNevSoTVlDC)-*q;gWsx!ho^bLs`==<mH
+zH9GNS`)Iq<YS&?@pFOLeuXlQ&v=fD0*_pIhJG)diOy^JBB}kR)U=T5hO{hunGA?5i
+z6HJM1lyTXZ;z9x2m}207r9?b|97TOU4#LFuJ?ljO`CQy|ZSerM#ELc#wV5&XweWrM
+zNGDp1cSi$dhDkqF#fv~B`rIroL@M%m?wQ9rfxdt{I*Ry913amVg9?LyPW@8TUZYqm
+G)bD>SuuQH1
+
+diff --git a/core/libs/__pycache__/metric.cpython-36.pyc b/core/libs/__pycache__/metric.cpython-36.pyc
+deleted file mode 100644
+index a8f5b370c5e6b671e18c855783fd383415af26ff..0000000000000000000000000000000000000000
+GIT binary patch
+literal 0
+HcmV?d00001
+
+literal 4442
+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
+bu6aF40Oh?@ywEF*q@a9H^<{;+>AC*}4nhhu
+
+diff --git a/core/libs/__pycache__/pyutils.cpython-36.pyc b/core/libs/__pycache__/pyutils.cpython-36.pyc
+deleted file mode 100644
+index 1285911f1c8893b7efba89b1d8b3e41a1220a1a2..0000000000000000000000000000000000000000
+GIT binary patch
+literal 0
+HcmV?d00001
+
+literal 3841
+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
+V;V}V*so<!rs298K_WSL_{{!{Q`vd?0
+
+diff --git a/core/libs/__pycache__/tools.cpython-36.pyc b/core/libs/__pycache__/tools.cpython-36.pyc
+deleted file mode 100644
+index b76359e42c6bb113835371fda9875cc6a25741e0..0000000000000000000000000000000000000000
+GIT binary patch
+literal 0
+HcmV?d00001
+
+literal 6103
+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
+Ww1V!Kj)kjK`pB7ca`=~>^1lFipFaEm
+
+diff --git a/core/libs/__pycache__/torchutils.cpython-36.pyc b/core/libs/__pycache__/torchutils.cpython-36.pyc
+deleted file mode 100644
+index f35d53e6d1c60fc5851c5a3f9aa676dd0ab49470..0000000000000000000000000000000000000000
+GIT binary patch
+literal 0
+HcmV?d00001
+
+literal 2882
+zcmbtW+io015bf@{?Ci}kiOJ38l5i0dun7T)i>!cx74zhv_yK9<Xc$jV?AgrhOuA>2
+z*cv~rCFhmT;0O2z1pGk1@_;Py1$lw0n%(uT2oe&r>e{|nbyc0y{c*S3I{fA5@0rKg
+z?`-C?q5c&Vy$eDz$y3(Df06P`^aQW_te#C{PS4q7(vtQulXlGdZoe_IdLHyS(uF>E
+z+Sil~=^e9POLk;SwvTzQE%`R{yQiRsZTZ}|+rwQQml3unA6kQ-{s2VGdR(%ekc|`e
+zkV_%0<7Us29<@+kvuB?$oAn&nw`scH=IOz`qD->nFjjy3_A7pWei^y6BV+iF`&&@-
+zXCO*8VtromN>tX!f|K%!1){P+T9pIRCY`KeeP@G>aMYCyblF>q!}<sXegX>aybVP!
+zf!KpJ4?0J%w`5n?58|;6tGE%V`jPp<h_#!>*;DzjP-qm17pt3J>|_Vq_cnI!Z?D4N
+zYH@4z$tOEeuHv0E+0{E`uA=>6nWTEHIC#-oPZM26c~;y$k805dmmS`ibHZ8>B!i?3
+zg0=NDkHS>nhRS4_-!P6I7O^tkWSVL3rTK1{2D*$3<7MHqNiEOfK{?D!rwCP;1!TN7
+zSA#iq^)?BtPnGW)TgT}`<I)PP95B#yp2o@Eei_I(3J=r*9{wB%@J%xaqBPVx2x^}+
+zajXNP4Mn#=Fuo{U4nJ{taZc^@lv@#c0Y8k!G}Z+)Ack1@Bc|?Soa@#yyNtc!0y`4V
+z)=H~{*!P_gAMp+LVCBeymRng@SS6Nlo`ZEM*4g7*-?6d*+2d6(m&2G1J4*g3q(T6Q
+zfoNM>r<fjeY`>|xSf8HPI4T_M#l}kGfm+0&S5V+l!E4}q-&Pn^(}>bs4^?a$sS2`T
+zS{k1CT)m33DRszASD=Yq8vVsYhhG#+d_{D`;rV$-(bim{XMDZ|A%e&c!YmE~(+Ywt
+zm%|k6ogjET4AXjqf}l`^>5gL*#c4W;6IwB`h>SsaVMU`BPb{<)_WTEwHwo9abO_}w
+zY9WWrqP%Uo+nXErrzj^Js*9lD6hj|1K;Vb})A)Y_jVacx%09z7A>JZs0}D79<-n<2
+zLOSvdM!hk{zW0ByPkBHg^Myj|6cF(^hG&7qG+%`>Mf2QYr+NNTG&d=I>S$rMnHE95
+z25`5`OMs<{bs4IX647+VEy^p(LcsH!!Z|!QC?nMc-1;0Qk`917g1E?|{rYsse7!bx
+zfL7G=4)jct<Ls1}rEfveh=(&&w+PvD224-<FUbB0)<cA_@JEiiNs)vWpb;@HK1V!4
+z4ce9zgiiP`?Y;vAqTFYMYrYKZehKciW!wp7Tw=>LBQ#16dYW^L(3)X{CNY8yjL-*0
+zXagg3<`|*YSzFW{ThOIEa_T#Ta#vl4bJR?+pwKflQ=s?M+aQdch2_4nqFftMB<d0l
+zTt-3M@h;YoI|!vjHDmrzSFv{)#R`ajh5})I6AIm0$Q&+T<O|})m_HWy;raQ1jLC_p
+zjRazk>?cA|uVM3b6mOuwP}f$yi8aar6cbB`F|I)emI-5Y6}F~aj=)9=!J_fhC+vhj
+z6cSzp$6m>v6I+k)ZDDQAUCD?rOjnIQq$_#lh{FO_^1i5eX+4Lq!*XjR>MOd&r>#(<
+z5re|GaM=M*ldmVZB}WR=kYO3Z^Tl|BKo@CJ>KQ^t9B-gz+zD>wYcwMmFL^0^IYkwe
+zApX@F3UbtJ2YSnN=k~e-U8IEx^&!;nPThv?!aMhCoN*UKIR*u#I5@3N^%0lw_>uNV
+z9Dz^Nol1aj1b_f%;J<(w0;CP&0-QXXxTk-?r!awh+c@+<fn1Hlfw7+?@l&|V;3?)?
+zhCegjqc|>Pl4)b*!}2T>6dlUh3yWKF6HUdaF@BxfaDyp)ruqD?-%%ey%`B3NwfYf+
+z-mF9A42D^8px%cm>OGw2<oFCU7UVA7K9o@8AKGz7J7px9;H}s9-))Q;QIiLF@VI9!
+KU0%B8Ie!Cb5?U7k
+
+diff --git a/core/train/__pycache__/make_boundary_label.cpython-36.pyc b/core/train/__pycache__/make_boundary_label.cpython-36.pyc
+deleted file mode 100644
+index 0fa72ce23f8d9e11c2948a62a3909078e8e39706..0000000000000000000000000000000000000000
+GIT binary patch
+literal 0
+HcmV?d00001
+
+literal 3275
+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
+Uvfx|D6$|l}Yw5_m(XG$_3o;W~_5c6?
+
+diff --git a/core/train/__pycache__/make_cam.cpython-36.pyc b/core/train/__pycache__/make_cam.cpython-36.pyc
+deleted file mode 100644
+index 8d9e7789f193408a8d470d3d1b02cc58d46c861f..0000000000000000000000000000000000000000
+GIT binary patch
+literal 0
+HcmV?d00001
+
+literal 2711
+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
+
+diff --git a/core/train/__pycache__/train_cam.cpython-36.pyc b/core/train/__pycache__/train_cam.cpython-36.pyc
+deleted file mode 100644
+index 18085190b1a342052f7e417abe2918a873204bd6..0000000000000000000000000000000000000000
+GIT binary patch
+literal 0
+HcmV?d00001
+
+literal 2506
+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
+
+diff --git a/core/train/__pycache__/train_libs.cpython-36.pyc b/core/train/__pycache__/train_libs.cpython-36.pyc
+deleted file mode 100644
+index 47e7ed7340bd2feb807ab6fd43886acf32df3a7e..0000000000000000000000000000000000000000
+GIT binary patch
+literal 0
+HcmV?d00001
+
+literal 2480
+zcmZ`*OK;mo5awGH^{}Jn(WF5uv_%>MvC}3+i>7T7*`gnSA`6z1Ac9eX;nETnN+fn^
+zJ67dOoNF#U=MVJ1w0~fMo_Z3{a}PbVomtwlqoNczyE`*GyEEU+P<Klu>$h>&`*Tr}
+zewWTYD$F0k%kBdq5|JaRD~nO-DnudbYpJUejp#6Hq(}^sdo6c$Vv;;?3}TT2j5#8=
+zCA%~Q8&cC(aDYdH*MN5wUiK4^i8PP~GEilp3aSx#po^JtEMGynGROfn2QpFK>PJeN
+zA6OH(MNcN$8)Z;9QYZ4DI8l#fS;867PxhC@-m;(zf-W9wGcDsp>w=I}jun&;3GSS0
+zjtkYBt@t3I-~V`I+d9`D#UzM$ek)1CVK@$Gx7eUA^ZNnWivr4xdaxh*0ngRF)MG(P
+zW$?^axJF>j^>9Rjm*e#g^}<m&>Q(!PNkEqpk9tFPuNvVgx2gw0*z2b*34HHRFoGoZ
+z`%Fxqd#T@d8JrBu@#p_z$lL3=ETvu=^fC*`NMMKk9(b@-cN$!4)*d-r?`+pLo8V5X
+zv-xPV>umEvW7}=7ZaDSF4Tl@MF&%m-H-XvOdJ1Br?mXFCb-=$`r`C2lTuBJeqqA$^
+zL%`(@&mDLao#VL`&~O{uy!h1FT;J%pb!WBqj2ljCYjvZ|t(975b;E7LvAkG&yzaK)
+zG973A8P{>uvNf*yyFG41ajyq~w!ooq<c6c&m}^LXmgt8N-M^OC@9hi^+gtUW?e-E3
+zOUa$3{V#X?m<BsyPe$D+e9o4WL;ik3!%^yH<^%$6hJcQ#cnydo8}PdbZ&9r%maNH^
+z;1m^F1?en@u|8%wJb(pc5ackCUnq1rg*+Z;f`eHs4GhT1+_6NIH|mixQQD{4Dro;8
+zw9WH+*-oskH(I7o47Qu*UqJ<m+~k@^yrHdfC8E4|K5Mv<ImA`gBfVdL!RL<$wnjgJ
+zJJL^)d<=w}!+02s(!JsM+AN`~A*+t!w9599B&KOVY>QgBqkuc~G^T!^>oMj(*J^M9
+zdI_bMQEG`}gEXLwtL^nVFV`3gXd1>NhtinZD*ZrM8D>=^tY8%hAT#n2DlCE_*yzp_
+zt^$`;fJkytuE48_u`Fu}y$xI+p}+?*oIw)7LWD7c<VFSwlsmQ=00f{=plPV@K+%Vm
+zBE2x_3eng~ntPS$niJ)sbfleF$b$s{1{z%sz!4S%DETHY1TT|#1W^sW$c8k4D{#H%
+z4Tm1rk~lgXU%^&T#S%UZbuZixM$0ptrYAi^Pq6WDEAm+CiXJfi2cA<rieQ<3hU6xm
+zQH;*_p^|fUi^euBquMPbSAcYl7F?vUZR-LKaYyLVspu>8Yt$$Yy_aqXKzaxso5!be
+zg3q}#Z@{)0LYD<TrfdRAmu315$b4-0_~3{riN?=i0%ZZ87KplXRhp<siTYNVNXM#Z
+z;}X$8rVAO+Ihg^noR9&XlL2NVFJwUHWVp`~GN5y^0?3L&2J{`7OiCbI0NL5?%D`C^
+z+854ii+rdw$5sd1*6l{j*y+bW7p$)N#EU{mhG4vq>9lCzhYaFP??PC{<&0bN{XOdW
+zhg1A=o-)_ISZZT~n_}KiF{I;sroI_Jo?>{%rECol;fG*c$(By!B`hG-PB;vve?vOa
+zuRvK4Tj>@&Lf~uWMNod+I$J<5w%`^tOG9oPP|OWpNJUF#coUxA_afK})A?*!5XtNA
+zhinf#9tU^eL<avgB&l*;KKoT<>Hu$6%IF$;CK3g6{GCKO13(1;Fg*lEgx&aW*yqAQ
+zzXf~r0T5fJ4{=aw4OuHl@Wgp1E@i&XxzYqpCNf)r>#xDemYcST4R}O6MlYZxQKVIz
+rVXG3=AUqZN=gz^e85RA{{0=%K{Gqsyt$<;rLoKQ1MYCiT&FlXHvQvdh
+
+diff --git a/core/train/make_boundary_label.py b/core/train/make_boundary_label.py
+index db68dd8..59ee2e3 100644
+--- a/core/train/make_boundary_label.py
++++ b/core/train/make_boundary_label.py
+@@ -22,7 +22,28 @@ def _work(process_id, infer_dataset, args):
+             img_name = name[0]
+             img = img[0].numpy()
+ 
+-            cam_dict = np.load(os.path.join(args.cam_out_dir, img_name + '.npy'), allow_pickle=True).item()
++            cam_dict = np.load(
++                os.path.join(args.cam_out_dir, img_name + '.npy'),
++                allow_pickle=True
++            ).item()
++
++            # 纯背景图片：直接生成全背景标签
++            if cam_dict.get("is_background", False):
++                bg_label = np.zeros(
++                    img.shape[:2], dtype=np.uint8
++                )
++
++                imageio.imwrite(
++                    os.path.join(args.cam_vis_dir, img_name + '.png'),
++                    bg_label
++                )
++
++                imageio.imwrite(
++                    os.path.join(args.boundary_label_dir, img_name + '.png'),
++                    bg_label
++                )
++
++                continue
+ 
+             cams = cam_dict['high_res']
+             keys = np.pad(cam_dict['keys'] + 1, (1, 0), mode='constant')
+@@ -44,6 +65,11 @@ def _work(process_id, infer_dataset, args):
+             conf[fg_conf == 0] = 255
+             conf[bg_conf + fg_conf == 0] = 0
+ 
++            # S-EOR每张图只有一个正类别
++            # 所有非零类别统一作为显著前景
++            # 255仍然保留为IGNORE
++            conf[(conf > 0) & (conf < 255)] = 1
++
+             imageio.imwrite(os.path.join(args.cam_vis_dir, img_name + '.png'),
+                             conf.astype(np.uint8))  # 边界CAM可视化？
+ 
+@@ -81,7 +107,7 @@ def _work(process_id, infer_dataset, args):
+             imageio.imwrite(os.path.join(args.boundary_label_dir, img_name + '.png'),
+                             boundary_label)
+ 
+-            if process_id == n_gpus - 1 and iter % (len(databin) // 20) == 0:
++            if process_id == n_gpus - 1 and iter % max(1, len(databin) // 20) == 0:
+                 print("%d " % ((5 * iter + 1) // (len(databin) // 20)), end='')
+ 
+ 
+diff --git a/core/train/make_cam.py b/core/train/make_cam.py
+index 272de67..0e63de1 100644
+--- a/core/train/make_cam.py
++++ b/core/train/make_cam.py
+@@ -28,6 +28,23 @@ def _work(process_id, model, dataset, args):
+             label = label[0]
+             size = size
+ 
++            valid_cat = torch.nonzero(
++                label > 0, as_tuple=False
++            ).flatten()
++
++            # 纯背景图片：不运行CAM推理
++            if valid_cat.numel() == 0:
++                np.save(
++                    os.path.join(args.cam_out_dir, img_name + '.npy'),
++                    {
++                        "keys": valid_cat.cpu(),
++                        "cam": np.empty((0, 0, 0), dtype=np.float32),
++                        "high_res": np.empty((0, 0, 0), dtype=np.float32),
++                        "is_background": True
++                    }
++                )
++                continue
++
+             strided_size = imutils.get_strided_size(size, 4)
+             strided_up_size = imutils.get_strided_up_size(size, 16)
+ 
+@@ -41,8 +58,6 @@ def _work(process_id, model, dataset, args):
+                                          mode='bilinear', align_corners=False) for o in outputs]
+             highres_cam = torch.sum(torch.stack(highres_cam, 0), 0)[:, 0, :size[0], :size[1]]
+ 
+-            valid_cat = torch.nonzero(label)[:, 0]
+-
+             strided_cam = strided_cam[valid_cat]
+             strided_cam /= F.adaptive_max_pool2d(strided_cam, (1, 1)) + 1e-5
+ 
+@@ -50,10 +65,17 @@ def _work(process_id, model, dataset, args):
+             highres_cam /= F.adaptive_max_pool2d(highres_cam, (1, 1)) + 1e-5
+ 
+             # save cams
+-            np.save(os.path.join(args.cam_out_dir, img_name + '.npy'),
+-                    {"keys": valid_cat, "cam": strided_cam.cpu(), "high_res": highres_cam.cpu().numpy()})
+-
+-            if process_id == n_gpus - 1 and iter % (len(databin) // 20) == 0:
++            np.save(
++                os.path.join(args.cam_out_dir, img_name + '.npy'),
++                {
++                    "keys": valid_cat.cpu(),
++                    "cam": strided_cam.cpu(),
++                    "high_res": highres_cam.cpu().numpy(),
++                    "is_background": False
++                }
++            )
++
++            if process_id == n_gpus - 1 and iter % max(1, len(databin) // 20) == 0:
+                 print("%d " % ((5 * iter + 1) // (len(databin) // 20)), end='')
+ 
+ 
+diff --git a/core/train/trainer_SSBANet.py b/core/train/trainer_SSBANet.py
+index 1e11eef..053c017 100644
+--- a/core/train/trainer_SSBANet.py
++++ b/core/train/trainer_SSBANet.py
+@@ -1,162 +1,165 @@
+-from config.config import cfg
+-from core.train.train_libs import print_train_hyper_params, parser_optimizer, parser_lr_schedule, train_epoch_visualize
+-from core.data.data_loader_fetch4 import load_train_data
+-from core.libs import Accuracy, mk_dirs_r, set_logger
+-from model.loss_function.train_loss import LocalSaliencyCoherence
+-from model.loss_function.train_loss import smoothness_loss
+-import torch
+-
+-torch.manual_seed(cfg.CUDNN.SEED)
+-torch.backends.cudnn.benchmark = cfg.CUDNN.BENCHMARK
+-torch.backends.cudnn.deterministic = cfg.CUDNN.DETERMINISTIC
+-
+-from torch.cuda.amp import GradScaler
+-from torch.utils.tensorboard import SummaryWriter
+-
+-import os
+-import time
+-import torch.nn.functional as F
+-
+-logger = set_logger()
+-scaler = GradScaler()
+-
+-
+-class Trainer:
+-    def __init__(self, model):
+-        print_train_hyper_params(cfg, logger)
+-
+-        self.model = model.cuda()
+-        self.optimizer = parser_optimizer(cfg, self.model)
+-
+-        self.loss_fn = torch.nn.BCELoss().cuda()
+-
+-        # Ref “2021 Structure-Consistent Weakly Supervised Salient Object Detection with Local Saliency Coherence”
+-        self.loss_lsc = LocalSaliencyCoherence().cuda()
+-        self.loss_lsc_kernels_desc_defaults = [{"weight": 1, "xy": 6, "rgb": 0.1}]
+-        self.loss_lsc_radius = 5
+-
+-        self.smooth_loss = smoothness_loss(size_average=True)
+-        self.train_loader, self.train_dt_size = load_train_data()
+-
+-        self.writer = SummaryWriter(cfg.LOG.SAVE_DIR)
+-
+-        # training initialization
+-        mk_dirs_r(cfg.LOG.SAVE_DIR)
+-        mk_dirs_r(cfg.CKPT.SAVE_DIR)
+-
+-        self.current_epoch = 0
+-        self.lr_scheduler = parser_lr_schedule(cfg, self.optimizer)
+-
+-    def __train(self):
+-        """
+-            employ the mixed precision strategy to perform train procedure for one epoch
+-            return: the epoch's training score
+-        """
+-        acc = Accuracy()
+-
+-        self.model.train()
+-
+-        for itr, (images, masks, gts, edges, grays) in enumerate(self.train_loader):
+-
+-            images, masks, gts, edges, grays = images.cuda().float(), masks.cuda(), gts.cuda(), edges.cuda(
+-                non_blocking=True).squeeze(), grays.cuda()
+-
+-            # forward
+-            self.optimizer.zero_grad()
+-
+-            img_size = images.size(2) * images.size(3) * images.size(0)
+-            ratio = img_size / torch.sum(masks)  # ratio约15.6
+-
+-            boundary_map, sal_map = self.model(images)
+-
+-            #  Boundary loss
+-            boundary_map = boundary_map.squeeze().clamp(min=1e-4, max=1 - 1e-4)
+-            mask_bg_ground = (edges == 0).type(torch.float32)
+-            mask_fg_ground = (edges == 50).type(torch.float32)
+-            mask_boundary = ((edges == 100) | (edges == 150)).type(torch.float32)
+-
+-            loss_bg_ground = (-torch.log(1 - boundary_map) * mask_bg_ground).sum() / (mask_bg_ground.sum() + 1)
+-            loss_fg_ground = (-torch.log(1 - boundary_map) * mask_fg_ground).sum() / (mask_fg_ground.sum() + 1)
+-            loss_ground = (loss_fg_ground + loss_bg_ground) / 2
+-            loss_boundary = (-torch.log(boundary_map) * torch.pow(boundary_map.detach(), 0.5) * mask_boundary).sum() / (
+-                    mask_boundary.sum() + 1)
+-
+-            edge_loss = (loss_ground + loss_boundary)
+-
+-            # Scribble supervision
+-            sal_ref_prob = torch.sigmoid(sal_map)
+-            sal_ref_prob_ = sal_ref_prob * masks
+-
+-            smoothLoss_sal_ref = 0.3 * self.smooth_loss(torch.sigmoid(sal_map), grays)
+-            loss_ref = ratio * self.loss_fn(sal_ref_prob_, gts * masks) + smoothLoss_sal_ref
+-
+-            # LSC loss
+-            image_s = F.interpolate(images, scale_factor=0.25, mode='bilinear', align_corners=True)
+-            sample = {'rgb': image_s}
+-
+-            sal_ref_prob_s = F.interpolate(sal_ref_prob, scale_factor=0.25, mode='bilinear', align_corners=True)
+-            loss_ref_lsc = \
+-                self.loss_lsc(sal_ref_prob_s, self.loss_lsc_kernels_desc_defaults, self.loss_lsc_radius, sample,
+-                              image_s.shape[2],
+-                              image_s.shape[3])['loss']
+-
+-            loss = edge_loss + loss_ref + loss_ref_lsc
+-
+-            scaler.scale(loss).backward()
+-            scaler.step(self.optimizer)
+-            scaler.update()
+-
+-            if cfg.TRAIN.LR_SCHEDULE.upper() == 'poly'.upper():
+-                self.lr_scheduler.step()
+-
+-            batch_log = acc.cal_mini_batch_acc(pred=sal_ref_prob, target=gts, loss=loss.item())
+-            batch_log = "Training epochs:{}/{}, steps:{}/{}, {}".format(self.current_epoch, cfg.TRAIN.EPOCHS, itr + 1,
+-                                                                        self.train_dt_size, batch_log)
+-            logger.debug(batch_log)
+-
+-        return acc.cal_train_epoch_acc()
+-
+-    def run(self):
+-        tic = time.time()
+-
+-        logger.info('Start training...')
+-
+-        for epoch in range(cfg.TRAIN.EPOCHS):
+-            self.current_epoch += 1
+-
+-            "training one epoch"
+-            # ------------------------------------------------------------------------------------------
+-            start_time = time.time()
+-            train_score, train_logs = self.__train()
+-            end_time = time.time()
+-
+-            # generate logs
+-            train_score.append(self.optimizer.state_dict()['param_groups'][0]['lr'])
+-            epoch_train_time = (end_time - start_time) / 60
+-            train_score.append(epoch_train_time)
+-            train_logs = "Training epochs:{}/{}, {}, elapsed time:{:.2f} min".format(self.current_epoch,
+-                                                                                     cfg.TRAIN.EPOCHS,
+-                                                                                     train_logs,
+-                                                                                     epoch_train_time)
+-            """display and save training and validation logs"""
+-            logger.debug('--' * 60)
+-            logger.warning('Epoch training logs:')
+-            logger.debug(train_logs)
+-            logger.debug('--' * 60)
+-
+-            train_epoch_visualize(curr_epoch=self.current_epoch, writer=self.writer, train_score=train_score)
+-
+-            if self.current_epoch >= cfg.CKPT.NUM:
+-                # if self.current_epoch % 10 == 0:
+-                weight_path = os.path.join(cfg.CKPT.SAVE_DIR, '%d-ckpt.pth' % self.current_epoch)
+-                all_states = {"net": self.model.state_dict(), cfg.TRAIN.OPTIMIZER: self.optimizer.state_dict(),
+-                              "epoch": epoch}
+-                torch.save(obj=all_states, f=weight_path)
+-
+-                # adjust learning rate after each epoch complete train-eval procedure
+-                if cfg.TRAIN.LR_SCHEDULE.upper() != 'poly'.upper():
+-                    self.lr_scheduler.step()
+-
+-        toc = time.time()
+-        logger.error('<<<<<<<<<<<<<< End Training >>>>>>>>>>>>>>')
+-        logger.info('Total elapsed time is {:.2f} hours.'.format((toc - tic) / 3600))
++from config.config import cfg
++from core.train.train_libs import print_train_hyper_params, parser_optimizer, parser_lr_schedule, train_epoch_visualize
++from core.data.data_loader_fetch4 import load_train_data
++from core.libs import Accuracy, mk_dirs_r, set_logger
++from model.loss_function.train_loss import LocalSaliencyCoherence
++from model.loss_function.train_loss import smoothness_loss
++import torch
++
++torch.manual_seed(cfg.CUDNN.SEED)
++torch.backends.cudnn.benchmark = cfg.CUDNN.BENCHMARK
++torch.backends.cudnn.deterministic = cfg.CUDNN.DETERMINISTIC
++
++from torch.cuda.amp import GradScaler
++from torch.utils.tensorboard import SummaryWriter
++
++import os
++import time
++import torch.nn.functional as F
++
++logger = set_logger()
++scaler = GradScaler()
++
++
++class Trainer:
++    def __init__(self, model):
++        print_train_hyper_params(cfg, logger)
++
++        self.model = model.cuda()
++        self.optimizer = parser_optimizer(cfg, self.model)
++
++        self.loss_fn = torch.nn.BCELoss().cuda()
++
++        # Ref “2021 Structure-Consistent Weakly Supervised Salient Object Detection with Local Saliency Coherence”
++        self.loss_lsc = LocalSaliencyCoherence().cuda()
++        self.loss_lsc_kernels_desc_defaults = [{"weight": 1, "xy": 6, "rgb": 0.1}]
++        self.loss_lsc_radius = 5
++
++        self.smooth_loss = smoothness_loss(size_average=True)
++        self.train_loader, self.train_dt_size = load_train_data()
++
++        self.writer = SummaryWriter(cfg.LOG.SAVE_DIR)
++
++        # training initialization
++        mk_dirs_r(cfg.LOG.SAVE_DIR)
++        mk_dirs_r(cfg.CKPT.SAVE_DIR)
++
++        self.current_epoch = 0
++        self.lr_scheduler = parser_lr_schedule(cfg, self.optimizer)
++
++    def __train(self):
++        """
++            employ the mixed precision strategy to perform train procedure for one epoch
++            return: the epoch's training score
++        """
++        acc = Accuracy()
++
++        self.model.train()
++
++        for itr, (images, masks, gts, edges, grays) in enumerate(self.train_loader):
++
++            images, masks, gts, edges, grays = images.cuda().float(), masks.cuda(), gts.cuda(), edges.cuda(
++                non_blocking=True).squeeze(1), grays.cuda()
++
++            # forward
++            self.optimizer.zero_grad()
++
++            img_size = images.size(2) * images.size(3) * images.size(0)
++            valid_pixel_count = torch.sum(masks).clamp_min(1.0)
++            ratio = img_size / valid_pixel_count
++
++            boundary_map, sal_map = self.model(images)
++
++            #  Boundary loss
++            boundary_map = torch.sigmoid(boundary_map).squeeze(1).clamp(
++                min=1e-4, max=1 - 1e-4
++            )
++            mask_bg_ground = (edges == 0).type(torch.float32)
++            mask_fg_ground = (edges == 50).type(torch.float32)
++            mask_boundary = ((edges == 100) | (edges == 150)).type(torch.float32)
++
++            loss_bg_ground = (-torch.log(1 - boundary_map) * mask_bg_ground).sum() / (mask_bg_ground.sum() + 1)
++            loss_fg_ground = (-torch.log(1 - boundary_map) * mask_fg_ground).sum() / (mask_fg_ground.sum() + 1)
++            loss_ground = (loss_fg_ground + loss_bg_ground) / 2
++            loss_boundary = (-torch.log(boundary_map) * torch.pow(boundary_map.detach(), 0.5) * mask_boundary).sum() / (
++                    mask_boundary.sum() + 1)
++
++            edge_loss = (loss_ground + loss_boundary)
++
++            # Scribble supervision
++            sal_ref_prob = torch.sigmoid(sal_map)
++            sal_ref_prob_ = sal_ref_prob * masks
++
++            smoothLoss_sal_ref = 0.3 * self.smooth_loss(torch.sigmoid(sal_map), grays)
++            loss_ref = ratio * self.loss_fn(sal_ref_prob_, gts * masks) + smoothLoss_sal_ref
++
++            # LSC loss
++            image_s = F.interpolate(images, scale_factor=0.25, mode='bilinear', align_corners=True)
++            sample = {'rgb': image_s}
++
++            sal_ref_prob_s = F.interpolate(sal_ref_prob, scale_factor=0.25, mode='bilinear', align_corners=True)
++            loss_ref_lsc = \
++                self.loss_lsc(sal_ref_prob_s, self.loss_lsc_kernels_desc_defaults, self.loss_lsc_radius, sample,
++                              image_s.shape[2],
++                              image_s.shape[3])['loss']
++
++            loss = edge_loss + loss_ref + loss_ref_lsc
++
++            scaler.scale(loss).backward()
++            scaler.step(self.optimizer)
++            scaler.update()
++
++            if cfg.TRAIN.LR_SCHEDULE.upper() == 'poly'.upper():
++                self.lr_scheduler.step()
++
++            batch_log = acc.cal_mini_batch_acc(pred=sal_map, target=gts, loss=loss.item())
++            batch_log = "Training epochs:{}/{}, steps:{}/{}, {}".format(self.current_epoch, cfg.TRAIN.EPOCHS, itr + 1,
++                                                                        self.train_dt_size, batch_log)
++            logger.debug(batch_log)
++
++        return acc.cal_train_epoch_acc()
++
++    def run(self):
++        tic = time.time()
++
++        logger.info('Start training...')
++
++        for epoch in range(cfg.TRAIN.EPOCHS):
++            self.current_epoch += 1
++
++            "training one epoch"
++            # ------------------------------------------------------------------------------------------
++            start_time = time.time()
++            train_score, train_logs = self.__train()
++            end_time = time.time()
++
++            # generate logs
++            train_score.append(self.optimizer.state_dict()['param_groups'][0]['lr'])
++            epoch_train_time = (end_time - start_time) / 60
++            train_score.append(epoch_train_time)
++            train_logs = "Training epochs:{}/{}, {}, elapsed time:{:.2f} min".format(self.current_epoch,
++                                                                                     cfg.TRAIN.EPOCHS,
++                                                                                     train_logs,
++                                                                                     epoch_train_time)
++            """display and save training and validation logs"""
++            logger.debug('--' * 60)
++            logger.warning('Epoch training logs:')
++            logger.debug(train_logs)
++            logger.debug('--' * 60)
++
++            train_epoch_visualize(curr_epoch=self.current_epoch, writer=self.writer, train_score=train_score)
++
++            if self.current_epoch >= cfg.CKPT.NUM:
++                # if self.current_epoch % 10 == 0:
++                weight_path = os.path.join(cfg.CKPT.SAVE_DIR, '%d-ckpt.pth' % self.current_epoch)
++                all_states = {"net": self.model.state_dict(), cfg.TRAIN.OPTIMIZER: self.optimizer.state_dict(),
++                              "epoch": epoch}
++                torch.save(obj=all_states, f=weight_path)
++
++                # adjust learning rate after each epoch complete train-eval procedure
++                if cfg.TRAIN.LR_SCHEDULE.upper() != 'poly'.upper():
++                    self.lr_scheduler.step()
++
++        toc = time.time()
++        logger.error('<<<<<<<<<<<<<< End Training >>>>>>>>>>>>>>')
++        logger.info('Total elapsed time is {:.2f} hours.'.format((toc - tic) / 3600))
+diff --git a/model/loss_function/__pycache__/train_loss.cpython-36.pyc b/model/loss_function/__pycache__/train_loss.cpython-36.pyc
+deleted file mode 100644
+index 5311fae77c8301c9a0c1dc0093649f2f6fa2d60f..0000000000000000000000000000000000000000
+GIT binary patch
+literal 0
+HcmV?d00001
+
+literal 12539
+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
+bZ>s{D=KM;bGCwzedhr*u#|r9~D?Rpq8_1&k
+
+diff --git a/model/modules/__pycache__/model_libs.cpython-36.pyc b/model/modules/__pycache__/model_libs.cpython-36.pyc
+deleted file mode 100644
+index c04b0b076b65d0db89da144092601dbf83e3d4d4..0000000000000000000000000000000000000000
+GIT binary patch
+literal 0
+HcmV?d00001
+
+literal 21374
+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
+a4^;M54p)v<E>>nM=PD1<D|`mWivJJe+Qshx
+
+diff --git a/model/networks/__pycache__/resnet50_cam.cpython-36.pyc b/model/networks/__pycache__/resnet50_cam.cpython-36.pyc
+deleted file mode 100644
+index 83d3424fc62389e337424bcb1a928cf698daee83..0000000000000000000000000000000000000000
+GIT binary patch
+literal 0
+HcmV?d00001
+
+literal 2499
+zcmb7FOK;mo5Z>iW6!nPWIEkI6Ee|bP296NhNe)4frf}dCMdB8*fdH%nme#Ih(iEvI
+zDZe0}WFRM>`YZAu`U`sOaj!l3)?SOE?aYdj)3ldT+TqOZaCc|FZ)R5;4M+d_*YDS=
+zg#1F@c?{4WL(89mV1&_x#MGxs(_$Lyz5%+Hn0?E)D0=8grEmMT(rHrlt4|3tn0ZQ=
+z$!YA2b-%{wCh@Fun2~IFR60c_I=jOnN^-F57d+qK#l1Tn9G^aVspOA9;RJW!Yi~%G
+zGRm}5+t-=Sj8g);F_{H#lhv8cs;AVqn8Rw&Q+Y!S;@hxtL+Wc^KJU<SN_<<;aEbg!
+z5Cs`SkYfTN&=Co=LXQom!8GQX2DVX{u{9#G5m%J7m8>f1C|Mhu;8&mdHO4qkb7o&s
+zc57x|R`wj&SD3{ra9ptUGXuVvhrX*YXB}D-S_|4-&rtr?%CY$#RrYm8Ah_B_?~k{?
+z{rr6A+b_1xHHhXM<MTA%83<m8FiJU-mAnuU<9S4EaJUQ(>u~bMP88;zAxyB}5qLJ<
+zf;98tfD35{L6k;C5J<Ww@W`Ysc%C9)QcF|mZ1UGbo)%G<NVAir`^!?_NtdM|crx@W
+z{qS&*Wr=Sk;Sm?h(#ngl$CpccrL<Q{d$qJzOZ#qV!+Q;;USZPdBw?OM-3YekJkQuL
+z;m@MHkoHd4+1trdE^8@2NREP#G0rf^oF`p)SA#%(8U%02@AscR*zO-~e)DAe#pZ2z
+z-5#vm-oLxu&lpc&0O)v-iM@P#8fnl8`|ZJzs6qUYF(khRf>4KAw58pob=tz8HV^u7
+z9k|w>9$E(x!3XoI0&NXi{u2lQmW%+%6QD{=QH!-PQI<aIHzpdRCz>J;9ce&OjcGR^
+z@0f9Bp6DYTzOT%a6TPtG>PU|rXf<Xo67{Bwgh39n8ne!{$r!8&U*T%Xqh5M87RfyP
+zV2qA*c+;XDH%1ibX`g9oU(Iq~kkzcos$=ZM%)YcCkTZ%x>z<C7A=_kS03bwZPhRe1
+z!?XY%b&?_D0dxyRQYv*8^|t^Wdyn%0=(zxblJmdd5uc*==TuXscS&5qmF7W6i}51t
+z?24<{gMdi7E}d|{7a-$Sn5bi)sfrC`K-MjQjMCVT_yLf6Hw1PgI=<Np2jIN`IwZqQ
+zHPNB8_P9uS;#b3>Kze7X_y~q3;$w8GbTe@f3bqJFj$=e~XcL;F8*~B4@d>r*O=@dR
+z(CgZ94T({HGvfvB0JBQ*q6^CZ;YG;_z(2MTjiMSmacznc1MC4mZ4t@|)5r8WvP-cH
+zFf)#SaHACdT`mM*<f^<}a*JK=&LVapAt1rrD0c<#XZxJB9k+Z2p$PlD;KDt8;C{EV
+z<gP8bFPGe}Ucnp(nG0u@XCik)!QD(my(kS6H|j&~yJ5=QZW0X!oK1QzCRMbUkO|TE
+z8W(Vj&!FQ1Yw<al(!zpMVkfNw9`$w$(Zms_J4`!>T9}AA>@aXiPgD4cHqP}PoTfU9
+zJ1~;BKoFw@Q)@wfU(=4O2%qxVnxTit&Cq)Y#^DXb5AI3Gt|#P`bE5J!&|f!SPRERY
+zjoo?)_b6bZZLE8yXuvcAcOaeF8RxPgpv*>4kAj|n^uZGD=@YUVShge`{3{?;{U3v8
+zj!8x69Pn_CP6AP5|F{xoabN}%$U_yym?~Y>i!tqLuur<-8PZ6g?1~%UEAFHC0E9;;
+z$NS#N&a1`3odi?AWKF&f{<*4-+VKJ&?SDCWbjz#a6_f(k;0khrU_wdI>p}2(7$%bu
+zRhb2XC+?wmfC2%Ljk4}{c#;Ic#Tmg~KSU=?WihSJxdWE1)m!#;yX9D_->XYo)sS|Y
+zPPlbtYPR1Y*(%PXNLlS<g13`sC!f@prn*+z(+f&nqT&{~OY6DHFSX3Y&L)~FG4{hr
+QxR0=0s?9+qQ9oPz8_1Gb_y7O^
+
+diff --git a/model/networks/resnet50_cam.py b/model/networks/resnet50_cam.py
+index f656f9d..cf427d7 100644
+--- a/model/networks/resnet50_cam.py
++++ b/model/networks/resnet50_cam.py
+@@ -62,11 +62,16 @@ class CAM(nn.Module):
+         return x.detach()
+ 
+     def train(self, mode=True):
++        super().train(mode)
++
+         for p in self.resnet50.conv1.parameters():
+             p.requires_grad = False
++
+         for p in self.resnet50.bn1.parameters():
+             p.requires_grad = False
+ 
++        return self
++
+     def trainable_parameters(self):
+ 
+         return list(self.backbone.parameters()), list(self.newly_added.parameters())
+diff --git a/tools/run_boundary_s_eor_tf030.py b/tools/run_boundary_s_eor_tf030.py
+new file mode 100644
+index 0000000..08d8ca5
+--- /dev/null
++++ b/tools/run_boundary_s_eor_tf030.py
+@@ -0,0 +1,139 @@
++import os
++import sys
++import time
++import torch
++import multiprocessing
++from types import SimpleNamespace
++
++PROJECT_ROOT = os.path.dirname(
++    os.path.dirname(os.path.abspath(__file__))
++)
++
++sys.path.insert(0, PROJECT_ROOT)
++
++from config.config import cfg
++from core.train import make_boundary_label
++
++# 原始数据集
++DATA = (
++    "/home/data2/XintongHu/GeleNet/datasets/"
++    "weak_downloads_20261119/SBA-Net_S-EOR/"
++    "inspection_extracted_v1/S-EOR/train"
++)
++
++MEAN = (
++    "/home/data2/XintongHu/GeleNet/datasets/"
++    "weak_downloads_20261119/SBA-Net_S-EOR/"
++    "inspection_extracted_v1/S-EOR/S-EOR-mean-std.mat"
++)
++
++# 使用已经完成的CAM，不重新生成
++CAM_DIR = (
++    "/home/data2/XintongHu/GeleNet/experiments/"
++    "sbanet_s_eor_prep_20261203_024551/cam"
++)
++
++
++def main():
++
++    # GPU安全检查
++    assert os.environ.get("CUDA_VISIBLE_DEVICES") == "1"
++    assert torch.cuda.is_available()
++    assert torch.cuda.device_count() == 1
++
++    print("GPU:", torch.cuda.get_device_name(0), flush=True)
++
++    assert os.path.isdir(DATA)
++    assert os.path.isfile(MEAN)
++    assert os.path.isdir(CAM_DIR)
++
++    # 检查CAM数量
++    cam_files = [
++        f for f in os.listdir(CAM_DIR)
++        if f.endswith(".npy")
++    ]
++
++    assert len(cam_files) == 1400, (
++        f"CAM数量异常: {len(cam_files)}"
++    )
++
++    # 新建独立实验目录
++    ts = time.strftime("%Y%m%d_%H%M%S")
++
++    EXP = (
++        "/home/data2/XintongHu/GeleNet/experiments/"
++        "sbanet_s_eor_boundary_tf030_" + ts
++    )
++
++    cam_vis_dir = os.path.join(EXP, "cam_vis")
++    boundary_label_dir = os.path.join(EXP, "boundary_label")
++
++    os.makedirs(cam_vis_dir, exist_ok=False)
++    os.makedirs(boundary_label_dir, exist_ok=False)
++
++    # 配置数据集
++    cfg.DATASET.TRAIN_SET = DATA
++    cfg.DATASET.MEAN_STD = MEAN
++
++    # 只生成Boundary，不运行make_cam
++    args = SimpleNamespace(
++        seed=5,
++
++        cam_weights_name="NOT_USED_CAM_ALREADY_EXISTS",
++        cam_out_dir=CAM_DIR,
++        cam_vis_dir=cam_vis_dir,
++        boundary_label_dir=boundary_label_dir,
++
++        # 论文参数
++        conf_fg_thres=0.30,
++        conf_bg_thres=0.07,
++
++        window_size=13,
++        theta_scale=0.30,
++        theta_diff=0.10,
++
++        boundary_labels={
++            "BG": 0,
++            "FG": 50,
++            "BOUNDARY_FG_FG": 100,
++            "BOUNDARY_FG_BG": 150,
++            "IGNORE": 200
++        }
++    )
++
++    print("=" * 70, flush=True)
++    print("S-EOR BOUNDARY REGENERATION", flush=True)
++    print("CAM:", CAM_DIR, flush=True)
++    print("CAM数量:", len(cam_files), flush=True)
++    print("前景阈值:", args.conf_fg_thres, flush=True)
++    print("背景阈值:", args.conf_bg_thres, flush=True)
++    print("Window:", args.window_size, flush=True)
++    print("theta_scale:", args.theta_scale, flush=True)
++    print("theta_diff:", args.theta_diff, flush=True)
++    print("GPU: Physical GPU 1", flush=True)
++    print("输出目录:", EXP, flush=True)
++    print("=" * 70, flush=True)
++
++    print("\n开始重新生成Boundary Label...", flush=True)
++
++    make_boundary_label.run(args)
++
++    # 检查生成数量
++    boundaries = [
++        f for f in os.listdir(boundary_label_dir)
++        if f.endswith(".png")
++    ]
++
++    assert len(boundaries) == 1400, (
++        f"Boundary数量异常: {len(boundaries)}"
++    )
++
++    print("\nBOUNDARY REGENERATION DONE", flush=True)
++    print("Boundary数量:", len(boundaries), flush=True)
++    print("实验目录:", EXP, flush=True)
++    print("Boundary目录:", boundary_label_dir, flush=True)
++
++
++if __name__ == "__main__":
++    multiprocessing.freeze_support()
++    main()
+diff --git a/tools/run_full_prep_s_eor.py b/tools/run_full_prep_s_eor.py
+new file mode 100644
+index 0000000..bf226d1
+--- /dev/null
++++ b/tools/run_full_prep_s_eor.py
+@@ -0,0 +1,101 @@
++import os
++import sys
++import time
++import torch
++import multiprocessing
++from types import SimpleNamespace
++
++PROJECT_ROOT = os.path.dirname(
++    os.path.dirname(os.path.abspath(__file__))
++)
++
++if PROJECT_ROOT not in sys.path:
++    sys.path.insert(0, PROJECT_ROOT)
++
++from config.config import cfg
++from core.train import make_cam, make_boundary_label
++
++
++DATA = "/home/data2/XintongHu/GeleNet/datasets/weak_downloads_20261119/SBA-Net_S-EOR/inspection_extracted_v1/S-EOR/train"
++
++MEAN = "/home/data2/XintongHu/GeleNet/datasets/weak_downloads_20261119/SBA-Net_S-EOR/inspection_extracted_v1/S-EOR/S-EOR-mean-std.mat"
++
++CKPT = "/home/data2/XintongHu/GeleNet/experiments/sbanet_A_cam_20261202_172156/checkpoints/res50_cam_attention.pth"
++
++
++def main():
++
++    # 强制检查：只允许使用物理GPU 1
++    assert os.environ.get("CUDA_VISIBLE_DEVICES") == "1", \
++        "CUDA_VISIBLE_DEVICES 必须设置为 1"
++
++    assert torch.cuda.is_available()
++    assert torch.cuda.device_count() == 1
++
++    print("GPU:", torch.cuda.get_device_name(0), flush=True)
++    print("可见GPU数量:", torch.cuda.device_count(), flush=True)
++
++    assert os.path.isdir(DATA)
++    assert os.path.isfile(MEAN)
++    assert os.path.isfile(CKPT)
++
++    ts = time.strftime("%Y%m%d_%H%M%S")
++
++    EXP = os.path.join(
++        "/home/data2/XintongHu/GeleNet/experiments",
++        "sbanet_s_eor_prep_" + ts
++    )
++
++    cam_out_dir = os.path.join(EXP, "cam")
++    cam_vis_dir = os.path.join(EXP, "cam_vis")
++    boundary_label_dir = os.path.join(EXP, "boundary_label")
++
++    os.makedirs(cam_out_dir, exist_ok=True)
++    os.makedirs(cam_vis_dir, exist_ok=True)
++    os.makedirs(boundary_label_dir, exist_ok=True)
++
++    cfg.DATASET.TRAIN_SET = DATA
++    cfg.DATASET.MEAN_STD = MEAN
++
++    args = SimpleNamespace(
++        seed=5,
++        cam_weights_name=CKPT,
++        cam_out_dir=cam_out_dir,
++        cam_vis_dir=cam_vis_dir,
++        boundary_label_dir=boundary_label_dir,
++        conf_fg_thres=0.20,
++        conf_bg_thres=0.07,
++        window_size=13,
++        theta_scale=0.30,
++        theta_diff=0.10,
++        boundary_labels={
++            'BG': 0,
++            'FG': 50,
++            'BOUNDARY_FG_FG': 100,
++            'BOUNDARY_FG_BG': 150,
++            'IGNORE': 200
++        }
++    )
++
++    print("=" * 70, flush=True)
++    print("S-EOR FULL PREPARATION", flush=True)
++    print("Experiment:", EXP, flush=True)
++    print("GPU: Physical GPU 1", flush=True)
++    print("Images: 1400", flush=True)
++    print("=" * 70, flush=True)
++
++    print("\n[1/2] Generating CAM...", flush=True)
++
++    make_cam.run(args)
++
++    print("\n[2/2] Generating Boundary Labels...", flush=True)
++
++    make_boundary_label.run(args)
++
++    print("\nFULL PREPARATION DONE", flush=True)
++    print("Experiment:", EXP, flush=True)
++
++
++if __name__ == '__main__':
++    multiprocessing.freeze_support()
++    main()
+diff --git a/tools/run_full_prep_s_eor_normfix_tf030.py b/tools/run_full_prep_s_eor_normfix_tf030.py
+new file mode 100644
+index 0000000..e99ea06
+--- /dev/null
++++ b/tools/run_full_prep_s_eor_normfix_tf030.py
+@@ -0,0 +1,101 @@
++import os
++import sys
++import time
++import torch
++import multiprocessing
++from types import SimpleNamespace
++
++PROJECT_ROOT = os.path.dirname(
++    os.path.dirname(os.path.abspath(__file__))
++)
++
++if PROJECT_ROOT not in sys.path:
++    sys.path.insert(0, PROJECT_ROOT)
++
++from config.config import cfg
++from core.train import make_cam, make_boundary_label
++
++
++DATA = "/home/data2/XintongHu/GeleNet/datasets/weak_downloads_20261119/SBA-Net_S-EOR/inspection_extracted_v1/S-EOR/train"
++
++MEAN = "/home/data2/XintongHu/GeleNet/datasets/weak_downloads_20261119/SBA-Net_S-EOR/inspection_extracted_v1/S-EOR/S-EOR-mean-std.mat"
++
++CKPT = "/home/data2/XintongHu/GeleNet/experiments/sbanet_A_cam_20261202_172156/checkpoints/res50_cam_attention.pth"
++
++
++def main():
++
++    # 强制检查：只允许使用物理GPU 1
++    assert os.environ.get("CUDA_VISIBLE_DEVICES") == "1", \
++        "CUDA_VISIBLE_DEVICES 必须设置为 1"
++
++    assert torch.cuda.is_available()
++    assert torch.cuda.device_count() == 1
++
++    print("GPU:", torch.cuda.get_device_name(0), flush=True)
++    print("可见GPU数量:", torch.cuda.device_count(), flush=True)
++
++    assert os.path.isdir(DATA)
++    assert os.path.isfile(MEAN)
++    assert os.path.isfile(CKPT)
++
++    ts = time.strftime("%Y%m%d_%H%M%S")
++
++    EXP = os.path.join(
++        "/home/data2/XintongHu/GeleNet/experiments",
++        "sbanet_s_eor_normfix_tf030_" + ts
++    )
++
++    cam_out_dir = os.path.join(EXP, "cam")
++    cam_vis_dir = os.path.join(EXP, "cam_vis")
++    boundary_label_dir = os.path.join(EXP, "boundary_label")
++
++    os.makedirs(cam_out_dir, exist_ok=True)
++    os.makedirs(cam_vis_dir, exist_ok=True)
++    os.makedirs(boundary_label_dir, exist_ok=True)
++
++    cfg.DATASET.TRAIN_SET = DATA
++    cfg.DATASET.MEAN_STD = MEAN
++
++    args = SimpleNamespace(
++        seed=5,
++        cam_weights_name=CKPT,
++        cam_out_dir=cam_out_dir,
++        cam_vis_dir=cam_vis_dir,
++        boundary_label_dir=boundary_label_dir,
++        conf_fg_thres=0.30,
++        conf_bg_thres=0.07,
++        window_size=13,
++        theta_scale=0.30,
++        theta_diff=0.10,
++        boundary_labels={
++            'BG': 0,
++            'FG': 50,
++            'BOUNDARY_FG_FG': 100,
++            'BOUNDARY_FG_BG': 150,
++            'IGNORE': 200
++        }
++    )
++
++    print("=" * 70, flush=True)
++    print("S-EOR FULL PREPARATION", flush=True)
++    print("Experiment:", EXP, flush=True)
++    print("GPU: Physical GPU 1", flush=True)
++    print("Images: 1400", flush=True)
++    print("=" * 70, flush=True)
++
++    print("\n[1/2] Generating CAM...", flush=True)
++
++    make_cam.run(args)
++
++    print("\n[2/2] Generating Boundary Labels...", flush=True)
++
++    make_boundary_label.run(args)
++
++    print("\nFULL PREPARATION DONE", flush=True)
++    print("Experiment:", EXP, flush=True)
++
++
++if __name__ == '__main__':
++    multiprocessing.freeze_support()
++    main()

@@ -1,0 +1,73 @@
+nohup: ignoring input
+================================================================================
+S-EOR full preparation started
+TRAIN_SET: /home/data2/XintongHu/GeleNet/datasets/weak_downloads_20261119/SBA-Net_S-EOR/inspection_extracted_v1/S-EOR/train
+MEAN_STD: /home/data2/XintongHu/GeleNet/datasets/weak_downloads_20261119/SBA-Net_S-EOR/inspection_extracted_v1/S-EOR/S-EOR-mean-std.mat
+CAM weights: /home/data2/XintongHu/GeleNet/experiments/sbanet_A_cam_20261202_172156/checkpoints/res50_cam_attention.pth
+EXP dir: /home/data2/XintongHu/GeleNet/experiments/sbanet_s_eor_prep_20261203_022909
+================================================================================
+
+[1/2] Generating CAM files ...
+[ ================================================================================
+S-EOR full preparation started
+TRAIN_SET: /home/data2/XintongHu/GeleNet/datasets/weak_downloads_20261119/SBA-Net_S-EOR/inspection_extracted_v1/S-EOR/train
+MEAN_STD: /home/data2/XintongHu/GeleNet/datasets/weak_downloads_20261119/SBA-Net_S-EOR/inspection_extracted_v1/S-EOR/S-EOR-mean-std.mat
+CAM weights: /home/data2/XintongHu/GeleNet/experiments/sbanet_A_cam_20261202_172156/checkpoints/res50_cam_attention.pth
+EXP dir: /home/data2/XintongHu/GeleNet/experiments/sbanet_s_eor_prep_20261203_022922
+================================================================================
+
+[1/2] Generating CAM files ...
+[ Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/home/data2/XintongHu/GeleNet/envs/sbanet_repro/lib/python3.8/multiprocessing/spawn.py", line 116, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+  File "/home/data2/XintongHu/GeleNet/envs/sbanet_repro/lib/python3.8/multiprocessing/spawn.py", line 125, in _main
+    prepare(preparation_data)
+  File "/home/data2/XintongHu/GeleNet/envs/sbanet_repro/lib/python3.8/multiprocessing/spawn.py", line 236, in prepare
+    _fixup_main_from_path(data['init_main_from_path'])
+  File "/home/data2/XintongHu/GeleNet/envs/sbanet_repro/lib/python3.8/multiprocessing/spawn.py", line 287, in _fixup_main_from_path
+    main_content = runpy.run_path(main_path,
+  File "/home/data2/XintongHu/GeleNet/envs/sbanet_repro/lib/python3.8/runpy.py", line 265, in run_path
+    return _run_module_code(code, init_globals, run_name,
+  File "/home/data2/XintongHu/GeleNet/envs/sbanet_repro/lib/python3.8/runpy.py", line 97, in _run_module_code
+    _run_code(code, mod_globals, init_globals,
+  File "/home/data2/XintongHu/GeleNet/envs/sbanet_repro/lib/python3.8/runpy.py", line 87, in _run_code
+    exec(code, run_globals)
+  File "/home/data2/XintongHu/GeleNet/code/SBA-Net_official/tools/run_full_prep_s_eor.py", line 66, in <module>
+    make_cam.run(args)
+  File "/home/data2/XintongHu/GeleNet/code/SBA-Net_official/core/train/make_cam.py", line 94, in run
+    multiprocessing.spawn(_work, nprocs=n_gpus, args=(model, dataset, args), join=True)
+  File "/home/data2/XintongHu/GeleNet/envs/sbanet_repro/lib/python3.8/site-packages/torch/multiprocessing/spawn.py", line 230, in spawn
+    return start_processes(fn, args, nprocs, join, daemon, start_method='spawn')
+  File "/home/data2/XintongHu/GeleNet/envs/sbanet_repro/lib/python3.8/site-packages/torch/multiprocessing/spawn.py", line 179, in start_processes
+    process.start()
+  File "/home/data2/XintongHu/GeleNet/envs/sbanet_repro/lib/python3.8/multiprocessing/process.py", line 121, in start
+    self._popen = self._Popen(self)
+  File "/home/data2/XintongHu/GeleNet/envs/sbanet_repro/lib/python3.8/multiprocessing/context.py", line 284, in _Popen
+    return Popen(process_obj)
+  File "/home/data2/XintongHu/GeleNet/envs/sbanet_repro/lib/python3.8/multiprocessing/popen_spawn_posix.py", line 32, in __init__
+    super().__init__(process_obj)
+  File "/home/data2/XintongHu/GeleNet/envs/sbanet_repro/lib/python3.8/multiprocessing/popen_fork.py", line 19, in __init__
+    self._launch(process_obj)
+  File "/home/data2/XintongHu/GeleNet/envs/sbanet_repro/lib/python3.8/multiprocessing/popen_spawn_posix.py", line 42, in _launch
+    prep_data = spawn.get_preparation_data(process_obj._name)
+  File "/home/data2/XintongHu/GeleNet/envs/sbanet_repro/lib/python3.8/multiprocessing/spawn.py", line 154, in get_preparation_data
+    _check_not_importing_main()
+  File "/home/data2/XintongHu/GeleNet/envs/sbanet_repro/lib/python3.8/multiprocessing/spawn.py", line 134, in _check_not_importing_main
+    raise RuntimeError('''
+RuntimeError: 
+        An attempt has been made to start a new process before the
+        current process has finished its bootstrapping phase.
+
+        This probably means that you are not using fork to start your
+        child processes and you have forgotten to use the proper idiom
+        in the main module:
+
+            if __name__ == '__main__':
+                freeze_support()
+                ...
+
+        The "freeze_support()" line can be omitted if the program
+        is not going to be frozen to produce an executable.
+/home/data2/XintongHu/GeleNet/envs/sbanet_repro/lib/python3.8/multiprocessing/resource_tracker.py:216: UserWarning: resource_tracker: There appear to be 2 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

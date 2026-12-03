@@ -20,9 +20,13 @@ class Normalize(object):
         self.std  = std
 
     def __call__(self, image):
-        image = (image - self.mean)/self.std
+        # 与训练阶段保持一致：RGB图像先转换到[0,1]
+        image = np.asarray(image, dtype=np.float32) / np.float32(255.0)
 
-        return image
+        # 使用S-EOR数据集提供的均值和标准差
+        image = (image - self.mean) / self.std
+
+        return image.astype(np.float32, copy=False)
 
 class Resize(object):
     def __init__(self, H, W):

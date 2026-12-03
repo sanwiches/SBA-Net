@@ -1,3 +1,7 @@
+## S-EOR 复现归档（2026-12-03）
+
+当前分支保存用户已运行成功的代码。修改原因、运行证据、精确指标及限制见 [复现说明](docs/reproduction/20261203/README.md)。
+
 # SBA-Net (ISPRS)
 
 The repository for our paper "Scribble-based Boundary-aware Network for  Weakly Supervised Salient Object Detection in Remote Sensing Images".

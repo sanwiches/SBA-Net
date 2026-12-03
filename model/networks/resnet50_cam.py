@@ -62,10 +62,15 @@ class CAM(nn.Module):
         return x.detach()
 
     def train(self, mode=True):
+        super().train(mode)
+
         for p in self.resnet50.conv1.parameters():
             p.requires_grad = False
+
         for p in self.resnet50.bn1.parameters():
             p.requires_grad = False
+
+        return self
 
     def trainable_parameters(self):
 

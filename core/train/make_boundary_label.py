@@ -22,7 +22,28 @@ def _work(process_id, infer_dataset, args):
             img_name = name[0]
             img = img[0].numpy()
 
-            cam_dict = np.load(os.path.join(args.cam_out_dir, img_name + '.npy'), allow_pickle=True).item()
+            cam_dict = np.load(
+                os.path.join(args.cam_out_dir, img_name + '.npy'),
+                allow_pickle=True
+            ).item()
+
+            # 纯背景图片：直接生成全背景标签
+            if cam_dict.get("is_background", False):
+                bg_label = np.zeros(
+                    img.shape[:2], dtype=np.uint8
+                )
+
+                imageio.imwrite(
+                    os.path.join(args.cam_vis_dir, img_name + '.png'),
+                    bg_label
+                )
+
+                imageio.imwrite(
+                    os.path.join(args.boundary_label_dir, img_name + '.png'),
+                    bg_label
+                )
+
+                continue
 
             cams = cam_dict['high_res']
             keys = np.pad(cam_dict['keys'] + 1, (1, 0), mode='constant')
@@ -43,6 +64,11 @@ def _work(process_id, infer_dataset, args):
             conf = fg_conf.copy()
             conf[fg_conf == 0] = 255
             conf[bg_conf + fg_conf == 0] = 0
+
+            # S-EOR每张图只有一个正类别
+            # 所有非零类别统一作为显著前景
+            # 255仍然保留为IGNORE
+            conf[(conf > 0) & (conf < 255)] = 1
 
             imageio.imwrite(os.path.join(args.cam_vis_dir, img_name + '.png'),
                             conf.astype(np.uint8))  # 边界CAM可视化？
@@ -81,7 +107,7 @@ def _work(process_id, infer_dataset, args):
             imageio.imwrite(os.path.join(args.boundary_label_dir, img_name + '.png'),
                             boundary_label)
 
-            if process_id == n_gpus - 1 and iter % (len(databin) // 20) == 0:
+            if process_id == n_gpus - 1 and iter % max(1, len(databin) // 20) == 0:
                 print("%d " % ((5 * iter + 1) // (len(databin) // 20)), end='')
 
 

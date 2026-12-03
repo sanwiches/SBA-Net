@@ -1,0 +1,22 @@
+nohup: ignoring input
+GPU: NVIDIA GeForce RTX 3090
+======================================================================
+S-EOR BOUNDARY REGENERATION
+CAM: /home/data2/XintongHu/GeleNet/experiments/sbanet_s_eor_prep_20261203_024551/cam
+CAM数量: 1400
+前景阈值: 0.3
+背景阈值: 0.07
+Window: 13
+theta_scale: 0.3
+theta_diff: 0.1
+GPU: Physical GPU 1
+输出目录: /home/data2/XintongHu/GeleNet/experiments/sbanet_s_eor_boundary_tf030_20261203_051454
+======================================================================
+
+开始重新生成Boundary Label...
+[ 0 5 10 15 20 25 30 35 40 45 50 55 60 65 70 75 80 85 90 95 ]
+
+BOUNDARY REGENERATION DONE
+Boundary数量: 1400
+实验目录: /home/data2/XintongHu/GeleNet/experiments/sbanet_s_eor_boundary_tf030_20261203_051454
+Boundary目录: /home/data2/XintongHu/GeleNet/experiments/sbanet_s_eor_boundary_tf030_20261203_051454/boundary_label

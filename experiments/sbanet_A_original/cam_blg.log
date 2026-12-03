@@ -1,0 +1,11 @@
+nohup: ignoring input
+Traceback (most recent call last):
+  File "run_sample.py", line 1, in <module>
+    from core.libs import pyutils
+  File "/home/data2/XintongHu/GeleNet/code/SBA-Net_official/core/libs/__init__.py", line 1, in <module>
+    from core.libs.metric import Accuracy, save_acc_score
+  File "/home/data2/XintongHu/GeleNet/code/SBA-Net_official/core/libs/metric.py", line 3, in <module>
+    from core.libs.tools import detach_cudatensor
+  File "/home/data2/XintongHu/GeleNet/code/SBA-Net_official/core/libs/tools.py", line 9, in <module>
+    from matplotlib import pyplot as plt
+ModuleNotFoundError: No module named 'matplotlib'

@@ -22,62 +22,91 @@ np.random.seed(cfg.CUDNN.SEED)
 logger = set_logger()
 
 
-def _make_dataset(*dir):
-    if len(dir) == 1:
-        im_dir = str(dir[0])
-        imgs_image = []
-        for f in os.listdir(im_dir):
-            if f.endswith(cfg.DATASET.FORMAT_TRAIN_SET):
-                imgs_image.append(os.path.join(im_dir, f))
-        return imgs_image
+def _make_dataset(*dirs):
 
-    if len(dir) == 3:
-        im_dir = str(dir[0])
-        scr_dir = str(dir[1])
-        edge_dir = str(dir[2])
-        imgs_image = []
-        imgs_scr = []
-        imgs_edge = []
-        for f in os.listdir(im_dir):
-            if f.endswith(cfg.DATASET.FORMAT_TRAIN_SET):
-                imgs_image.append(os.path.join(im_dir, f))
-        for f in os.listdir(scr_dir):
-            if f.endswith(cfg.DATASET.FORMAT_MASK):
-                imgs_scr.append(os.path.join(scr_dir, f))
-        for f in os.listdir(edge_dir):
-            if f.endswith(cfg.DATASET.FORMAT_MASK):
-                imgs_edge.append(os.path.join(edge_dir, f))
-        return imgs_image, imgs_scr, imgs_edge
+    if not dirs:
+        raise ValueError("没有提供数据目录")
 
-    if len(dir) == 4:
-        im_dir = str(dir[0])
-        scr_dir = str(dir[1])
-        edge_dir = str(dir[2])
-        grayimg_dir = str(dir[3])
-        imgs_image = []
-        imgs_scr = []
-        imgs_edge = []
-        imgs_grayimg = []
-        for f in os.listdir(im_dir):
-            if f.endswith(cfg.DATASET.FORMAT_TRAIN_SET):
-                imgs_image.append(os.path.join(im_dir, f))
-        for f in os.listdir(scr_dir):
-            if f.endswith(cfg.DATASET.FORMAT_MASK):
-                imgs_scr.append(os.path.join(scr_dir, f))
-        for f in os.listdir(edge_dir):
-            if f.endswith(cfg.DATASET.FORMAT_MASK):
-                imgs_edge.append(os.path.join(edge_dir, f))
-        for f in os.listdir(grayimg_dir):
-            if f.endswith(cfg.DATASET.FORMAT_MASK):
-                imgs_grayimg.append(os.path.join(grayimg_dir, f))
-        return imgs_image, imgs_scr, imgs_edge, imgs_grayimg
+    def build_map(directory, suffix):
+        result = {}
+
+        for filename in os.listdir(directory):
+            if not filename.endswith(suffix):
+                continue
+
+            sid = os.path.splitext(filename)[0]
+
+            if sid in result:
+                raise RuntimeError("重复图片ID: " + sid)
+
+            result[sid] = os.path.join(directory, filename)
+
+        return result
+
+    maps = [
+        build_map(directory,
+                  cfg.DATASET.FORMAT_TRAIN_SET
+                  if i == 0 else cfg.DATASET.FORMAT_MASK)
+        for i, directory in enumerate(dirs)
+    ]
+
+    split_dir = os.path.dirname(
+        os.path.normpath(str(dirs[0]))
+    )
+
+    if os.path.basename(split_dir).lower() == "train":
+        manifest = os.path.join(
+            os.path.dirname(split_dir), "train.txt"
+        )
+
+        if not os.path.isfile(manifest):
+            raise FileNotFoundError(manifest)
+
+        with open(manifest, "r") as f:
+            ids = [
+                os.path.splitext(
+                    os.path.basename(x.strip())
+                )[0]
+                for x in f if x.strip()
+            ]
+    else:
+        ids = sorted(maps[0].keys())
+
+    if len(ids) != len(set(ids)):
+        raise RuntimeError("数据列表存在重复ID")
+
+    expected = set(ids)
+
+    for directory, mapping in zip(dirs, maps):
+
+        missing = expected - set(mapping)
+        extra = set(mapping) - expected
+
+        if missing or extra:
+            raise RuntimeError(
+                "{}: missing={}, extra={}".format(
+                    directory, len(missing), len(extra)
+                )
+            )
+
+    results = [
+        [mapping[sid] for sid in ids]
+        for mapping in maps
+    ]
+
+    if len(results) == 1:
+        return results[0]
+
+    return tuple(results)
+
+
 
 
 class MyDataSet(Dataset):
     def __init__(self, dataset_dir, aug_is_need=True, p=None):
         im_dir = os.path.join(dataset_dir, "image")
         scr_dir = os.path.join(dataset_dir, "scribble")
-        edge_dir = os.path.join(r'PATH_to_boundary_label\test_results', "boundary_label")
+        edge_dir = os.environ["SBANET_BOUNDARY_DIR"]
         grayimg_dir = os.path.join(dataset_dir, "gray")
 
         mean_std = io.loadmat(cfg.DATASET.MEAN_STD)

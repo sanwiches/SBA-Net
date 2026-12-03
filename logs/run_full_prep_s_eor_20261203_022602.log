@@ -1,0 +1,5 @@
+nohup: ignoring input
+Traceback (most recent call last):
+  File "tools/run_full_prep_s_eor.py", line 5, in <module>
+    from config.config import cfg
+ModuleNotFoundError: No module named 'config'

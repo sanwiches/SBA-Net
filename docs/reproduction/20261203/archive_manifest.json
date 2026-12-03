@@ -1,0 +1,401 @@
+{
+  "archive_time_utc": "2026-12-03T16:47:17.148184+00:00",
+  "experiment_date": "2026-12-03",
+  "base_commit": "647c1fbdfb0459cde758c45e8429a10aef0728f1",
+  "branch": "repro/s-eor-paper-corrected-baseline-20261203",
+  "archive_python": "3.8.10 (default, Mar 18 2025, 20:04:55) \n[GCC 9.4.0]",
+  "source_association": "用户确认当前代码曾成功运行；本次未重训、未重算指标",
+  "spatialpath_references": [],
+  "spatialpath_included": false,
+  "source_files": {
+    ".gitignore": {
+      "sha256": "a6bb567493ec1b93377e324deb713f5ed95e5c308bdf753f7fd8f201a8e4f328",
+      "mode": "100644"
+    },
+    "README.md": {
+      "sha256": "12b074f47db771306a4bd931a8fe9c48fb5c54afe4cf314eef42e2934b206bea",
+      "mode": "100644"
+    },
+    "config/ORSSD.yaml": {
+      "sha256": "d430cd8e6d4f5e0668aba51cb55d2176fd0df1d0da3c08c4dd0952de46981f5d",
+      "mode": "100644"
+    },
+    "config/S-EOR.yaml": {
+      "sha256": "d430cd8e6d4f5e0668aba51cb55d2176fd0df1d0da3c08c4dd0952de46981f5d",
+      "mode": "100644"
+    },
+    "config/config.py": {
+      "sha256": "ebe2cdcdc6ef63db31f42e9ef638f3458438265c674af0fdd2a575a24ff84fa5",
+      "mode": "100644"
+    },
+    "core/data/data_loader_fetch2.py": {
+      "sha256": "afc4c44d0b1c584aeef1dd5eb51c0265536153fe31da4f1a71525d9dae8ad424",
+      "mode": "100644"
+    },
+    "core/data/data_loader_fetch3.py": {
+      "sha256": "c11d95f8562a2f668bef3fa8500289bdbe074b084bb15a813448649d4e06d270",
+      "mode": "100644"
+    },
+    "core/data/data_loader_fetch4.py": {
+      "sha256": "ce4897e0e977abab1fb4bf6587c05666088e37270558b367d7e87ac931c768ba",
+      "mode": "100644"
+    },
+    "core/data/transform.py": {
+      "sha256": "53fdc607a197cdd714e627627ee439aa69f969451fadecf33c3b0ea8ee12cb9b",
+      "mode": "100644"
+    },
+    "core/data/transform4cv2_fetch1.py": {
+      "sha256": "37400bf1fec00c66e63cd927ed5403ca6670e7c64bc20193cc5acef9fef1af1a",
+      "mode": "100644"
+    },
+    "core/data/transform4cv2_fetch2.py": {
+      "sha256": "e2f4c9396f489e93d840fb4b2682128e7fa0ed18db747e284800876453507795",
+      "mode": "100644"
+    },
+    "core/data/transform4cv2_fetch3.py": {
+      "sha256": "be90781103dc32d8f6a29490cf96a579f53cd3a0cee2c575db497f957cedbf72",
+      "mode": "100644"
+    },
+    "core/data/transform4cv2_fetch4.py": {
+      "sha256": "0256448579082e057434126f29370b44260a322a5d7ebc6dc7f1da50c775090a",
+      "mode": "100644"
+    },
+    "core/inference/infer.py": {
+      "sha256": "91f3fb18d44110a150d9fa842d182b54c3dcdeb0dc2d364829ceb9627949705c",
+      "mode": "100644"
+    },
+    "core/inference/infer_SSBANet_vgg16.py": {
+      "sha256": "afc4f9769ce7895fc4c1155de70ee9868cfee320cb2b7d1000090b6373e061f5",
+      "mode": "100644"
+    },
+    "core/inference/infer_libs.py": {
+      "sha256": "980a8140ed65c7877b83d1e865a8933b01f7447738257030a1ffca2801b517db",
+      "mode": "100644"
+    },
+    "core/libs/__init__.py": {
+      "sha256": "5679e0be868b9aaf2e32d4b521a6cafc2ea2b277ae8e9a72051bb8eac8b066eb",
+      "mode": "100644"
+    },
+    "core/libs/flops_counter.py": {
+      "sha256": "eb7535ab801f3ad05b6f5ff1ccd5282485caea2b35ae5fc8f8f7a1d7697b5638",
+      "mode": "100644"
+    },
+    "core/libs/imutils.py": {
+      "sha256": "75a67870a82146f4af85ec450f7532a2b92a28b06fa630b3740ac22e7b1c7a4e",
+      "mode": "100644"
+    },
+    "core/libs/indexing.py": {
+      "sha256": "5bbcabf798c5c7c42c570781da9b70de72b08a8724cf29909a9b508f0a79d19f",
+      "mode": "100644"
+    },
+    "core/libs/logger.py": {
+      "sha256": "07b347a37a07c657171a0e64246ccf560ff103e3fb63b4092963874124e0a9aa",
+      "mode": "100644"
+    },
+    "core/libs/metric.py": {
+      "sha256": "094b8c1e3195d552522f039bebad3f05ed74910c5f4c0d504bd867d488c7ce86",
+      "mode": "100644"
+    },
+    "core/libs/pyutils.py": {
+      "sha256": "cd2a74a7016a2a88bdbb539a98e5a28d93fe0be1cf5db3160b51240cc2b5ee94",
+      "mode": "100644"
+    },
+    "core/libs/tools.py": {
+      "sha256": "48bf93559d7f16523e8f771f0b22b20bd1cb030cf0e5630654ce9b5898dea645",
+      "mode": "100644"
+    },
+    "core/libs/torchutils.py": {
+      "sha256": "f1c392a9775e18e2ce27b0366d7e45124f4eb2e2fb7d976857dd9793a1fcf0bc",
+      "mode": "100644"
+    },
+    "core/train/make_boundary_label.py": {
+      "sha256": "54807ad773c9ba8aa11658ce8a0ee349bd1445f840fc32fc5c17e0c0baceaf18",
+      "mode": "100644"
+    },
+    "core/train/make_cam.py": {
+      "sha256": "937285e0c691d2143dd2446a233d31f5c4fa9514c614c17e3d965db5f622f674",
+      "mode": "100644"
+    },
+    "core/train/train_cam.py": {
+      "sha256": "53e965ad03a0785db47fada0fa9909256d44f873dd0b9a500bbe33b07683de61",
+      "mode": "100644"
+    },
+    "core/train/train_libs.py": {
+      "sha256": "e5686e0069c60a17f785631890a7e495739ff340e8d721ee12b06be64627623e",
+      "mode": "100644"
+    },
+    "core/train/trainer_SSBANet.py": {
+      "sha256": "61ceb352e089d20a47786686b4eb63f172b6a1a8707b927749b74e0ca808d5e1",
+      "mode": "100644"
+    },
+    "docs/migration/20261203_171102/branch_before.txt": {
+      "sha256": "6c2c9ef6a04d798c0275831046efa0bd85cb0236bfc7131ba3ee7aa4055a062d",
+      "mode": "100644"
+    },
+    "docs/migration/20261203_171102/branches_before.txt": {
+      "sha256": "f982b2a6f436c2a1a9adac38a01eb3e88b5fe614acd3d8c62592c124d0bb3748",
+      "mode": "100644"
+    },
+    "docs/migration/20261203_171102/experiment_dirs.txt": {
+      "sha256": "fa7b409e7e0406188a8f6eb00885486238de368f5cbc18e022ed92662bf452ab",
+      "mode": "100644"
+    },
+    "docs/migration/20261203_171102/git_status_before.txt": {
+      "sha256": "12e3c699fadddcfb6e120a0608875dff12c94ba899389eaa1421d813b0d0c5b1",
+      "mode": "100644"
+    },
+    "docs/migration/20261203_171102/head_before.txt": {
+      "sha256": "190dad0dc60415b27f645760e081b6a4106da6cb3ec471507ba00c41250d3c2b",
+      "mode": "100644"
+    },
+    "docs/migration/20261203_171102/remotes_before.txt": {
+      "sha256": "dfc1e51102227e5d1a8371849fd417fa0ce211d85db8511f1509c87c7bb8a93e",
+      "mode": "100644"
+    },
+    "docs/migration/20261203_171102/sbanet_repro_python.txt": {
+      "sha256": "c84930cd38ee1503d284f4b12b1290e04abf8e37ba8d2904d1a7481bd2fafec8",
+      "mode": "100644"
+    },
+    "docs/migration/20261203_171102/sbanet_repro_requirements.txt": {
+      "sha256": "f90a85357ce3ca5c180d2e4fb76423572595377c1f8708f563ae76594fdf0c63",
+      "mode": "100644"
+    },
+    "docs/migration/20261203_171102/sbanet_repro_size.txt": {
+      "sha256": "2726c1b5088d28c4d0ff29e304de2d000a096ad41ea23e5ccc6a8a1153b3e909",
+      "mode": "100644"
+    },
+    "docs/migration/20261203_171102/sod_eval_162_python.txt": {
+      "sha256": "ecccd6f14c1331e1400467a35f90f45097cb5c1a8635942d2b9b96b849cb63fb",
+      "mode": "100644"
+    },
+    "docs/migration/20261203_171102/sod_eval_162_requirements.txt": {
+      "sha256": "8c8cce9e5abc3f08246a04dee506eb44aeb3413851366b6044f076210c3f5a34",
+      "mode": "100644"
+    },
+    "docs/migration/20261203_171102/sod_eval_162_size.txt": {
+      "sha256": "54631a08f140672ffc53cc2063ffdd9a5debab1a27a0f6aad7107c19011510a7",
+      "mode": "100644"
+    },
+    "docs/migration/20261203_171102/worktree_before.patch": {
+      "sha256": "ee3b8132920948e9413fb8b7f1b9212a285328e50110693ce64e5d16f1485bb4",
+      "mode": "100644"
+    },
+    "experiments/sbanet_A_original/cam_blg.log": {
+      "sha256": "6a5fb31e67ae2fa7b00514964471ba07e7ddd1a1fe46a71b67871eb667baf745",
+      "mode": "100644"
+    },
+    "logs/S-EOR_CAM_BLG_20261202_170311/01_CAM_train.log": {
+      "sha256": "4c88d1efa5181497862e4a771ae20e483a00d9ca75cbbda58b08ef88a386059f",
+      "mode": "100644"
+    },
+    "logs/run_boundary_s_eor_tf030_gpu1_20261203_051453.log": {
+      "sha256": "c405d6495a2d42ca01af33979ee42425901122a87ffa432802ce56a8c9aac225",
+      "mode": "100644"
+    },
+    "logs/run_full_prep_normfix_tf030_20261203_061449.log": {
+      "sha256": "8e906a2a739071549338ee8e701ba34bde011b241bdc01b307293090bbee609a",
+      "mode": "100644"
+    },
+    "logs/run_full_prep_s_eor_20261203_022602.log": {
+      "sha256": "2db232018c57f440295d17933c23af7315b590beabd58d2929b82927ed1ad001",
+      "mode": "100644"
+    },
+    "logs/run_full_prep_s_eor_20261203_022908.log": {
+      "sha256": "cbf586c07cf57e4176a51e97a708cb2f90aa056ed153d65a28ce09bad011f7d4",
+      "mode": "100644"
+    },
+    "logs/run_full_prep_s_eor_gpu1_20261203_024549.log": {
+      "sha256": "2f6c8a0bde3bf8bdf051defe41727042eced4dcda51927b4c4807ed7b4d03188",
+      "mode": "100644"
+    },
+    "main.py": {
+      "sha256": "38cc4f9dbb90227e01e18ec75157e8515496cdbfaad4e139bb979a683edb1c27",
+      "mode": "100644"
+    },
+    "model/backbone/ResNet50.py": {
+      "sha256": "afe9a1d5f0d379a3decf80fd99c5a0228aa074391ba20c9aa9401d14654bd3b5",
+      "mode": "100644"
+    },
+    "model/backbone/VGG.py": {
+      "sha256": "d1f93a4c8e89d90327a0aa29d4ccd92f40fae3569e73a3ea86c6ce8c9f9e1888",
+      "mode": "100644"
+    },
+    "model/loss_function/bce_loss.py": {
+      "sha256": "13c1177d410c649afc18816fb9d833845c9b1cfbcabfd8f59e2aa7fc7d2c5ced",
+      "mode": "100644"
+    },
+    "model/loss_function/train_loss.py": {
+      "sha256": "ba7f855877c2d4a97f1e209b09fbf582349cb031fa5f9fbda17e6dda1a8dca80",
+      "mode": "100644"
+    },
+    "model/modules/model_libs.py": {
+      "sha256": "5fbf19bc51e0ebfaa7fd092008a3bceb4d76897fc7834133767e514837c69d57",
+      "mode": "100644"
+    },
+    "model/networks/SSBANet.py": {
+      "sha256": "cfd281a7d3a14a509a9e5c9256659bf8cbe955dc8a9eeac3cfc237b719c3a760",
+      "mode": "100644"
+    },
+    "model/networks/resnet50_cam.py": {
+      "sha256": "e311ec507c06c1cce0a699b27987715315e7ddb73216eddddbbf34d80a1331bb",
+      "mode": "100644"
+    },
+    "run_sample.py": {
+      "sha256": "d7025ca81fadc05c5cea82555a7ac1e77ff53e0eb3b44e10dafc387ae4f4a48e",
+      "mode": "100644"
+    },
+    "tools/run_boundary_s_eor_tf030.py": {
+      "sha256": "cfb2de14eca46c71cca4b5c9adab8625089b62ec9492c2e7bdc66530be3d36b1",
+      "mode": "100644"
+    },
+    "tools/run_full_prep_s_eor.py": {
+      "sha256": "d8965695592f8043b39722b2e8875631b1682546550692fb971ac1cc7d0ef265",
+      "mode": "100644"
+    },
+    "tools/run_full_prep_s_eor_normfix_tf030.py": {
+      "sha256": "0362bf3b1743e2615d2d3928829ed4f90e104dd76ebc55f803d0812f4c912a80",
+      "mode": "100644"
+    }
+  },
+  "excluded": [
+    {
+      "path": "-remote --heads personal",
+      "reason": "非本次源码/文本记录；保留原文件"
+    },
+    {
+      "path": "config/__pycache__/config.cpython-36.pyc",
+      "reason": "数据、权重、预测或缓存；保留原文件"
+    },
+    {
+      "path": "core/data/__pycache__/data_loader_fetch2.cpython-36.pyc",
+      "reason": "数据、权重、预测或缓存；保留原文件"
+    },
+    {
+      "path": "core/data/__pycache__/data_loader_fetch3.cpython-36.pyc",
+      "reason": "数据、权重、预测或缓存；保留原文件"
+    },
+    {
+      "path": "core/data/__pycache__/data_loader_fetch4.cpython-36.pyc",
+      "reason": "数据、权重、预测或缓存；保留原文件"
+    },
+    {
+      "path": "core/data/__pycache__/transform.cpython-36.pyc",
+      "reason": "数据、权重、预测或缓存；保留原文件"
+    },
+    {
+      "path": "core/data/__pycache__/transform4cv2_fetch1.cpython-36.pyc",
+      "reason": "数据、权重、预测或缓存；保留原文件"
+    },
+    {
+      "path": "core/data/__pycache__/transform4cv2_fetch2.cpython-36.pyc",
+      "reason": "数据、权重、预测或缓存；保留原文件"
+    },
+    {
+      "path": "core/data/__pycache__/transform4cv2_fetch3.cpython-36.pyc",
+      "reason": "数据、权重、预测或缓存；保留原文件"
+    },
+    {
+      "path": "core/data/__pycache__/transform4cv2_fetch4.cpython-36.pyc",
+      "reason": "数据、权重、预测或缓存；保留原文件"
+    },
+    {
+      "path": "core/inference/__pycache__/infer.cpython-36.pyc",
+      "reason": "数据、权重、预测或缓存；保留原文件"
+    },
+    {
+      "path": "core/inference/__pycache__/infer_libs.cpython-36.pyc",
+      "reason": "数据、权重、预测或缓存；保留原文件"
+    },
+    {
+      "path": "core/libs/__pycache__/__init__.cpython-36.pyc",
+      "reason": "数据、权重、预测或缓存；保留原文件"
+    },
+    {
+      "path": "core/libs/__pycache__/imutils.cpython-36.pyc",
+      "reason": "数据、权重、预测或缓存；保留原文件"
+    },
+    {
+      "path": "core/libs/__pycache__/logger.cpython-36.pyc",
+      "reason": "数据、权重、预测或缓存；保留原文件"
+    },
+    {
+      "path": "core/libs/__pycache__/metric.cpython-36.pyc",
+      "reason": "数据、权重、预测或缓存；保留原文件"
+    },
+    {
+      "path": "core/libs/__pycache__/pyutils.cpython-36.pyc",
+      "reason": "数据、权重、预测或缓存；保留原文件"
+    },
+    {
+      "path": "core/libs/__pycache__/tools.cpython-36.pyc",
+      "reason": "数据、权重、预测或缓存；保留原文件"
+    },
+    {
+      "path": "core/libs/__pycache__/torchutils.cpython-36.pyc",
+      "reason": "数据、权重、预测或缓存；保留原文件"
+    },
+    {
+      "path": "core/train/__pycache__/make_boundary_label.cpython-36.pyc",
+      "reason": "数据、权重、预测或缓存；保留原文件"
+    },
+    {
+      "path": "core/train/__pycache__/make_cam.cpython-36.pyc",
+      "reason": "数据、权重、预测或缓存；保留原文件"
+    },
+    {
+      "path": "core/train/__pycache__/train_cam.cpython-36.pyc",
+      "reason": "数据、权重、预测或缓存；保留原文件"
+    },
+    {
+      "path": "core/train/__pycache__/train_libs.cpython-36.pyc",
+      "reason": "数据、权重、预测或缓存；保留原文件"
+    },
+    {
+      "path": "experiments logs tools outputs test_results; do",
+      "reason": "非本次源码/文本记录；保留原文件"
+    },
+    {
+      "path": "experiments/sbanet_A_original/config/worktree_before_A.patch",
+      "reason": "历史备份；保留原文件"
+    },
+    {
+      "path": "experiments/sbanet_cam_backup_20261202_193336/data_loader_fetch2.py",
+      "reason": "历史备份；保留原文件"
+    },
+    {
+      "path": "experiments/sbanet_cam_backup_20261202_193336/make_boundary_label.py",
+      "reason": "历史备份；保留原文件"
+    },
+    {
+      "path": "experiments/sbanet_cam_backup_20261202_193336/make_cam.py",
+      "reason": "历史备份；保留原文件"
+    },
+    {
+      "path": "experiments/sbanet_cam_backup_20261202_193336/run_sample.py",
+      "reason": "历史备份；保留原文件"
+    },
+    {
+      "path": "experiments/sbanet_cam_backup_20261202_193336/worktree.patch",
+      "reason": "历史备份；保留原文件"
+    },
+    {
+      "path": "model/loss_function/__pycache__/train_loss.cpython-36.pyc",
+      "reason": "数据、权重、预测或缓存；保留原文件"
+    },
+    {
+      "path": "model/modules/__pycache__/model_libs.cpython-36.pyc",
+      "reason": "数据、权重、预测或缓存；保留原文件"
+    },
+    {
+      "path": "model/networks/__pycache__/resnet50_cam.cpython-36.pyc",
+      "reason": "数据、权重、预测或缓存；保留原文件"
+    },
+    {
+      "path": "model/backbone/SpatialPath.py",
+      "reason": "其他现存源码/配置未引用，单独保存的骨干实验文件"
+    }
+  ],
+  "model_return_statements": [
+    "return boundary_out, sal"
+  ]
+}
