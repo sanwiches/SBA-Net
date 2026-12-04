@@ -1,3 +1,31 @@
+# 2026-12-04 服务器现场报告更新
+
+已收到用户执行检查后提供的audit.json与终端输出。采集时间为北京时间2026-12-04 17:55:38，原报告SHA256为da4afba1532b7dcb2b11b2322e95303906ebe3f86eba6294a3d79befe89fae36。本次在本机解析并复算报告中的哈希关系；没有直接登录服务器。
+
+## 当前Git与目录
+
+原SBA-Net实际HEAD是647c1fbdfb0459cde758c45e8429a10aef0728f1，当前分支repro/s-eor-linux-fix-20261202，9份已跟踪源码有未暂存修改，并保留多份未跟踪备份/日志。归档基线ef0a107作为独立本地分支和个人远端分支均存在；不应为统一HEAD而切换原工作树。其工作树内容才是待比较的真实复现源码。
+
+41份归档源码/配置逐文件比较中40份一致，唯一差异是原目录没有tools/archive_sbanet_reproduction.py。这是归档工具，不能把all_equal=false解释为模型、损失或数据加载器不一致。保留严格的原始结果，同时按具体文件解释。
+
+原仓库origin是https://github.com/ZhouHuang23/SBA-Net.git；personal是git@github-sbanet:sanwiches/SBA-Net.git。报告前后HEAD/status/diff/index等保持相同。新服务器目录SBA-Net-NAMLab尚不存在，SBA-Net_backbone_exp和SBA-Net-Swin-S1另行存在；NAMLab不迁入它们。
+
+GeleNet根目录不是Git仓库。这不证明其内部项目没有Git；其资源和实验目录确实存在。当前工作无需修改它或猜测子仓库版本，算法迁移来源仍锁定个人GeleNet的V2-region-supervision提交fbc73db。
+
+## 输入与区域库
+
+原SBA-Net和backbone_exp下两份数据的train.txt、mean/std及1400份image/scribble/gray逐文件哈希一致。边界库有1400份PNG，与训练ID集合相同；用此前已定义的排序文件名+NUL+SHA256二进制摘要规则复算聚合值为95256d785e435d1915e250506a8038c9351818d55559c583c1277854091de7eb。80轮checkpoint存在，哈希a34fe231b8bc792898086b50c381f58d7c12f3a2824726b02167fc32a7986515与历史一致；它只作来源验证，不作为新正式训练初态。
+
+NAMLab候选为/home/data2/XintongHu/GeleNet/experiments/namlab_eorrssd_tuned_20261119/regions，报告含1400个MAT。600测试MAT库和514份旧不完整库均不作训练输入。当前仅确认1400这个数量，尚未确认ID、segs格式、native shape和层序；下一步必须实际读取每份MAT及涂鸦。
+
+输入逐文件锁定见provenance/namlab/server_inputs_20261204.lock.json；精简状态见records/namlab/server_audit_20261204.json。完整原报告由用户保存，Git中记录其哈希。
+
+## 下一步
+
+在原SBA-Net旁独立clone实验分支，所有输出限定新项目runs目录；显式只读引用锁定训练输入和候选MAT库。CPU预检逐一检查哈希/ID/编码/尺寸/层级/传播统计，记录原始涂鸦保护；不启动训练，不重生成CAM或边界。完整输入语义通过后再接通新trainer并做真实batch4检查。
+
+---
+
 # SBA-Net / NAMLab 迁移前核查（2026-12-04，北京时间）
 
 ## GitHub 基线检查
@@ -33,7 +61,7 @@ GeleNet 固定方案第44轮：S 0.7930900897201398、MAE 0.022121522743581146�
 
 `data_loader_fetch4` 返回 image/mask/gt/edge/gray 五项。原始涂鸦编码0未知、1前景、2背景；此处 gt 是由涂鸦解码的目标，不是完整稠密 GT。实际增强是 Normalize→Resize→一次 RandomHorizontalFlip→ToTensor，不能把 YAML 中未被此 loader 执行的增强列表当作实际增强。
 
-## 服务器当前状态检查：待取得现场报告
+## 服务器初次检查前状态（保留为阶段记录）
 
 旧记录指向 `/home/data2/XintongHu/SBA-Net`、`/home/data2/XintongHu/GeleNet` 和另一路 `/home/data2/XintongHu/SBA-Net_backbone_exp`。旧迁移文件及本机已有 verified_remote_paths.json 只证明此前某次记录；本次没有连接服务器，不确认当前 HEAD、branch、dirty tree、remotes、sibling 目录或迁移是否完成。
 
