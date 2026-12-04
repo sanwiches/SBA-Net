@@ -1,0 +1,35 @@
+{
+  "run_directory": "/home/data2/XintongHu/SBA-Net-NAMLab/runs/smoke_pair_20261204T163055Z_3f21d336",
+  "mode": "smoke",
+  "groups": [
+    "B1",
+    "R1"
+  ],
+  "steps_per_group": 3,
+  "batch_size": 4,
+  "seed": 10,
+  "code_commit": "b7809869b639490b1f6b3e69ce540bde18afc9f2",
+  "accepted_initial_model_state_sha256": "7a6aef7d54a52dd21e5ae57bc5b973e33531125d1c2f1b9c4535e97a9f0dac33",
+  "source_sha256": {
+    "configs/namlab/baseline.json": "363898d3fa74a095f84e916951bc201aa1e0a04bd0246845258aee87c3ef3a0a",
+    "configs/namlab/region_additive.json": "e99cdb99450080810a06714bd983bc615ed1ca6739236409a33a05e7bfb08884",
+    "namlab/__init__.py": "710700a1c3e2b19365ef1dc93d33b912569245696695793fe9dcc0db872d200c",
+    "namlab/check_runtime.py": "e3af05ab4a9ca98b04a86cbb0f6218457917528a8c54679fb2fc0e96aa65b5d8",
+    "namlab/compat.py": "dc20b97da3864bf02a1f5dd0d33ffbec3f0e1c8d3a74b2e6974fa230bee2eb1f",
+    "namlab/data.py": "315c15fee7c3faa1624bdedef9610fad00d14b08e31699f1b9776831671df576",
+    "namlab/losses.py": "033d155b5db5f1fceb29289d137ad72c886ff9cbd1ea08fe9202cc6efd155683",
+    "namlab/region_targets.py": "18475bedd4d63e8114c240df8e17c06c628859c89d9a922a75a2139ff3bb3cc8",
+    "namlab/smoke.py": "b3f9264d4e68a970c218e0bab27da7f66b3e08faaff6892f9226048e5ca53c6f",
+    "provenance/namlab/accepted_batch_check.lock.json": "8df7d5199d77a0d7a36751dda1c73aca0b0c256cfef288f6a070eb0f467f7f60",
+    "provenance/namlab/baseline.lock.json": "49ea8766742c3ad02ea19f38a24dcb8f813a723d7e1b64a67a7a1c7f2dad9a95",
+    "provenance/namlab/preparation_20261204.lock.json": "a8e3aa27b6ade7d3e4f34c088fa79b3a6a65b7807f62cc42cb93664b8ca98ba3",
+    "provenance/namlab/server_inputs_20261204.lock.json": "293e51f973fb56b5e0eea1ab6bc5f319bd411ea2884d28da26c8f622944c9d9b",
+    "provenance/namlab/transfer_source.lock.json": "4a64b63a9664f38f7b0e9f88b3f6a50796f22bf9b76502c3fdf809c8031b00ac",
+    "tools/namlab/audit_server_state.py": "0404e0301bc2a7be7db064743844d8631aa615b1bab19a8d48a2a7550f211144",
+    "tools/namlab/check_real_batch.py": "bc9bf92353e38de27d47b90e6151aea460b7352ce6b85e4842981b4f205a8241",
+    "tools/namlab/check_region_inputs.py": "450a3e25071649ec9c0c335fbec62fa5737cdf78db3843cfcf1503b28fab3ffc",
+    "tools/namlab/smoke_pair.py": "2aa79ab832b24a1a01ef367a7613187983544a922b00395e5aeeaacb872b379f"
+  },
+  "formal_training_started": false,
+  "full_training_entry_available": false
+}

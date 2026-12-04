@@ -1,0 +1,11 @@
+{
+  "source_and_config_hashes_match": true,
+  "paired_three_batches_and_flips_equal": true,
+  "actual_updates_each": 3,
+  "parameters_changed_each": true,
+  "git_states_before_after_equal": true,
+  "positive_boundary_covered_all_three_steps": true,
+  "same_initial_model_and_pretrained_hash": true,
+  "formal_training_started": false,
+  "full_training_results_available": false
+}

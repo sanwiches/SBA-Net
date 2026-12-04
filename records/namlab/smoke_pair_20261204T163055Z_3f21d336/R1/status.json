@@ -1,0 +1,8 @@
+{
+  "state": "smoke_passed",
+  "mode": "smoke",
+  "formal_training_started": false,
+  "optimizer_updates": 3,
+  "group": "R1",
+  "run_directory": "/home/data2/XintongHu/SBA-Net-NAMLab/runs/smoke_pair_20261204T163055Z_3f21d336/R1"
+}

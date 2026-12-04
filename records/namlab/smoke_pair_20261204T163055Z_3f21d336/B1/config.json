@@ -1,0 +1,81 @@
+{
+  "run_directory": "/home/data2/XintongHu/SBA-Net-NAMLab/runs/smoke_pair_20261204T163055Z_3f21d336/B1",
+  "group": "B1",
+  "mode": "smoke",
+  "code_commit": "b7809869b639490b1f6b3e69ce540bde18afc9f2",
+  "recipe_sha256": "363898d3fa74a095f84e916951bc201aa1e0a04bd0246845258aee87c3ef3a0a",
+  "pair_protocol_sha256": "e88e0dccdfe6fa36d91a60fedb6a5ff3bd4ff786eddb7a4192e6c1f886a2b1d1",
+  "initial_model_state_sha256": "7a6aef7d54a52dd21e5ae57bc5b973e33531125d1c2f1b9c4535e97a9f0dac33",
+  "initial_parameter_sha256": "75fe4852847b4c8ebd52a6a5ced4c03e7f4b3ca6d56f2de713ea8dd2f28cefc3",
+  "pretrained_sha256": "6c64b3138f2f4fcb3bcc4cafde11619c4f440eb1631787e93a682fd88305888a",
+  "accepted_check_matches": [
+    "/home/data2/XintongHu/SBA-Net-NAMLab/runs/check_20261204T155450Z_66431d3c"
+  ],
+  "preparation_run": "/home/data2/XintongHu/SBA-Net-NAMLab/runs/preflight_20261204T115718Z_cb898baf",
+  "input_and_cache_hashes_verified": 7002,
+  "batch_size": 4,
+  "optimizer_steps_requested": 3,
+  "region_weights": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "original_scribble_weight": 1,
+  "seed": 10,
+  "smoke_sample_order": [
+    "0009",
+    "1003",
+    "1348",
+    "1131",
+    "0150",
+    "0837",
+    "1013",
+    "0728",
+    "1374",
+    "1883",
+    "1361",
+    "0357"
+  ],
+  "coverage": {
+    "positive_boundary_image_id": "0009",
+    "positive_pixels_at_352": 6,
+    "policy": "Smoke-only coverage ordering, same for B1/R1; formal shuffle is not reproduced"
+  },
+  "GPU": "NVIDIA GeForce RTX 3090",
+  "visible_devices": "GPU-81cd79f7-4a8d-2a51-bbf8-49601d367c86",
+  "torch": "1.9.0+cu111",
+  "numpy": "1.23.5",
+  "compatibility": {
+    "tensorboard": {
+      "version_attribute_present_before": false,
+      "version_module_file": "/home/data2/XintongHu/GeleNet/envs/sbanet_repro/lib/python3.8/site-packages/setuptools/_distutils/version.py",
+      "policy": "import existing submodule only; no package installation or baseline edit"
+    },
+    "model": {
+      "torchvision_import": "existing torchvision.models.utils",
+      "legacy_BN_counters_kept_at_original_default": [
+        "features.1.num_batches_tracked",
+        "features.4.num_batches_tracked",
+        "features.8.num_batches_tracked",
+        "features.11.num_batches_tracked",
+        "features.15.num_batches_tracked",
+        "features.18.num_batches_tracked",
+        "features.21.num_batches_tracked",
+        "features.25.num_batches_tracked",
+        "features.28.num_batches_tracked",
+        "features.31.num_batches_tracked",
+        "features.35.num_batches_tracked",
+        "features.38.num_batches_tracked",
+        "features.41.num_batches_tracked"
+      ],
+      "torch_load": {
+        "weights_only_argument_supported": false,
+        "policy": "legacy_existing_local_cache"
+      }
+    }
+  },
+  "scheduler_steps": 0,
+  "scheduler_note": "Smoke is 3 steps in epoch1; original epoch>=20 schedule is not entered",
+  "formal_training_started": false,
+  "checkpoint_saved": false
+}

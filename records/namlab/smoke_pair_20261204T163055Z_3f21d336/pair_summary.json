@@ -1,0 +1,17 @@
+{
+  "state": "smoke_pair_passed",
+  "optimizer_updates_by_group": {
+    "B1": 3,
+    "R1": 3
+  },
+  "initial_state_equal_and_matches_accepted_check": true,
+  "all_three_input_batches_and_flips_equal": true,
+  "first_step_original_losses_equal_with_tolerance": true,
+  "positive_boundary_branch_covered": true,
+  "both_groups_parameters_updated": true,
+  "all_losses_and_gradients_finite": true,
+  "formal_80_epoch_training_started": false,
+  "checkpoints_saved": false,
+  "meaning": "Short optimizer/paired-protocol acceptance only; not SOD evaluation or evidence of NAMLab improvement",
+  "run_directory": "/home/data2/XintongHu/SBA-Net-NAMLab/runs/smoke_pair_20261204T163055Z_3f21d336"
+}

@@ -1,0 +1,19 @@
+{
+  "state": "smoke_passed",
+  "group": "B1",
+  "mode": "smoke",
+  "run_directory": "/home/data2/XintongHu/SBA-Net-NAMLab/runs/smoke_pair_20261204T163055Z_3f21d336/B1",
+  "optimizer_updates": 3,
+  "parameters_changed": true,
+  "initial_model_state_sha256": "7a6aef7d54a52dd21e5ae57bc5b973e33531125d1c2f1b9c4535e97a9f0dac33",
+  "initial_parameter_sha256": "75fe4852847b4c8ebd52a6a5ced4c03e7f4b3ca6d56f2de713ea8dd2f28cefc3",
+  "final_parameter_sha256": "a8a069eef87c15a5e3f1a8e8f843e27860456fec65134f29c9233b59db33616a",
+  "pretrained_sha256": "6c64b3138f2f4fcb3bcc4cafde11619c4f440eb1631787e93a682fd88305888a",
+  "positive_boundary_pixels_first_batch": 6,
+  "positive_boundary_loss_first_batch": 0.44126442074775696,
+  "all_losses_and_gradients_finite": true,
+  "original_git_state_unchanged": true,
+  "formal_training_started": false,
+  "checkpoint_saved": false,
+  "peak_gpu_allocated_mib": 19961.92919921875
+}
