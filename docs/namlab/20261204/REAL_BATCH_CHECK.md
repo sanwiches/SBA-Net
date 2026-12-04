@@ -26,10 +26,14 @@ auto模式保留已设置的CUDA_VISIBLE_DEVICES约束；未设置时读取nvidi
 
 ## 验收与回传
 
-成功应出现BASELINE_VALUE_AND_LOGIT_GRADIENTS: PASS、REGION_AUXILIARY_GRADIENT: PASS、OPTIMIZER_UPDATES: 0 | LEARNABLE_PARAMETERS_UNCHANGED: PASS、REAL_NAMLAB_BATCH_CHECK: PASS、TRAINING_STARTED: NO。输出到全新runs/check_时间戳_随机码，旧目录不复用。结果只包含resolved.json、batch_check.json、gpu_selection.json、git_states.json、status.json，并自动打成batch_check_review.zip，打印RETURN_REVIEW_ZIP供回传。
+成功应出现BASELINE_VALUE_AND_LOGIT_GRADIENTS: PASS、REGION_AUXILIARY_GRADIENT: PASS、OPTIMIZER_UPDATES: 0 | LEARNABLE_PARAMETERS_UNCHANGED: PASS、REAL_NAMLAB_BATCH_CHECK: PASS、TRAINING_STARTED: NO。输出到全新runs/check_时间戳_随机码，旧目录不复用。结果包含resolved.json、batch_check.json、gpu_selection.json、git_states.json、status.json、runtime_environment.json、import_compatibility.json，并自动打成batch_check_review.zip，打印RETURN_REVIEW_ZIP供回传。
 
 失败保留failure.json或launcher_failure.json；不降batch、不换权重、不自动续跑训练。GPU/真实模型/完整原损失尚须这一步验证。
 
 ## 本地验证边界
 
 已用现成PyTorch2.8环境完成26项检查：25通过，1项因无OpenCV跳过。测试覆盖两种flip的五项和随机状态相同、输入/缓存损坏拒绝、原mask不重叠、额外随机draw拒绝、空/极端BCE、无空项重分配、实际原私有方法参考包装器与原AST损失的数值/梯度一致、构造器不调用、BN旧权重计数器兼容和GPU列表过滤。CPU等价测试用轻量可微smooth/LSC夹具，不代表已在本机运行真实SBA-Net、S-EOR或CUDA。本次仅准备并提交检查入口，正式训练仍未开始。
+
+## 首次服务器导入失败后的兼容更新
+
+check_20261204T124206Z_428fbc84通过7002份哈希后在旧TensorBoard导入处失败，未进入模型检查。修复和验证范围见[旧环境兼容记录](LEGACY_ENV_FIX.md)。更新后仍是同一个零更新检查协议，需创建新run重跑，旧失败保留。

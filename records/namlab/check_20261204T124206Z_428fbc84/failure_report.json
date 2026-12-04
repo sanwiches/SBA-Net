@@ -1,0 +1,22 @@
+{
+  "run_id": "check_20261204T124206Z_428fbc84",
+  "code_commit": "4171e280fbef8aef7d2b67838f9fff3486767523",
+  "server_path": "/home/data2/XintongHu/SBA-Net-NAMLab/runs/check_20261204T124206Z_428fbc84",
+  "state": "reported_failed_before_model_construction",
+  "error_type": "AttributeError",
+  "error_message": "module 'distutils' has no attribute 'version'",
+  "stage": "import original Trainer -> torch.utils.tensorboard",
+  "input_and_cache_hash_checks_reported_passed": 7002,
+  "selected_GPU_small_probe_passed": "GPU-81cd79f7-4a8d-2a51-bbf8-49601d367c86",
+  "model_forward_or_backward_reached": false,
+  "formal_training_started": false,
+  "optimizer_updates_reached": false,
+  "evidence": "User terminal trace, not original failure.json; stage inferred from the launched source and traceback",
+  "attachments_sha256": [
+    "9c5c46671299bec440da09b46f7d9133ca6467237d750942533151b7fb7747e5",
+    "9c5c46671299bec440da09b46f7d9133ca6467237d750942533151b7fb7747e5"
+  ],
+  "identical_attachment_contents_deduplicated": true,
+  "number_of_runs": 1,
+  "original_server_failure_directory_preserved": true
+}

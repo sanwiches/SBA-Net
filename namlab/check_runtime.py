@@ -13,6 +13,7 @@ import types
 import numpy as np
 import torch
 
+from namlab.compat import load_cached_state, prepare_tensorboard_import
 from namlab.data import numpy_states_equal, region_dataset
 from namlab.losses import auxiliary_loss, baseline_loss_function
 from tools.namlab.audit_server_state import snapshot
@@ -150,7 +151,7 @@ def model_with_local_weights(path):
         shim.load_state_dict_from_url = torch.hub.load_state_dict_from_url
         sys.modules["torchvision.models.utils"] = shim
     vgg = importlib.import_module("model.backbone.VGG")
-    state = torch.load(str(path), map_location="cpu", weights_only=True)
+    state, load_policy = load_cached_state(path, torch.load)
     with torch.random.fork_rng(devices=[]):
         probe = vgg.VGG(vgg.make_layers(vgg.cfgs["D"], batch_norm=True), init_weights=False)
     missing_counters = validate_vgg_feature_state(probe.state_dict(), state)
@@ -171,7 +172,7 @@ def model_with_local_weights(path):
         raise ValueError("Expected exactly one local VGG load")
     del state
     gc.collect()
-    return model.cuda(), {"torchvision_import": compatibility, "legacy_BN_counters_kept_at_original_default": missing_counters}
+    return model.cuda(), {"torchvision_import": compatibility, "legacy_BN_counters_kept_at_original_default": missing_counters, "torch_load": load_policy}
 
 
 def tensor_fingerprint(items):
@@ -259,6 +260,9 @@ def run_worker(run_dir, pretrained=None):
         if not torch.cuda.is_available() or torch.cuda.device_count() != 1:
             raise RuntimeError("Worker requires exactly one tested visible CUDA device")
         torch.cuda.set_device(0)
+        write_json(run / "runtime_environment.json", {"python": sys.version, "executable": sys.executable,
+            "torch": str(torch.__version__), "numpy": np.__version__, "gpu": torch.cuda.get_device_name(0),
+            "visible_devices": os.environ.get("CUDA_VISIBLE_DEVICES"), "training_started": False})
         base_lock = source_guard()
         recipe_path = ROOT / "configs/namlab/region_additive.json"
         recipe = json.loads(recipe_path.read_text(encoding="utf-8"))
@@ -277,6 +281,8 @@ def run_worker(run_dir, pretrained=None):
         os.environ["SBANET_BOUNDARY_DIR"] = spec["boundary_bank"]["path"]
         if cfg.TRAIN.LR_SCHEDULE.lower() != "exponential" or cfg.DATALOADER.NUM_WORKERS != 0:
             raise ValueError("Unexpected baseline schedule/worker policy")
+        tensorboard_compatibility = prepare_tensorboard_import()
+        write_json(run / "import_compatibility.json", tensorboard_compatibility)
         trainer_module = importlib.import_module("core.train.trainer_SSBANet")
         loss_module = importlib.import_module("model.loss_function.train_loss")
         loader_module = importlib.import_module("core.data.data_loader_fetch4")
@@ -284,6 +290,7 @@ def run_worker(run_dir, pretrained=None):
         weight_hash = file_hash(weight_path)
         random.seed(10); np.random.seed(10); torch.manual_seed(10); torch.cuda.manual_seed_all(10)
         model, compatibility = model_with_local_weights(weight_path)
+        compatibility["tensorboard_distutils"] = tensorboard_compatibility
         initial_state_hash = tensor_fingerprint(model.state_dict().items())
         parameters_before = {name: p.detach().cpu().clone() for name, p in model.named_parameters()}
         buffers_before = {name: p.detach().cpu().clone() for name, p in model.named_buffers()}

@@ -1,0 +1,45 @@
+NEW_CHECK_DIRECTORY: /home/data2/XintongHu/SBA-Net-NAMLab/runs/check_20261204T124206Z_428fbc84
+TESTING_GPU: GPU-81cd79f7-4a8d-2a51-bbf8-49601d367c86
+INPUT_HASH_CHECK: 500 / 7002
+INPUT_HASH_CHECK: 1000 / 7002
+INPUT_HASH_CHECK: 1500 / 7002
+INPUT_HASH_CHECK: 2000 / 7002
+INPUT_HASH_CHECK: 2500 / 7002
+INPUT_HASH_CHECK: 3000 / 7002
+INPUT_HASH_CHECK: 3500 / 7002
+INPUT_HASH_CHECK: 4000 / 7002
+INPUT_HASH_CHECK: 4500 / 7002
+INPUT_HASH_CHECK: 5000 / 7002
+INPUT_HASH_CHECK: 5500 / 7002
+INPUT_HASH_CHECK: 6000 / 7002
+INPUT_HASH_CHECK: 6500 / 7002
+INPUT_HASH_CHECK: 7000 / 7002
+INPUT_HASH_CHECK: 7002 / 7002
+REAL_NAMLAB_BATCH_CHECK: FAILED module 'distutils' has no attribute 'version' REPORT: /home/data2/XintongHu/SBA-Net-NAMLab/runs/check_20261204T124206Z_428fbc84
+Traceback (most recent call last):
+  File "/home/data2/XintongHu/SBA-Net-NAMLab/tools/namlab/check_real_batch.py", line 102, in <module>
+    main()
+  File "/home/data2/XintongHu/SBA-Net-NAMLab/tools/namlab/check_real_batch.py", line 40, in main
+    run_worker(args.worker_run, args.pretrained)
+  File "/home/data2/XintongHu/SBA-Net-NAMLab/namlab/check_runtime.py", line 280, in run_worker
+    trainer_module = importlib.import_module("core.train.trainer_SSBANet")
+  File "/home/data2/XintongHu/GeleNet/envs/sbanet_repro/lib/python3.8/importlib/__init__.py", line 127, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1014, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 991, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 975, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 671, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/home/data2/XintongHu/SBA-Net-NAMLab/core/train/trainer_SSBANet.py", line 14, in <module>
+    from torch.utils.tensorboard import SummaryWriter
+  File "/home/data2/XintongHu/GeleNet/envs/sbanet_repro/lib/python3.8/site-packages/torch/utils/tensorboard/__init__.py", line 4, in <module>
+    LooseVersion = distutils.version.LooseVersion
+AttributeError: module 'distutils' has no attribute 'version'
+Traceback (most recent call last):
+  File "/home/data2/XintongHu/SBA-Net-NAMLab/tools/namlab/check_real_batch.py", line 102, in <module>
+    main()
+  File "/home/data2/XintongHu/SBA-Net-NAMLab/tools/namlab/check_real_batch.py", line 88, in main
+    raise RuntimeError("Worker failed; preserve this new check directory: " + str(run))
+RuntimeError: Worker failed; preserve this new check directory: /home/data2/XintongHu/SBA-Net-NAMLab/runs/check_20261204T124206Z_428fbc84
+graduatesofzypscut@user-SYS-4029GP-TRT2:~$

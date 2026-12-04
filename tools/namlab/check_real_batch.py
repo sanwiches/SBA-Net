@@ -88,7 +88,7 @@ def main():
             raise RuntimeError("Worker failed; preserve this new check directory: " + str(run))
         package = run / "batch_check_review.zip"
         with zipfile.ZipFile(package, "x", compression=zipfile.ZIP_DEFLATED) as bundle:
-            for name in ("resolved.json", "batch_check.json", "git_states.json", "status.json", "gpu_selection.json"):
+            for name in ("resolved.json", "batch_check.json", "git_states.json", "status.json", "gpu_selection.json", "runtime_environment.json", "import_compatibility.json"):
                 bundle.write(run / name, name)
         print("RETURN_REVIEW_ZIP:", package, flush=True)
     except Exception as exc:

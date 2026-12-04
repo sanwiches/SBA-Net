@@ -1,0 +1,29 @@
+{
+  "failure_parent_commit": "4171e280fbef8aef7d2b67838f9fff3486767523",
+  "target_environment_from_preserved_server_requirements": {
+    "torch": "1.9.0+cu111",
+    "torchvision": "0.10.0+cu111",
+    "tensorboard": "2.14.0"
+  },
+  "local_test_torch": "2.8.0+cu129",
+  "tests_run": 31,
+  "tests_passed": 30,
+  "tests_skipped": 1,
+  "skip_reason": "OpenCV absent in local interpreter",
+  "regression_reproduced_exact_setuptools_distutils_import_error": true,
+  "version_module_primed_without_package_updates": true,
+  "old_torch_load_signature_simulated_without_weights_only_keyword": true,
+  "modern_torch_load_weights_only_path_tested": true,
+  "real_tiny_local_state_roundtrip_tested": true,
+  "load_errors_not_silently_retried": true,
+  "torch19_assert_close_API_confirmed_and_left_unchanged": true,
+  "baseline_source_files_unchanged": 41,
+  "python38_syntax_parsed": true,
+  "real_torch19_or_server_GPU_rerun": "pending",
+  "source_sha256": {
+    "namlab/compat.py": "dc20b97da3864bf02a1f5dd0d33ffbec3f0e1c8d3a74b2e6974fa230bee2eb1f",
+    "namlab/check_runtime.py": "41ae5b9d1f78b04b63c14253393d499348b66957c9aeb6dc506e8ad69d7fbeab",
+    "tools/namlab/check_real_batch.py": "bc9bf92353e38de27d47b90e6151aea460b7352ce6b85e4842981b4f205a8241",
+    "tests/namlab/test_legacy_compat.py": "35399283e8defbeddb632d7328bf3d517b1098c9d0f425d7da59509c206be92e"
+  }
+}
