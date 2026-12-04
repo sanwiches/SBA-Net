@@ -1,0 +1,24 @@
+{
+  "baseline_commit": "ef0a10717683a2781c04c575b3ef1fd894b10829",
+  "baseline_sources_sha256_equal": 41,
+  "ablation_common_config_equal": true,
+  "ignored_runtime_paths_verified": [
+    "runs/x/checkpoints/80.pth",
+    "datasets/x.jpg",
+    "weights/a.pt",
+    "prepared/0001.npz",
+    "regions/a.mat",
+    "outputs/raw.log"
+  ],
+  "model_code_changed": false,
+  "audit_safety_tests_passed": 4,
+  "training_started": false,
+  "server_live_audit_performed": false,
+  "tool_sha256": "0404e0301bc2a7be7db064743844d8631aa615b1bab19a8d48a2a7550f211144",
+  "local_audit_smoke": {
+    "baseline_source_equal": true,
+    "original_git_state_unchanged": true,
+    "report_sha256": "48c65f3336f7c8dace4906e368900f3cab57f5354cf13882d83c9662d4248d17",
+    "scope": "Local independent clone only; not the Linux server"
+  }
+}
