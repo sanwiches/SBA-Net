@@ -6,9 +6,17 @@
   "server": {
     "access_verified": false,
     "baseline_path_requested": "/home/data2/XintongHu/SBA-Net",
-    "sibling_path_proposed": "/home/data2/XintongHu/SBA-Net-NAMLab",
+    "sibling_path_proposed": "/home/data2/XintongHu/SBA-Net-NAMLab-CAM",
     "sibling_created": false,
     "migration_verified": false
+  },
+  "local": {
+    "experiment_directory": "D:/myfile/learning/������/������/12.3/SBA-Net-NAMLab-CAM",
+    "independent_clone_verified": true,
+    "existing_other_experiment": "D:/myfile/learning/������/������/12.3/SBA-Net-NAMLab",
+    "existing_other_branch": "exp/namlab-region-20261204",
+    "existing_other_commit_at_check": "c59c76820485c408c436e3f88d805ec53f7e4d34",
+    "existing_other_scope": "auxiliary_saliency_training_loss; outside_current_pseudolabel_scope"
   },
   "namlab": {
     "repository": "https://github.com/YunpingZheng/NAMLab",

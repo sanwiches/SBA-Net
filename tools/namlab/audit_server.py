@@ -153,8 +153,9 @@ def main(argv=None):
     try:
         if base.parent.is_dir():
             report["siblings"] = [path_info(p) for p in sorted(base.parent.iterdir()) if p.is_dir() or p.is_symlink()]
-        candidate = base.parent / "SBA-Net-NAMLab"
+        candidate = base.parent / "SBA-Net-NAMLab-CAM"
         report["proposed_sibling"] = repo_info(candidate)
+        report["other_namlab_sibling"] = repo_info(base.parent / "SBA-Net-NAMLab")
         if base.is_dir():
             report["structure"] = snapshot(base)
             report["sources"] = {rel: source_info(base, rel) for rel in SOURCE_PATHS}

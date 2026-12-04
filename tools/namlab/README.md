@@ -15,7 +15,7 @@ python3 -B tools/namlab/audit_server.py /home/data2/XintongHu/SBA-Net
 ```bash
 python3 -B tools/namlab/create_sibling.py \
   --base /home/data2/XintongHu/SBA-Net \
-  --destination /home/data2/XintongHu/SBA-Net-NAMLab \
+  --destination /home/data2/XintongHu/SBA-Net-NAMLab-CAM \
   --expected-base-head <�����������������HEAD>
 ```
 
