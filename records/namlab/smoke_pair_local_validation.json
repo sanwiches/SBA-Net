@@ -1,0 +1,24 @@
+{
+  "full_suite_tests_run": 40,
+  "full_suite_passed": 39,
+  "full_suite_skipped": 1,
+  "skip_reason": "OpenCV not installed in local interpreter",
+  "final_targeted_pair_tests_passed": 9,
+  "local_torch": "2.8.0+cu129",
+  "actual_Adam_updates_on_CPU_fixtures_verified": true,
+  "no_extra_batch_consumed_at_step_limit": true,
+  "finite_loss_and_positive_boundary_guards_verified": true,
+  "skipped_GradScaler_step_detected": true,
+  "paired_initialization_and_batch_trace_check_verified": true,
+  "accepted_server_check_lookup_by_hash_verified": true,
+  "baseline_source_files_unchanged": 41,
+  "python38_syntax_parsed": true,
+  "real_server_smoke_execution": "pending",
+  "formal_80_epoch_training_entry_available": false,
+  "source_sha256": {
+    "namlab/smoke.py": "b3f9264d4e68a970c218e0bab27da7f66b3e08faaff6892f9226048e5ca53c6f",
+    "tools/namlab/smoke_pair.py": "2aa79ab832b24a1a01ef367a7613187983544a922b00395e5aeeaacb872b379f",
+    "tests/namlab/test_smoke_pair.py": "eb89d11c64df3ccbb7618538b18e3aa932910e16a8be93da74ae420eebbc7b85",
+    "namlab/check_runtime.py": "e3af05ab4a9ca98b04a86cbb0f6218457917528a8c54679fb2fc0e96aa65b5d8"
+  }
+}

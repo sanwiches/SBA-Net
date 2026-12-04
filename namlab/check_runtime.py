@@ -250,7 +250,7 @@ def run_worker(run_dir, pretrained=None):
     if run.parent != ROOT / "runs" or run.is_symlink():
         raise ValueError("Worker output must be a new independent project run")
     status_path = run / "status.json"
-    status = {"state": "running", "mode": "check", "training_started": False, "optimizer_updates": 0}
+    status = {"state": "running", "mode": "check", "training_started": False, "optimizer_updates": 0, "run_directory": str(run)}
     write_json(status_path, status)
     spec = json.loads((ROOT / "provenance/namlab/server_inputs_20261204.lock.json").read_text(encoding="utf-8"))
     original = Path(spec["dataset_root"]).parents[3]
@@ -320,7 +320,7 @@ def run_worker(run_dir, pretrained=None):
             optimizer_calls["actual"] += 1
             raise AssertionError("Optimizer updates are forbidden in this entry")
         optimizer.step = forbidden_step
-        resolved = {"code_commit": before_git["new_project"]["head"]["value"],
+        resolved = {"run_directory": str(run), "run_id": run.name, "code_commit": before_git["new_project"]["head"]["value"],
                     "recipe_path": "configs/namlab/region_additive.json", "recipe_sha256": file_hash(recipe_path),
                     "preparation_run": str(prep), "preparation_metadata_lock": file_hash(ROOT / "provenance/namlab/preparation_20261204.lock.json"),
                     "verified_input_and_cache_files": verified_count, "initial_model_state_sha256": initial_state_hash,
