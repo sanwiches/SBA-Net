@@ -1,0 +1,34 @@
+{
+  "review_zip_sha256": "4ff5be66df81d063a192c24490f1bde30141b5f9d5dfacccdd94d7e23f698675",
+  "record_count": 1400,
+  "unique_IDs_and_train_set_equal": true,
+  "paired_source_hashes_compared": 5600,
+  "raw_config_source_and_tool_hashes_match": true,
+  "summary_totals_recomputed": true,
+  "before_after_git_states_equal": true,
+  "six_panel_hashes_and_seed10_selection_verified": true,
+  "visual_review_images": [
+    "0046",
+    "0098",
+    "1169",
+    "1316",
+    "1608",
+    "1627"
+  ],
+  "short_hierarchy": {
+    "image_id": "1034",
+    "available": 41,
+    "selected": [
+      10,
+      20,
+      30
+    ]
+  },
+  "all_aux_empty_and_original_scribble_empty": [
+    "0467",
+    "0736"
+  ],
+  "target_npz_downloaded_or_locally_rehashed": false,
+  "full_hierarchy_nesting_or_GT_purity_checked": false,
+  "training_started": false
+}

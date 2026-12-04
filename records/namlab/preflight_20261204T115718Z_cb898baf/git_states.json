@@ -1,0 +1,156 @@
+{
+  "before": {
+    "original_SBA-Net": {
+      "is_git_repository": true,
+      "head": {
+        "ok": true,
+        "value": "647c1fbdfb0459cde758c45e8429a10aef0728f1",
+        "error": ""
+      },
+      "branch": {
+        "ok": true,
+        "value": "repro/s-eor-linux-fix-20261202",
+        "error": ""
+      },
+      "status": {
+        "ok": true,
+        "value": "M core/data/data_loader_fetch2.py\n M core/data/data_loader_fetch4.py\n M core/data/transform4cv2_fetch1.py\n M core/data/transform4cv2_fetch2.py\n M core/data/transform4cv2_fetch4.py\n M core/train/make_boundary_label.py\n M core/train/make_cam.py\n M core/train/trainer_SSBANet.py\n M model/networks/resnet50_cam.py\n?? -remote --heads personal\n?? .gitignore\n?? docs/migration/20261203_171102/branch_before.txt\n?? docs/migration/20261203_171102/branches_before.txt\n?? docs/migration/20261203_171102/experiment_dirs.txt\n?? docs/migration/20261203_171102/git_status_before.txt\n?? docs/migration/20261203_171102/head_before.txt\n?? docs/migration/20261203_171102/remotes_before.txt\n?? docs/migration/20261203_171102/sbanet_repro_python.txt\n?? docs/migration/20261203_171102/sbanet_repro_requirements.txt\n?? docs/migration/20261203_171102/sbanet_repro_size.txt\n?? docs/migration/20261203_171102/sod_eval_162_python.txt\n?? docs/migration/20261203_171102/sod_eval_162_requirements.txt\n?? docs/migration/20261203_171102/sod_eval_162_size.txt\n?? docs/migration/20261203_171102/worktree_before.patch\n?? experiments logs tools outputs test_results; do\n?? experiments/sbanet_A_original/cam_blg.log\n?? experiments/sbanet_A_original/config/worktree_before_A.patch\n?? experiments/sbanet_cam_backup_20261202_193336/data_loader_fetch2.py\n?? experiments/sbanet_cam_backup_20261202_193336/make_boundary_label.py\n?? experiments/sbanet_cam_backup_20261202_193336/make_cam.py\n?? experiments/sbanet_cam_backup_20261202_193336/run_sample.py\n?? experiments/sbanet_cam_backup_20261202_193336/worktree.patch\n?? logs/S-EOR_CAM_BLG_20261202_170311/01_CAM_train.log\n?? logs/run_boundary_s_eor_tf030_gpu1_20261203_051453.log\n?? logs/run_full_prep_normfix_tf030_20261203_061449.log\n?? logs/run_full_prep_s_eor_20261203_022602.log\n?? logs/run_full_prep_s_eor_20261203_022908.log\n?? logs/run_full_prep_s_eor_gpu1_20261203_024549.log\n?? model/backbone/SpatialPath.py\n?? tools/run_boundary_s_eor_tf030.py\n?? tools/run_full_prep_s_eor.py\n?? tools/run_full_prep_s_eor_normfix_tf030.py",
+        "error": ""
+      },
+      "remotes": {
+        "ok": true,
+        "value": "origin\thttps://github.com/ZhouHuang23/SBA-Net.git (fetch)\norigin\thttps://github.com/ZhouHuang23/SBA-Net.git (push)\npersonal\tgit@github-sbanet:sanwiches/SBA-Net.git (fetch)\npersonal\tgit@github-sbanet:sanwiches/SBA-Net.git (push)",
+        "error": ""
+      },
+      "branches": {
+        "ok": true,
+        "value": "main 647c1fbdfb0459cde758c45e8429a10aef0728f1 refs/remotes/origin/main\nrepro/s-eor-linux-fix-20261202 647c1fbdfb0459cde758c45e8429a10aef0728f1 \nrepro/s-eor-paper-corrected-baseline-20261203 ef0a10717683a2781c04c575b3ef1fd894b10829 \norigin/HEAD 647c1fbdfb0459cde758c45e8429a10aef0728f1 \norigin/main 647c1fbdfb0459cde758c45e8429a10aef0728f1 \npersonal/analysis/s-eor-baseline-visualization-20261204 0a92946fb02a0bbe47c0accf4d246899da6cb96a \npersonal/exp/namlab-region-20261204 8655fb2e69e93a1ba009cfd6a94f827269d0b542 \npersonal/experiment/namlab-pseudolabel-20261204 8accaf362e76683abcb066b06ad44415ad8f2349 \npersonal/repro/s-eor-paper-corrected-baseline-20261203 ef0a10717683a2781c04c575b3ef1fd894b10829",
+        "error": ""
+      },
+      "worktrees": {
+        "ok": true,
+        "value": "worktree /home/data2/XintongHu/SBA-Net\nHEAD 647c1fbdfb0459cde758c45e8429a10aef0728f1\nbranch refs/heads/repro/s-eor-linux-fix-20261202",
+        "error": ""
+      },
+      "unstaged_diff_sha256": "ee3b8132920948e9413fb8b7f1b9212a285328e50110693ce64e5d16f1485bb4",
+      "staged_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "index_sha256": "84fa57483fc0ec7872dd6326a4597dfe5c6f58a4f87bf36249fee4ac6bc822b8"
+    },
+    "GeleNet": {
+      "is_git_repository": false
+    },
+    "new_project": {
+      "is_git_repository": true,
+      "head": {
+        "ok": true,
+        "value": "2e7232043bcf40d78bb54e51d504191a75a3a0e6",
+        "error": ""
+      },
+      "branch": {
+        "ok": true,
+        "value": "exp/namlab-region-20261204",
+        "error": ""
+      },
+      "status": {
+        "ok": true,
+        "value": "",
+        "error": ""
+      },
+      "remotes": {
+        "ok": true,
+        "value": "personal\thttps://github.com/sanwiches/SBA-Net.git (fetch)\npersonal\tgit@github-sbanet:sanwiches/SBA-Net.git (push)\nupstream\thttps://github.com/ZhouHuang23/SBA-Net.git (fetch)\nupstream\thttps://github.com/ZhouHuang23/SBA-Net.git (push)",
+        "error": ""
+      },
+      "branches": {
+        "ok": true,
+        "value": "exp/namlab-region-20261204 2e7232043bcf40d78bb54e51d504191a75a3a0e6 refs/remotes/personal/exp/namlab-region-20261204\npersonal/HEAD ef0a10717683a2781c04c575b3ef1fd894b10829 \npersonal/analysis/s-eor-baseline-visualization-20261204 0a92946fb02a0bbe47c0accf4d246899da6cb96a \npersonal/exp/namlab-region-20261204 2e7232043bcf40d78bb54e51d504191a75a3a0e6 \npersonal/experiment/namlab-pseudolabel-20261204 8accaf362e76683abcb066b06ad44415ad8f2349 \npersonal/repro/s-eor-paper-corrected-baseline-20261203 ef0a10717683a2781c04c575b3ef1fd894b10829",
+        "error": ""
+      },
+      "worktrees": {
+        "ok": true,
+        "value": "worktree /home/data2/XintongHu/SBA-Net-NAMLab\nHEAD 2e7232043bcf40d78bb54e51d504191a75a3a0e6\nbranch refs/heads/exp/namlab-region-20261204",
+        "error": ""
+      },
+      "unstaged_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "staged_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "index_sha256": "26275169364ca5ff56c708742d225fe3ae920d0cf72090c2a230a7e17bdd02d5"
+    }
+  },
+  "after": {
+    "original_SBA-Net": {
+      "is_git_repository": true,
+      "head": {
+        "ok": true,
+        "value": "647c1fbdfb0459cde758c45e8429a10aef0728f1",
+        "error": ""
+      },
+      "branch": {
+        "ok": true,
+        "value": "repro/s-eor-linux-fix-20261202",
+        "error": ""
+      },
+      "status": {
+        "ok": true,
+        "value": "M core/data/data_loader_fetch2.py\n M core/data/data_loader_fetch4.py\n M core/data/transform4cv2_fetch1.py\n M core/data/transform4cv2_fetch2.py\n M core/data/transform4cv2_fetch4.py\n M core/train/make_boundary_label.py\n M core/train/make_cam.py\n M core/train/trainer_SSBANet.py\n M model/networks/resnet50_cam.py\n?? -remote --heads personal\n?? .gitignore\n?? docs/migration/20261203_171102/branch_before.txt\n?? docs/migration/20261203_171102/branches_before.txt\n?? docs/migration/20261203_171102/experiment_dirs.txt\n?? docs/migration/20261203_171102/git_status_before.txt\n?? docs/migration/20261203_171102/head_before.txt\n?? docs/migration/20261203_171102/remotes_before.txt\n?? docs/migration/20261203_171102/sbanet_repro_python.txt\n?? docs/migration/20261203_171102/sbanet_repro_requirements.txt\n?? docs/migration/20261203_171102/sbanet_repro_size.txt\n?? docs/migration/20261203_171102/sod_eval_162_python.txt\n?? docs/migration/20261203_171102/sod_eval_162_requirements.txt\n?? docs/migration/20261203_171102/sod_eval_162_size.txt\n?? docs/migration/20261203_171102/worktree_before.patch\n?? experiments logs tools outputs test_results; do\n?? experiments/sbanet_A_original/cam_blg.log\n?? experiments/sbanet_A_original/config/worktree_before_A.patch\n?? experiments/sbanet_cam_backup_20261202_193336/data_loader_fetch2.py\n?? experiments/sbanet_cam_backup_20261202_193336/make_boundary_label.py\n?? experiments/sbanet_cam_backup_20261202_193336/make_cam.py\n?? experiments/sbanet_cam_backup_20261202_193336/run_sample.py\n?? experiments/sbanet_cam_backup_20261202_193336/worktree.patch\n?? logs/S-EOR_CAM_BLG_20261202_170311/01_CAM_train.log\n?? logs/run_boundary_s_eor_tf030_gpu1_20261203_051453.log\n?? logs/run_full_prep_normfix_tf030_20261203_061449.log\n?? logs/run_full_prep_s_eor_20261203_022602.log\n?? logs/run_full_prep_s_eor_20261203_022908.log\n?? logs/run_full_prep_s_eor_gpu1_20261203_024549.log\n?? model/backbone/SpatialPath.py\n?? tools/run_boundary_s_eor_tf030.py\n?? tools/run_full_prep_s_eor.py\n?? tools/run_full_prep_s_eor_normfix_tf030.py",
+        "error": ""
+      },
+      "remotes": {
+        "ok": true,
+        "value": "origin\thttps://github.com/ZhouHuang23/SBA-Net.git (fetch)\norigin\thttps://github.com/ZhouHuang23/SBA-Net.git (push)\npersonal\tgit@github-sbanet:sanwiches/SBA-Net.git (fetch)\npersonal\tgit@github-sbanet:sanwiches/SBA-Net.git (push)",
+        "error": ""
+      },
+      "branches": {
+        "ok": true,
+        "value": "main 647c1fbdfb0459cde758c45e8429a10aef0728f1 refs/remotes/origin/main\nrepro/s-eor-linux-fix-20261202 647c1fbdfb0459cde758c45e8429a10aef0728f1 \nrepro/s-eor-paper-corrected-baseline-20261203 ef0a10717683a2781c04c575b3ef1fd894b10829 \norigin/HEAD 647c1fbdfb0459cde758c45e8429a10aef0728f1 \norigin/main 647c1fbdfb0459cde758c45e8429a10aef0728f1 \npersonal/analysis/s-eor-baseline-visualization-20261204 0a92946fb02a0bbe47c0accf4d246899da6cb96a \npersonal/exp/namlab-region-20261204 8655fb2e69e93a1ba009cfd6a94f827269d0b542 \npersonal/experiment/namlab-pseudolabel-20261204 8accaf362e76683abcb066b06ad44415ad8f2349 \npersonal/repro/s-eor-paper-corrected-baseline-20261203 ef0a10717683a2781c04c575b3ef1fd894b10829",
+        "error": ""
+      },
+      "worktrees": {
+        "ok": true,
+        "value": "worktree /home/data2/XintongHu/SBA-Net\nHEAD 647c1fbdfb0459cde758c45e8429a10aef0728f1\nbranch refs/heads/repro/s-eor-linux-fix-20261202",
+        "error": ""
+      },
+      "unstaged_diff_sha256": "ee3b8132920948e9413fb8b7f1b9212a285328e50110693ce64e5d16f1485bb4",
+      "staged_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "index_sha256": "84fa57483fc0ec7872dd6326a4597dfe5c6f58a4f87bf36249fee4ac6bc822b8"
+    },
+    "GeleNet": {
+      "is_git_repository": false
+    },
+    "new_project": {
+      "is_git_repository": true,
+      "head": {
+        "ok": true,
+        "value": "2e7232043bcf40d78bb54e51d504191a75a3a0e6",
+        "error": ""
+      },
+      "branch": {
+        "ok": true,
+        "value": "exp/namlab-region-20261204",
+        "error": ""
+      },
+      "status": {
+        "ok": true,
+        "value": "",
+        "error": ""
+      },
+      "remotes": {
+        "ok": true,
+        "value": "personal\thttps://github.com/sanwiches/SBA-Net.git (fetch)\npersonal\tgit@github-sbanet:sanwiches/SBA-Net.git (push)\nupstream\thttps://github.com/ZhouHuang23/SBA-Net.git (fetch)\nupstream\thttps://github.com/ZhouHuang23/SBA-Net.git (push)",
+        "error": ""
+      },
+      "branches": {
+        "ok": true,
+        "value": "exp/namlab-region-20261204 2e7232043bcf40d78bb54e51d504191a75a3a0e6 refs/remotes/personal/exp/namlab-region-20261204\npersonal/HEAD ef0a10717683a2781c04c575b3ef1fd894b10829 \npersonal/analysis/s-eor-baseline-visualization-20261204 0a92946fb02a0bbe47c0accf4d246899da6cb96a \npersonal/exp/namlab-region-20261204 2e7232043bcf40d78bb54e51d504191a75a3a0e6 \npersonal/experiment/namlab-pseudolabel-20261204 8accaf362e76683abcb066b06ad44415ad8f2349 \npersonal/repro/s-eor-paper-corrected-baseline-20261203 ef0a10717683a2781c04c575b3ef1fd894b10829",
+        "error": ""
+      },
+      "worktrees": {
+        "ok": true,
+        "value": "worktree /home/data2/XintongHu/SBA-Net-NAMLab\nHEAD 2e7232043bcf40d78bb54e51d504191a75a3a0e6\nbranch refs/heads/exp/namlab-region-20261204",
+        "error": ""
+      },
+      "unstaged_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "staged_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "index_sha256": "26275169364ca5ff56c708742d225fe3ae920d0cf72090c2a230a7e17bdd02d5"
+    }
+  }
+}

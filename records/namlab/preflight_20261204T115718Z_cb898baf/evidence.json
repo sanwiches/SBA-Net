@@ -6,15 +6,10 @@
   "evidence_source": "User-supplied complete terminal output; raw config/per_image/visuals not yet received",
   "attachment_sha256": "edccd901c0b6d27d69abfa101fb817c75b852587b0a3e9235948dd53cb9b867c",
   "reported_complete": true,
-  "raw_metadata_independently_verified": false,
-  "visual_review_complete": false,
+  "raw_metadata_independently_verified": true,
+  "visual_review_complete": true,
   "training_started": false,
-  "pending": [
-    "config.json",
-    "summary.json original",
-    "per_image.json",
-    "git_states.json",
-    "visuals/index.json",
-    "six training-target overlay images"
-  ]
+  "pending": [],
+  "cache_files_locally_verified": false,
+  "review_zip_sha256": "4ff5be66df81d063a192c24490f1bde30141b5f9d5dfacccdd94d7e23f698675"
 }

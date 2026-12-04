@@ -1,0 +1,38 @@
+[
+  {
+    "image_id": "0046",
+    "path": "visuals/0046.jpg",
+    "sha256": "d01914edd1dee951ef4464809382c43aa539a8279238bbd5d9ffa8b9c79c9a42",
+    "legend": "FG red, BG green, unknown unpainted; original scribbles repainted; no dense GT"
+  },
+  {
+    "image_id": "0098",
+    "path": "visuals/0098.jpg",
+    "sha256": "6dd231cdd33dd73c6e5c0d9d6ee534a73cc7f0bcb94bacd2a2da8341abe9bb47",
+    "legend": "FG red, BG green, unknown unpainted; original scribbles repainted; no dense GT"
+  },
+  {
+    "image_id": "1169",
+    "path": "visuals/1169.jpg",
+    "sha256": "92855757f692ceb3b3083c629ba88b06d482da753172e69824dca50dcd0167d9",
+    "legend": "FG red, BG green, unknown unpainted; original scribbles repainted; no dense GT"
+  },
+  {
+    "image_id": "1316",
+    "path": "visuals/1316.jpg",
+    "sha256": "b9ad464d49fe6d9516f7870e1bb918ece1853ac951ecae933831429569ed92f2",
+    "legend": "FG red, BG green, unknown unpainted; original scribbles repainted; no dense GT"
+  },
+  {
+    "image_id": "1608",
+    "path": "visuals/1608.jpg",
+    "sha256": "849fcc66f4dc9435d8e87bd722376bc2726ce49247fca0bef73ad277521498ca",
+    "legend": "FG red, BG green, unknown unpainted; original scribbles repainted; no dense GT"
+  },
+  {
+    "image_id": "1627",
+    "path": "visuals/1627.jpg",
+    "sha256": "e2b3f4269f6f6fe0eb3cca067d5b32b6bbe1f6067faf5e753ca4b330f800950c",
+    "legend": "FG red, BG green, unknown unpainted; original scribbles repainted; no dense GT"
+  }
+]
