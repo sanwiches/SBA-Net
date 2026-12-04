@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-05",
+  "workspace_is_git_repository": false,
+  "source_repository": "../SBA-Net-NAMLab",
+  "frozen_source_commit": "67c0ccf1af191c4d7f3a1e0a3759dbb602e5b5ba",
+  "source_status_at_start": "clean",
+  "source_status_at_finish": [
+    "M namlab/check_runtime.py",
+    "?? namlab/smoke.py",
+    "?? records/namlab/smoke_pair_local_validation.json",
+    "?? tests/namlab/test_smoke_pair.py",
+    "?? tools/namlab/smoke_pair.py"
+  ],
+  "action": "Source repository was read-only throughout this task. Concurrent changes were retained; the independent D1 snapshot does not incorporate them.",
+  "D1_core_config_model_namlab_diff_from_frozen_base": []
+}

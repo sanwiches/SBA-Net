@@ -46,3 +46,7 @@ fetch4 返回 image/mask/gt/edge/gray，其中 gt 是涂鸦派生弱标签，不
 
 没有服务器连接配置，无法直接读取 MiT 完整源码、创建服务器 GPU 环境、现场核对数据缓存或运行真实 batch4。
 本地标准库/CPU夹具通过只证明接入机制和协议；不证明真实网络显存、原 Canny/LSC CUDA 或最终指标。
+
+## 收尾工作区检查
+
+同级 NAMLab 仓库由开始时干净变为存在 check_runtime.py 修改及 smoke_pair 等新增文件；这是本任务期间观察到的外部变更。本任务只读该仓库，未覆盖或混入这些修改。D1 保持初始67c0ccf快照，core/config/model/namlab相对该提交无内容差异；详细状态见 records/d1/workspace_audit.json。
