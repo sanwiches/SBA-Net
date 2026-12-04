@@ -1,0 +1,85 @@
+{
+  "status": "paired_prediction_files_pending_transfer",
+  "fixed_baseline23": [
+    "1927",
+    "0387",
+    "1856",
+    "1771",
+    "1012",
+    "0947",
+    "0825",
+    "1919",
+    "0249",
+    "0738",
+    "0820",
+    "1039",
+    "0015",
+    "0388",
+    "1935",
+    "0739",
+    "1863",
+    "0434",
+    "0054",
+    "1973",
+    "0192",
+    "0061",
+    "0060"
+  ],
+  "baseline_zero_tp_followup": [
+    "0249",
+    "0738",
+    "0820",
+    "0823",
+    "0843",
+    "1000",
+    "1039",
+    "1862"
+  ],
+  "fixed_random12": [
+    "1771",
+    "0015",
+    "1407",
+    "0347",
+    "0827",
+    "0729",
+    "0394",
+    "1850",
+    "1919",
+    "0825",
+    "1459",
+    "0738"
+  ],
+  "native_rois_xywh": {
+    "1863": [
+      0,
+      0,
+      220,
+      150
+    ],
+    "0947": [
+      319,
+      294,
+      103,
+      123
+    ],
+    "0825": [
+      500,
+      305,
+      99,
+      115
+    ]
+  },
+  "thresholds": [
+    0.1,
+    0.2,
+    0.3,
+    0.5,
+    0.7,
+    0.9
+  ],
+  "main_threshold": 0.5,
+  "prediction_scale": "saved uint8 / 255; no per-image normalization",
+  "gt_policy": "Pillow L >127",
+  "empty_gt_iou_and_recall": null,
+  "selection_note": "Predefined baseline cases plus both improvement and regression rankings; selected cases do not estimate full-set frequency."
+}

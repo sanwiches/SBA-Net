@@ -1,0 +1,27 @@
+DIAGNOSTICS_PROGRESS: 4 / 4
+PAIRED_PANEL: 1 / 4 0001
+PAIRED_PANEL: 2 / 4 0002
+PAIRED_PANEL: 3 / 4 0003
+PAIRED_PANEL: 4 / 4 0004
+DIAGNOSTICS_PROGRESS: 4 / 4
+PAIRED_PANEL: 1 / 4 0001
+PAIRED_PANEL: 2 / 4 0002
+PAIRED_PANEL: 3 / 4 0003
+PAIRED_PANEL: 4 / 4 0004
+test_end_to_end_export_keeps_improvement_regression_and_empty_gt (__main__.ExportFixture.test_end_to_end_export_keeps_improvement_regression_and_empty_gt) ... ok
+test_existing_output_is_never_overwritten (__main__.ExportFixture.test_existing_output_is_never_overwritten) ... ok
+test_path_escape_is_rejected (__main__.ExportFixture.test_path_escape_is_rejected) ... ok
+test_rgb_and_rgba_gt_use_pillow_l_not_any_channel (__main__.ExportFixture.test_rgb_and_rgba_gt_use_pillow_l_not_any_channel) ... ok
+test_size_mismatch_is_not_resized (__main__.ExportFixture.test_size_mismatch_is_not_resized) ... ok
+test_source_mutation_during_export_is_detected (__main__.ExportFixture.test_source_mutation_during_export_is_detected) ... ok
+test_all_23_real_baseline_inputs_match_previous_pixel_records (__main__.PixelProtocol.test_all_23_real_baseline_inputs_match_previous_pixel_records) ... ok
+test_components_keep_false_positive_island (__main__.PixelProtocol.test_components_keep_false_positive_island) ... ok
+test_eight_neighbour_connectivity (__main__.PixelProtocol.test_eight_neighbour_connectivity) ... ok
+test_empty_gt_is_not_assigned_perfect_iou (__main__.PixelProtocol.test_empty_gt_is_not_assigned_perfect_iou) ... ok
+test_python38_syntax (__main__.PixelProtocol.test_python38_syntax) ... ok
+test_uint8_threshold_without_stretch (__main__.PixelProtocol.test_uint8_threshold_without_stretch) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 1.813s
+
+OK
