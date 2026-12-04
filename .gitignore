@@ -1,21 +1,21 @@
-# Python 缓存
+# Python ����
 __pycache__/
 *.py[cod]
 .pytest_cache/
 .mypy_cache/
 .ipynb_checkpoints/
 
-# 虚拟环境
+# ���⻷��
 .venv/
 venv/
 env/
 
-# 本地配置与密钥
+# ������������Կ
 .env
 .env.*
 !.env.example
 
-# 临时文件和备份文件
+# ��ʱ�ļ��ͱ����ļ�
 *.bak
 *.bak_*
 *.before_*
@@ -25,10 +25,29 @@ env/
 *.swp
 *~
 
-# 数据集与完整实验产物
+# ���ݼ�������ʵ�����
 /datasets/
 /results/
 
-# 系统文件
+# ϵͳ�ļ�
 .DS_Store
 Thumbs.db
+
+# NAMLab experiment: large local artifacts stay outside ordinary Git
+/outputs/
+/experiments/
+/preprocessing/
+/checkpoints/
+/weights/
+/research/
+/build/
+*.pth
+*.pt
+*.ckpt
+*.npy
+*.npz
+*.mat
+*.zip
+*.tar
+*.tar.gz
+

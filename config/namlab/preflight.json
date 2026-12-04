@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "stage": "preflight_only",
+  "baseline_commit": "ef0a10717683a2781c04c575b3ef1fd894b10829",
+  "experiment_branch": "experiment/namlab-pseudolabel-20261204",
+  "server": {
+    "access_verified": false,
+    "baseline_path_requested": "/home/data2/XintongHu/SBA-Net",
+    "sibling_path_proposed": "/home/data2/XintongHu/SBA-Net-NAMLab",
+    "sibling_created": false,
+    "migration_verified": false
+  },
+  "namlab": {
+    "repository": "https://github.com/YunpingZheng/NAMLab",
+    "commit": "3da543a35dfedc09afc43d2ae1338a133d41790a",
+    "archive_sha256": "106075db498a8e318d798a8a1de80306bac2504992a5d07aca8dcb5bcb41113f",
+    "compiled": false,
+    "paper_full_text_checked": false,
+    "fusion_rule": null,
+    "selected_levels": null
+  },
+  "frozen_baseline_preprocessing": {
+    "conf_fg_thres": 0.30,
+    "conf_bg_thres": 0.07,
+    "window_size": 13,
+    "theta_scale": 0.30,
+    "theta_diff": 0.10,
+    "boundary_labels": {"BG": 0, "FG": 50, "BOUNDARY_FG_FG": 100, "BOUNDARY_FG_BG": 150, "IGNORE": 200},
+    "conf_labels": {"BG": 0, "FG": 1, "IGNORE": 255}
+  },
+  "inputs_to_verify": {
+    "train_split": null,
+    "test_split": null,
+    "scribbles": null,
+    "class_labels": null,
+    "mean_std": null,
+    "cam_checkpoint": null,
+    "original_cam_directory": null,
+    "original_boundary_directory": null,
+    "network_initialization": null,
+    "training_launcher": null,
+    "evaluation_launcher": null
+  },
+  "control_targets": {"train_images": 1400, "test_images": 600, "epochs": 80, "input_size": 352, "batch_size": 4},
+  "training_started": false,
+  "new_metrics": null
+}
