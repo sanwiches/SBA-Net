@@ -1,0 +1,10 @@
+{
+  "raw_recipe_and_preparation_hashes_match": true,
+  "loss_arithmetic_consistent": true,
+  "git_before_after_equal": true,
+  "reported_all_active_gradients_finite_nonzero": true,
+  "only_BatchNorm_running_buffers_changed": true,
+  "parameter_updates": 0,
+  "report_source": "User-provided real server result ZIP, checked against source/config locks and reported identities",
+  "server_check_directory_known": false
+}

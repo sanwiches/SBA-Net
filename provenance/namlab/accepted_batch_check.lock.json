@@ -1,0 +1,29 @@
+{
+  "evidence_id": "batch_check_review_b97031e8",
+  "review_zip_sha256": "b97031e8ec0adaf892d50ab3b23139e187ce31c613d7a3142941b096d8cc78b9",
+  "checked_code_commit": "67c0ccf1af191c4d7f3a1e0a3759dbb602e5b5ba",
+  "server_check_run_directory": null,
+  "directory_note": "Not included in the received package; locate existing server check by the two metadata hashes before use",
+  "metadata": {
+    "resolved.json": {
+      "path": "records/namlab/batch_check_review_b97031e8/resolved.json",
+      "sha256": "5b1bec84cffcdfb034c9196e0f90390560890a9892cd02e673dc7edab5751883"
+    },
+    "batch_check.json": {
+      "path": "records/namlab/batch_check_review_b97031e8/batch_check.json",
+      "sha256": "e9d8e5f44954e7cab113b434236e710b142ebebd87f8568b97bec4b46a8ff077"
+    },
+    "git_states.json": {
+      "path": "records/namlab/batch_check_review_b97031e8/git_states.json",
+      "sha256": "ce5883ef94c896eecd741d78d27c2c2d5730e4933e6d3a8f6ae8b17ab7bfed5b"
+    }
+  },
+  "initial_model_state_sha256": "7a6aef7d54a52dd21e5ae57bc5b973e33531125d1c2f1b9c4535e97a9f0dac33",
+  "pretrained_sha256": "6c64b3138f2f4fcb3bcc4cafde11619c4f440eb1631787e93a682fd88305888a",
+  "pretrained_path": "/home/graduatesofzypscut/.cache/torch/hub/checkpoints/vgg16_bn-6c64b313.pth",
+  "torch_version": "1.9.0+cu111",
+  "batch_size": 4,
+  "seed": 10,
+  "approved_for": "paired short optimizer smoke; no 80-epoch result yet",
+  "positive_boundary_branch_in_checked_batch": false
+}

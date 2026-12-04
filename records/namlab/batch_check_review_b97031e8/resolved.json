@@ -1,0 +1,68 @@
+{
+  "code_commit": "67c0ccf1af191c4d7f3a1e0a3759dbb602e5b5ba",
+  "recipe_path": "configs/namlab/region_additive.json",
+  "recipe_sha256": "e99cdb99450080810a06714bd983bc615ed1ca6739236409a33a05e7bfb08884",
+  "preparation_run": "/home/data2/XintongHu/SBA-Net-NAMLab/runs/preflight_20261204T115718Z_cb898baf",
+  "preparation_metadata_lock": "a8e3aa27b6ade7d3e4f34c088fa79b3a6a65b7807f62cc42cb93664b8ca98ba3",
+  "verified_input_and_cache_files": 7002,
+  "initial_model_state_sha256": "7a6aef7d54a52dd21e5ae57bc5b973e33531125d1c2f1b9c4535e97a9f0dac33",
+  "pretrained_path": "/home/graduatesofzypscut/.cache/torch/hub/checkpoints/vgg16_bn-6c64b313.pth",
+  "pretrained_sha256": "6c64b3138f2f4fcb3bcc4cafde11619c4f440eb1631787e93a682fd88305888a",
+  "weight_downloaded": false,
+  "compatibility": {
+    "torchvision_import": "existing torchvision.models.utils",
+    "legacy_BN_counters_kept_at_original_default": [
+      "features.1.num_batches_tracked",
+      "features.4.num_batches_tracked",
+      "features.8.num_batches_tracked",
+      "features.11.num_batches_tracked",
+      "features.15.num_batches_tracked",
+      "features.18.num_batches_tracked",
+      "features.21.num_batches_tracked",
+      "features.25.num_batches_tracked",
+      "features.28.num_batches_tracked",
+      "features.31.num_batches_tracked",
+      "features.35.num_batches_tracked",
+      "features.38.num_batches_tracked",
+      "features.41.num_batches_tracked"
+    ],
+    "torch_load": {
+      "weights_only_argument_supported": false,
+      "policy": "legacy_existing_local_cache"
+    },
+    "tensorboard_distutils": {
+      "version_attribute_present_before": false,
+      "version_module_file": "/home/data2/XintongHu/GeleNet/envs/sbanet_repro/lib/python3.8/site-packages/setuptools/_distutils/version.py",
+      "policy": "import existing submodule only; no package installation or baseline edit"
+    }
+  },
+  "batch_size": 4,
+  "seed": 10,
+  "region_weights": [
+    0.1,
+    0.15,
+    0.25
+  ],
+  "original_scribble_weight": 1.0,
+  "torch": "1.9.0+cu111",
+  "numpy": "1.23.5",
+  "python": "3.8.20 (default, Oct  3 2024, 15:24:27) \n[GCC 11.2.0]",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "visible_devices": "GPU-81cd79f7-4a8d-2a51-bbf8-49601d367c86",
+  "cudnn_benchmark": true,
+  "cudnn_deterministic": false,
+  "loader_policy": "explicit same seed10 generator for new paired B1/R1; historical B0 RNG trajectory not reproduced",
+  "batch_IDs": [
+    "0996",
+    "0486",
+    "0871",
+    "1574"
+  ],
+  "batch_flipped": [
+    true,
+    true,
+    false,
+    true
+  ],
+  "mode": "check"
+}

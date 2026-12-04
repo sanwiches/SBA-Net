@@ -1,0 +1,5 @@
+{
+  "version_attribute_present_before": false,
+  "version_module_file": "/home/data2/XintongHu/GeleNet/envs/sbanet_repro/lib/python3.8/site-packages/setuptools/_distutils/version.py",
+  "policy": "import existing submodule only; no package installation or baseline edit"
+}

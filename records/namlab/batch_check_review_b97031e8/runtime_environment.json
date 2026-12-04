@@ -1,0 +1,9 @@
+{
+  "python": "3.8.20 (default, Oct  3 2024, 15:24:27) \n[GCC 11.2.0]",
+  "executable": "/home/data2/XintongHu/GeleNet/envs/sbanet_repro/bin/python",
+  "torch": "1.9.0+cu111",
+  "numpy": "1.23.5",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "visible_devices": "GPU-81cd79f7-4a8d-2a51-bbf8-49601d367c86",
+  "training_started": false
+}
