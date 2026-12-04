@@ -1,6 +1,6 @@
 # S-EOR 基线可视化与案例分析
 
-已收到真实 600 张诊断包并完成总览级审阅：[分析报告](analysis.md)、[18 个初选案例](representative_samples.csv)、[18 张对照总览](figures/selected18_overview.jpg)。原始 PNG 和六联大图尚待补充；边界细节结论保持待核验状态。
+已完成23张原始文件复核，69个输入哈希及诊断值全部与上一轮记录一致。[更新分析报告](analysis_detail.md)、[20个精选案例](representative_samples.csv)、[原始输入生成的精选总览](figures/selected20_detail_overview.jpg)、[局部与文件校验记录](detail_review_manifest.json)。首轮总览级报告与18张裁剪总览作为阶段记录保留。
 
 固定基线为 [`ef0a107`](https://github.com/sanwiches/SBA-Net/commit/ef0a10717683a2781c04c575b3ef1fd894b10829)，训练 run 为 `sbanet_s_eor_normfix_tf030_20261203_061450/train_20261203_065536_retry`。本分支用于追加诊断工具及后续案例分析，已运行的源码保持基线内容。
 
@@ -73,3 +73,12 @@ git show FETCH_HEAD:tools/diagnostics/export_baseline_review_details.py > /tmp/e
 ```
 
 导出 `results/baseline_visualization_20261204_gtfix/detail_review_packet.zip`。它包含 18 个初选案例及另外五张高 MAE 样本的原图、原 GT、原预测和六联图；每个原始文件先与旧 CSV 的 SHA256 核对，输入变化会停止。完成后上传该 ZIP，可继续原分辨率复核。
+
+上述详细包现已收到并审阅，当前无须重复导出。若需重建本轮核验及图稿，可在拥有输入包和依赖的工作目录执行：
+
+```bash
+python tools/diagnostics/review_baseline_details.py /path/to/detail_review_packet.zip --out /path/to/detail_extracted
+python tools/diagnostics/build_detailed_review_figures.py --source /path/to/detail_extracted
+```
+
+核验工具会与仓库原600张CSV比对，重算23张数据；图稿工具保存固定20张的人工审阅说明、原像素局部位置、8邻域结构统计和图稿哈希。原始输入包继续由用户保存，仓库仅同步代表图和必要复核数据。

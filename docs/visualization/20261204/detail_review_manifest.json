@@ -1,0 +1,210 @@
+{
+  "review_date": "2026-12-04",
+  "baseline_commit": "ef0a10717683a2781c04c575b3ef1fd894b10829",
+  "detail_packet_sha256": "35494100792fe34539002f567d82fb1973111cb9bc4173871797158856b7649e",
+  "detail_packet_bytes": 6390084,
+  "verified_input_count": 69,
+  "visually_reviewed_case_count": 23,
+  "selected_case_count": 20,
+  "selected_case_ids": [
+    "1927",
+    "0387",
+    "1856",
+    "0947",
+    "0825",
+    "0249",
+    "0738",
+    "0820",
+    "1039",
+    "0015",
+    "0388",
+    "1935",
+    "0739",
+    "1863",
+    "0434",
+    "0054",
+    "1973",
+    "0192",
+    "0061",
+    "0060"
+  ],
+  "reviewed_supplementary_cases": [
+    "1771",
+    "1012",
+    "1919"
+  ],
+  "selection_note": "Initial 18 supplemented by five high-MAE cases; omit three overlapping references from the final 20, retain all 23 diagnostics.",
+  "native_crops": [
+    {
+      "id": "0947",
+      "bbox_xywh": [
+        319,
+        294,
+        103,
+        123
+      ],
+      "scale": 2,
+      "interpolation": "nearest",
+      "path": "figures/detail_crop_aircraft_0947.png"
+    },
+    {
+      "id": "0825",
+      "bbox_xywh": [
+        500,
+        305,
+        99,
+        115
+      ],
+      "scale": 2,
+      "interpolation": "nearest",
+      "path": "figures/detail_crop_river_0825.png"
+    },
+    {
+      "id": "1863",
+      "bbox_xywh": [
+        0,
+        0,
+        220,
+        150
+      ],
+      "scale": 2,
+      "interpolation": "nearest",
+      "path": "figures/detail_crop_localization_1863.png"
+    }
+  ],
+  "metric_scope": "23-case audit; 600-image metrics and baseline source unchanged.",
+  "artifacts": {
+    "representative_samples.csv": {
+      "sha256": "47a9d48213a52efb535e73e937479bbca8ed200b2fe65ffc14034f8abd13ef5c",
+      "bytes": 15054
+    },
+    "data/details_manifest.json": {
+      "sha256": "45660b03e04b72a8c619c56113675e7e92675caae6d78450e80443f702f148a1",
+      "bytes": 2665
+    },
+    "data/detail_audit.json": {
+      "sha256": "b3b3ac462b80f93dc0ee75791cf0be464d2c50a789fb42fbca101138aecb65db",
+      "bytes": 12145
+    },
+    "data/detail_case_metrics.csv": {
+      "sha256": "6453b2f2d7d39c8728c5dc316dbd07f47a462c0eb70f0ae28e2335665673a754",
+      "bytes": 6073
+    },
+    "data/detail_components.json": {
+      "sha256": "bf602f3259903764cdde0e5fca1af9fe391f0b33ac10888a1f6e29a255195fdc",
+      "bytes": 9469
+    },
+    "data/detail_threshold_diagnostics.csv": {
+      "sha256": "a3f48d77bd9669cff1dc7c7a6fd964fdd32b29ba1a3e655132cdaada204d96b4",
+      "bytes": 19109
+    },
+    "data/per_image_subset.csv": {
+      "sha256": "6da43c1b7af78f6e4207a40fec436d1a22e687dec765180c8e378c7a5d8f246e",
+      "bytes": 8691
+    },
+    "figures/detail_panels/0015.png": {
+      "sha256": "d33d9f0b739e5c2231bd1bd613cfdf3ccda8f8ab7bb3addcf266f591a05df71c",
+      "bytes": 217800
+    },
+    "figures/detail_panels/0054.png": {
+      "sha256": "f513085805aa4ad9aa43da42d28fb79e99883c6d20cf6077fe75fcc137ef1ad8",
+      "bytes": 147995
+    },
+    "figures/detail_panels/0060.png": {
+      "sha256": "f54b222cfef30aa26e2ae46d709215c68c0068df29d85fb986d1aaaf709a94f0",
+      "bytes": 268778
+    },
+    "figures/detail_panels/0061.png": {
+      "sha256": "3ba1fe2796fa3f372378a87cc605222c21991628f21d0fee0d91cfff70247222",
+      "bytes": 258709
+    },
+    "figures/detail_panels/0192.png": {
+      "sha256": "b831d87ccab57a8b53206b8877d62c4906d7789553d862ad3675e76f7c742dce",
+      "bytes": 309139
+    },
+    "figures/detail_panels/0249.png": {
+      "sha256": "789e8ec80e4b75e9bb29a31b3488f29e5ae290fab21e4d8a3d2baa426806a642",
+      "bytes": 215854
+    },
+    "figures/detail_panels/0387.png": {
+      "sha256": "06ad4659083509e807ad7ffce53d09ed65b5ec3cd597e0649ac42c9b1e10e680",
+      "bytes": 175358
+    },
+    "figures/detail_panels/0388.png": {
+      "sha256": "2d3af3630544155f9f01430bb6a8be496ac909cb958581f8801030030bd79da5",
+      "bytes": 163833
+    },
+    "figures/detail_panels/0434.png": {
+      "sha256": "a1714b93880c642e69a3327c8c3382bf71beea2c84b219ae0692298b0c3bbe11",
+      "bytes": 317734
+    },
+    "figures/detail_panels/0738.png": {
+      "sha256": "62fbf643547190abfc1e79e523453da382ca8d9e689118cf74be97d387e5a5da",
+      "bytes": 258343
+    },
+    "figures/detail_panels/0739.png": {
+      "sha256": "f0d4eb431bffc954f5af23c48927a232c72135769b380e86f7f32ca992699f2a",
+      "bytes": 281948
+    },
+    "figures/detail_panels/0820.png": {
+      "sha256": "52bfcf24ccedd40944ef171a6bf4a4bee3f41e84bc42a52ad1869e7b77e598c5",
+      "bytes": 249708
+    },
+    "figures/detail_panels/0825.png": {
+      "sha256": "8e9dabd7309d2281f7ecc12608e8ab27f1813b7f19d75db201644305bd00fab0",
+      "bytes": 289555
+    },
+    "figures/detail_panels/0947.png": {
+      "sha256": "a630d676ecd79c828ac35146ae8d086692b9014e11742ac75840b63b3b2b762b",
+      "bytes": 194283
+    },
+    "figures/detail_panels/1039.png": {
+      "sha256": "d9cd0a4a8bead20215946a0b108918768651379b7cd3671d1f1102462ecbb081",
+      "bytes": 229599
+    },
+    "figures/detail_panels/1856.png": {
+      "sha256": "8f99b0b55f6fca8788164370edee38f2d9e40abb266ed3e777dc1f152efce14c",
+      "bytes": 204465
+    },
+    "figures/detail_panels/1863.png": {
+      "sha256": "560384fdfc991565790030f0593c3053c9232208e907688b01b2d7e425102814",
+      "bytes": 209751
+    },
+    "figures/detail_panels/1927.png": {
+      "sha256": "2ec8c5492f2c5ee51d426f963dd58d68bd1b5769851c8b44a9a33414e75d92a0",
+      "bytes": 210378
+    },
+    "figures/detail_panels/1935.png": {
+      "sha256": "4d22eeaee27db3c7e0e8c5cee42f992330976cf9a0e1dcecb715a8e7772cac89",
+      "bytes": 260728
+    },
+    "figures/detail_panels/1973.png": {
+      "sha256": "68d9939aa05720b9e6db3b57033814bbce7da3240c56339a72d964c122dafdcf",
+      "bytes": 225605
+    },
+    "figures/detail_crop_aircraft_0947.png": {
+      "sha256": "88f98acc1ba1bd41fdb9b5f61ecfbb140a06f45d156fefc6d6c8110854ad9365",
+      "bytes": 32939
+    },
+    "figures/detail_crop_localization_1863.png": {
+      "sha256": "a8586dc4f727e516e975924e0cb15611dd422e3843df2a525cc534a8210dbae2",
+      "bytes": 91835
+    },
+    "figures/detail_crop_river_0825.png": {
+      "sha256": "7616fe750751d8eaeb59635f60d5b4bb90721a4e2547aa94e0e22d5d469dc891",
+      "bytes": 50242
+    },
+    "figures/detail_large_area_misses.jpg": {
+      "sha256": "93173e2a98e4478b9fe40ad4a17c441a395805cc2d92e6a7e79b17e7ed4403bd",
+      "bytes": 152064
+    },
+    "figures/detail_shadow_and_bridge_comparison.jpg": {
+      "sha256": "67cd666617a274727a9e427dd1618a04596b5fbef475deb03273eeaeb30cfa46",
+      "bytes": 136688
+    },
+    "figures/selected20_detail_overview.jpg": {
+      "sha256": "7809c8fb1df1c9a9e85dec2543e3ea98d7ed635d772764d60df660628bbd9ca3",
+      "bytes": 385743
+    }
+  }
+}

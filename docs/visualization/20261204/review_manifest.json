@@ -1,5 +1,8 @@
 {
   "review_date": "2026-12-04",
+  "stage": "historical_overview_review",
+  "artifacts_at_commit": "860e06a6aaf40ff6f39166c1aad2c822b1e33442",
+  "superseded_by": "detail_review_manifest.json",
   "baseline_commit": "ef0a10717683a2781c04c575b3ef1fd894b10829",
   "input_packet_sha256": "f56eb57372b76133e56c12d4888394c68affea8e9d61140d6cf1e4bea4a04637",
   "input_packet_bytes": 582795,

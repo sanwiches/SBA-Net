@@ -1,0 +1,470 @@
+{
+  "0947": {
+    "gt_components_8_connected": [
+      {
+        "area": 1554,
+        "bbox_xywh": [
+          331,
+          306,
+          79,
+          99
+        ],
+        "overlap_pixels": 1392,
+        "overlap_fraction": 0.8957528957528957,
+        "max_saved_gray": 254
+      },
+      {
+        "area": 1327,
+        "bbox_xywh": [
+          91,
+          126,
+          74,
+          87
+        ],
+        "overlap_pixels": 1105,
+        "overlap_fraction": 0.8327053504144687,
+        "max_saved_gray": 254
+      },
+      {
+        "area": 1288,
+        "bbox_xywh": [
+          146,
+          304,
+          79,
+          75
+        ],
+        "overlap_pixels": 1109,
+        "overlap_fraction": 0.8610248447204969,
+        "max_saved_gray": 254
+      },
+      {
+        "area": 1261,
+        "bbox_xywh": [
+          180,
+          125,
+          74,
+          87
+        ],
+        "overlap_pixels": 1060,
+        "overlap_fraction": 0.8406026962727994,
+        "max_saved_gray": 254
+      },
+      {
+        "area": 1056,
+        "bbox_xywh": [
+          92,
+          16,
+          78,
+          64
+        ],
+        "overlap_pixels": 926,
+        "overlap_fraction": 0.8768939393939394,
+        "max_saved_gray": 254
+      },
+      {
+        "area": 707,
+        "bbox_xywh": [
+          64,
+          311,
+          59,
+          51
+        ],
+        "overlap_pixels": 661,
+        "overlap_fraction": 0.9349363507779349,
+        "max_saved_gray": 254
+      }
+    ],
+    "prediction_components_8_connected": [
+      {
+        "area": 1484,
+        "bbox_xywh": [
+          335,
+          308,
+          73,
+          96
+        ],
+        "overlap_pixels": 1392,
+        "overlap_fraction": 0.9380053908355795,
+        "max_saved_gray": 254
+      },
+      {
+        "area": 1196,
+        "bbox_xywh": [
+          156,
+          307,
+          60,
+          71
+        ],
+        "overlap_pixels": 1109,
+        "overlap_fraction": 0.927257525083612,
+        "max_saved_gray": 254
+      },
+      {
+        "area": 1146,
+        "bbox_xywh": [
+          94,
+          128,
+          66,
+          82
+        ],
+        "overlap_pixels": 1105,
+        "overlap_fraction": 0.9642233856893543,
+        "max_saved_gray": 254
+      },
+      {
+        "area": 1096,
+        "bbox_xywh": [
+          183,
+          127,
+          68,
+          83
+        ],
+        "overlap_pixels": 1060,
+        "overlap_fraction": 0.9671532846715328,
+        "max_saved_gray": 254
+      },
+      {
+        "area": 983,
+        "bbox_xywh": [
+          94,
+          18,
+          75,
+          58
+        ],
+        "overlap_pixels": 926,
+        "overlap_fraction": 0.9420142421159715,
+        "max_saved_gray": 254
+      },
+      {
+        "area": 834,
+        "bbox_xywh": [
+          65,
+          315,
+          56,
+          47
+        ],
+        "overlap_pixels": 661,
+        "overlap_fraction": 0.7925659472422062,
+        "max_saved_gray": 254
+      }
+    ]
+  },
+  "0825": {
+    "gt_components_8_connected": [
+      {
+        "area": 8775,
+        "bbox_xywh": [
+          231,
+          0,
+          358,
+          420
+        ],
+        "overlap_pixels": 7497,
+        "overlap_fraction": 0.8543589743589743,
+        "max_saved_gray": 254
+      }
+    ],
+    "prediction_components_8_connected": [
+      {
+        "area": 6683,
+        "bbox_xywh": [
+          232,
+          0,
+          249,
+          239
+        ],
+        "overlap_pixels": 6503,
+        "overlap_fraction": 0.9730659883285949,
+        "max_saved_gray": 254
+      },
+      {
+        "area": 522,
+        "bbox_xywh": [
+          482,
+          209,
+          19,
+          64
+        ],
+        "overlap_pixels": 517,
+        "overlap_fraction": 0.9904214559386973,
+        "max_saved_gray": 254
+      },
+      {
+        "area": 433,
+        "bbox_xywh": [
+          490,
+          289,
+          61,
+          43
+        ],
+        "overlap_pixels": 431,
+        "overlap_fraction": 0.9953810623556582,
+        "max_saved_gray": 254
+      },
+      {
+        "area": 26,
+        "bbox_xywh": [
+          581,
+          398,
+          6,
+          7
+        ],
+        "overlap_pixels": 26,
+        "overlap_fraction": 1.0,
+        "max_saved_gray": 207
+      },
+      {
+        "area": 20,
+        "bbox_xywh": [
+          539,
+          394,
+          9,
+          4
+        ],
+        "overlap_pixels": 20,
+        "overlap_fraction": 1.0,
+        "max_saved_gray": 171
+      }
+    ]
+  },
+  "1863": {
+    "gt_components_8_connected": [
+      {
+        "area": 725,
+        "bbox_xywh": [
+          25,
+          89,
+          33,
+          23
+        ],
+        "overlap_pixels": 36,
+        "overlap_fraction": 0.0496551724137931,
+        "max_saved_gray": 166
+      },
+      {
+        "area": 704,
+        "bbox_xywh": [
+          23,
+          60,
+          34,
+          22
+        ],
+        "overlap_pixels": 91,
+        "overlap_fraction": 0.12926136363636365,
+        "max_saved_gray": 220
+      },
+      {
+        "area": 693,
+        "bbox_xywh": [
+          21,
+          31,
+          34,
+          21
+        ],
+        "overlap_pixels": 0,
+        "overlap_fraction": 0.0,
+        "max_saved_gray": 62
+      }
+    ],
+    "prediction_components_8_connected": [
+      {
+        "area": 1180,
+        "bbox_xywh": [
+          132,
+          1,
+          65,
+          30
+        ],
+        "overlap_pixels": 0,
+        "overlap_fraction": 0.0,
+        "max_saved_gray": 254
+      },
+      {
+        "area": 912,
+        "bbox_xywh": [
+          115,
+          43,
+          69,
+          22
+        ],
+        "overlap_pixels": 0,
+        "overlap_fraction": 0.0,
+        "max_saved_gray": 253
+      },
+      {
+        "area": 106,
+        "bbox_xywh": [
+          114,
+          32,
+          10,
+          13
+        ],
+        "overlap_pixels": 0,
+        "overlap_fraction": 0.0,
+        "max_saved_gray": 241
+      },
+      {
+        "area": 91,
+        "bbox_xywh": [
+          24,
+          65,
+          17,
+          9
+        ],
+        "overlap_pixels": 91,
+        "overlap_fraction": 1.0,
+        "max_saved_gray": 220
+      },
+      {
+        "area": 65,
+        "bbox_xywh": [
+          126,
+          334,
+          6,
+          20
+        ],
+        "overlap_pixels": 0,
+        "overlap_fraction": 0.0,
+        "max_saved_gray": 188
+      },
+      {
+        "area": 36,
+        "bbox_xywh": [
+          27,
+          97,
+          9,
+          6
+        ],
+        "overlap_pixels": 36,
+        "overlap_fraction": 1.0,
+        "max_saved_gray": 166
+      },
+      {
+        "area": 2,
+        "bbox_xywh": [
+          134,
+          419,
+          1,
+          2
+        ],
+        "overlap_pixels": 0,
+        "overlap_fraction": 0.0,
+        "max_saved_gray": 135
+      },
+      {
+        "area": 1,
+        "bbox_xywh": [
+          116,
+          45,
+          1,
+          1
+        ],
+        "overlap_pixels": 0,
+        "overlap_fraction": 0.0,
+        "max_saved_gray": 133
+      }
+    ]
+  },
+  "1919": {
+    "gt_components_8_connected": [
+      {
+        "area": 147,
+        "bbox_xywh": [
+          154,
+          181,
+          10,
+          17
+        ],
+        "overlap_pixels": 119,
+        "overlap_fraction": 0.8095238095238095,
+        "max_saved_gray": 254
+      },
+      {
+        "area": 140,
+        "bbox_xywh": [
+          254,
+          258,
+          8,
+          18
+        ],
+        "overlap_pixels": 138,
+        "overlap_fraction": 0.9857142857142858,
+        "max_saved_gray": 254
+      },
+      {
+        "area": 131,
+        "bbox_xywh": [
+          224,
+          170,
+          9,
+          16
+        ],
+        "overlap_pixels": 126,
+        "overlap_fraction": 0.9618320610687023,
+        "max_saved_gray": 254
+      },
+      {
+        "area": 109,
+        "bbox_xywh": [
+          143,
+          70,
+          9,
+          13
+        ],
+        "overlap_pixels": 61,
+        "overlap_fraction": 0.5596330275229358,
+        "max_saved_gray": 242
+      }
+    ],
+    "prediction_components_8_connected": [
+      {
+        "area": 180,
+        "bbox_xywh": [
+          251,
+          258,
+          12,
+          18
+        ],
+        "overlap_pixels": 138,
+        "overlap_fraction": 0.7666666666666667,
+        "max_saved_gray": 254
+      },
+      {
+        "area": 129,
+        "bbox_xywh": [
+          224,
+          171,
+          10,
+          15
+        ],
+        "overlap_pixels": 126,
+        "overlap_fraction": 0.9767441860465116,
+        "max_saved_gray": 254
+      },
+      {
+        "area": 123,
+        "bbox_xywh": [
+          155,
+          181,
+          9,
+          16
+        ],
+        "overlap_pixels": 119,
+        "overlap_fraction": 0.967479674796748,
+        "max_saved_gray": 254
+      },
+      {
+        "area": 61,
+        "bbox_xywh": [
+          145,
+          70,
+          6,
+          11
+        ],
+        "overlap_pixels": 61,
+        "overlap_fraction": 1.0,
+        "max_saved_gray": 242
+      }
+    ]
+  }
+}
