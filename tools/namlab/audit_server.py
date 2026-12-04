@@ -16,6 +16,9 @@ SOURCE_PATHS = (
     "core/train/make_cam.py", "core/train/make_boundary_label.py",
     "core/data/data_loader_fetch2.py", "core/data/data_loader_fetch4.py",
     "core/train/trainer_SSBANet.py", "config/config.py", "config/S-EOR.yaml",
+    "core/data/transform4cv2_fetch1.py", "core/data/transform4cv2_fetch2.py",
+    "core/data/transform4cv2_fetch4.py", "model/networks/resnet50_cam.py",
+    "model/networks/SSBANet.py",
     "tools/run_full_prep_s_eor_normfix_tf030.py", "tools/run_boundary_s_eor_tf030.py",
 )
 
@@ -77,6 +80,7 @@ def repo_info(repo):
         "git_dir": ("rev-parse", "--absolute-git-dir"),
         "common_dir": ("rev-parse", "--git-common-dir"),
         "baseline_object": ("cat-file", "-e", BASELINE + "^{commit}"),
+        "source_diff_from_baseline": ("diff", "--name-status", BASELINE, "--", "core", "model", "config"),
     }
     info["git"] = {key: git(repo, *args) for key, args in queries.items()}
     top = info["git"]["toplevel"]
@@ -116,9 +120,16 @@ def source_info(repo, rel):
 
 def artifact_info(repo, hash_large):
     manifest = repo / "docs/reproduction/20261203/run_artifacts.json"
-    if not manifest.is_file():
-        return {"historical_manifest_missing": str(manifest)}
-    prior = json.loads(manifest.read_text(encoding="utf-8-sig"))
+    manifest_source = "working_tree:" + str(manifest)
+    if manifest.is_file():
+        prior = json.loads(manifest.read_text(encoding="utf-8-sig"))
+    else:
+        object_path = BASELINE + ":docs/reproduction/20261203/run_artifacts.json"
+        archived = git(repo, "show", object_path)
+        if archived["returncode"] != 0:
+            return {"historical_manifest_missing": str(manifest), "git_object_error": archived["stderr"]}
+        prior = json.loads(archived["stdout"])
+        manifest_source = "git_object:" + object_path
     result = {}
     for key, record in prior.get("files", {}).items():
         rel = Path(record["path"])
@@ -127,6 +138,7 @@ def artifact_info(repo, hash_large):
             result[key] = {"error": "artifact path leaves repository; skipped"}
             continue
         item = path_info(path)
+        item["historical_manifest_source"] = manifest_source
         item["historical_sha256"] = record.get("sha256")
         item["historical_bytes"] = record.get("size")
         if path.is_file() and (hash_large or path.stat().st_size <= 8 * 1024 * 1024):
@@ -147,6 +159,7 @@ def main(argv=None):
     base = Path(os.path.abspath(args.base))
     report = {"schema_version": 1, "read_only": True, "network_used": False,
               "baseline_expected_commit": BASELINE, "baseline": repo_info(base),
+              "audit_script_sha256": sha256(Path(__file__)),
               "runtime": {"python": sys.version, "executable": sys.executable,
                           "commands": {k: shutil.which(k) for k in ("git", "cmake", "g++", "pkg-config", "matlab")}},
               "siblings": [], "sources": {}, "errors": []}

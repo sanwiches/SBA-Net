@@ -1,0 +1,345 @@
+graduatesofzypscut@user-SYS-4029GP-TRT2:/home/data2/XintongHu/SBA-Net$
+graduatesofzypscut@user-SYS-4029GP-TRT2:/home/data2/XintongHu/SBA-Net$ base=/home/data2/XintongHu/SBA-Net
+graduatesofzypscut@user-SYS-4029GP-TRT2:/home/data2/XintongHu/SBA-Net$ ls -ld "$base"
+xdepth 1 -printf '%y %f -> %l\n'
+GIT_OPTIONAL_LOCKS=0 git -C "$base" status --short --branch
+git -C "$base" rev-parse --show-toplevel HEAD
+git -C "$base" branch -avv
+git -C "$base" remote -v
+find "$base" -mindepth 1 -maxdepth 2 \
+  -not -path '*/.git/*' -not -path '*/datadrwxrwxr-x 15 graduatesofzypscut graduatesofzypscut 4096 12月  3 23:18 /home/data2/XintongHu/SBA-Net
+graduatesofzypscut@user-SYS-4029GP-TRT2:/home/data2/XintongHu/SBA-Net$ readlink -f "$base"
+sets/*' \
+  -not -path '*/results/*' -printf '%y %P -> %l\n'
+sed -n '1,220p' \
+  "$base/core/train/make_cam.py" \
+  "$base/core/train/make_boundary_label.py" \
+  "$base/tools/run_full_prep_s_eor_normfix_tf030/home/data2/XintongHu/SBA-Net
+graduatesofzypscut@user-SYS-4029GP-TRT2:/home/data2/XintongHu/SBA-Net$ find /home/data2/XintongHu -mindepth 1 -maxdepth 1 -printf '%y %f -> %l\n'
+f SBA-Net-Swin_S1_linux.zip ->
+f README_XintongHu_目录与实验说明.md ->
+d PAFR_original ->
+d SBA-Net-Swin-S1 ->
+d SBA-Net ->
+d SBA-Net_backbone_exp ->
+d SBA-Net_archive_20261203T164717Z_st1jpg8s ->
+d GeleNet ->
+d DPU-Former ->
+graduatesofzypscut@user-SYS-4029GP-TRT2:/home/data2/XintongHu/SBA-Net$ GIT_OPTIONAL_LOCKS=0 git -C "$base" status --short --branch
+## repro/s-eor-linux-fix-20261202
+ M core/data/data_loader_fetch2.py
+ M core/data/data_loader_fetch4.py
+ M core/data/transform4cv2_fetch1.py
+ M core/data/transform4cv2_fetch2.py
+ M core/data/transform4cv2_fetch4.py
+ M core/train/make_boundary_label.py
+ M core/train/make_cam.py
+ M core/train/trainer_SSBANet.py
+ M model/networks/resnet50_cam.py
+?? -remote --heads personal
+?? .gitignore
+?? docs/
+?? experiments logs tools outputs test_results; do
+?? experiments/
+?? logs/
+?? model/backbone/SpatialPath.py
+?? tools/
+graduatesofzypscut@user-SYS-4029GP-TRT2:/home/data2/XintongHu/SBA-Net$ git -C "$base" rev-parse --show-toplevel HEAD
+/home/data2/XintongHu/SBA-Net
+647c1fbdfb0459cde758c45e8429a10aef0728f1
+graduatesofzypscut@user-SYS-4029GP-TRT2:/home/data2/XintongHu/SBA-Net$ git -C "$base" branch -avv
+  main                                                            647c1fb [origin/main] Update README.md
+* repro/s-eor-linux-fix-20261202                                  647c1fb Update README.md
+  repro/s-eor-paper-corrected-baseline-20261203                   ef0a107 Archive successful S-EOR SBA-Net reproduction (2026-12-03)
+  remotes/origin/HEAD                                             -> origin/main
+  remotes/origin/main                                             647c1fb Update README.md
+  remotes/personal/analysis/s-eor-baseline-visualization-20261204 860e06a Archive reviewed baseline overviews, diagnostics and 18 representative cases
+  remotes/personal/repro/s-eor-paper-corrected-baseline-20261203  ef0a107 Archive successful S-EOR SBA-Net reproduction (2026-12-03)
+graduatesofzypscut@user-SYS-4029GP-TRT2:/home/data2/XintongHu/SBA-Net$ git -C "$base" remote -v
+origin  https://github.com/ZhouHuang23/SBA-Net.git (fetch)
+origin  https://github.com/ZhouHuang23/SBA-Net.git (push)
+personal        git@github-sbanet:sanwiches/SBA-Net.git (fetch)
+personal        git@github-sbanet:sanwiches/SBA-Net.git (push)
+graduatesofzypscut@user-SYS-4029GP-TRT2:/home/data2/XintongHu/SBA-Net$ find "$base" -mindepth 1 -maxdepth 2 \
+>   -not -path '*/.git/*' -not -path '*/datasets/*' \
+>   -not -path '*/results/*' -printf '%y %P -> %l\n'
+d __pycache__ ->
+f __pycache__/main.cpython-38.pyc ->
+d docs ->
+d docs/migration ->
+d test_results ->
+d test_results/cam_vis ->
+d test_results/boundary_label ->
+d test_results/sem_seg ->
+d test_results/cam ->
+d datasets ->
+f -remote --heads personal ->
+f README.md ->
+d experiments ->
+d experiments/sbanet_cam_backup_20261202_193336 ->
+d experiments/sbanet_A_original ->
+d .git ->
+f main.py ->
+d model ->
+d model/modules ->
+d model/backbone ->
+d model/networks ->
+d model/loss_function ->
+d core ->
+d core/inference ->
+d core/train ->
+d core/data ->
+d core/libs ->
+f run_sample.py.pre_fix_20261202_171627 ->
+d logs ->
+f logs/run_full_prep_s_eor_20261203_022908.log ->
+f logs/run_full_prep_s_eor_20261203_022602.log ->
+d logs/S-EOR_CAM_BLG_20261202_170311 ->
+f logs/run_full_prep_normfix_tf030_20261203_061449.log ->
+f logs/run_boundary_s_eor_tf030_gpu1_20261203_051453.log ->
+f logs/run_full_prep_s_eor_gpu1_20261203_024549.log ->
+d logs/S-EOR_CAM_BLG_20261202_171122 ->
+f experiments logs tools outputs test_results; do ->
+f run_sample.py ->
+f run_sample.py.before_indent_fix_20261202_171845 ->
+d outputs ->
+d outputs/weights ->
+f run_sample.py.bak_20261202_171122 ->
+d tools ->
+d tools/__pycache__ ->
+f tools/run_full_prep_s_eor_normfix_tf030.py ->
+f tools/run_boundary_s_eor_tf030.py ->
+f tools/run_full_prep_s_eor.py ->
+f tools/run_full_prep_s_eor.py.bak_before_main_20261203 ->
+f .gitignore ->
+d config ->
+f config/S-EOR.yaml ->
+d config/__pycache__ ->
+f config/config.py ->
+f config/ORSSD.yaml ->
+d results ->
+.py"graduatesofzypscut@user-SYS-4029GP-TRT2:/home/data2/XintongHu/SBA-Net$ sed -n '1,220p' \
+>   "$base/core/train/make_cam.py" \
+>   "$base/core/train/make_boundary_label.py" \
+>   "$base/tools/run_full_prep_s_eor_normfix_tf030.py"
+import torch
+from torch import multiprocessing, cuda
+from torch.utils.data import DataLoader
+import torch.nn.functional as F
+from torch.backends import cudnn
+from core.data.data_loader_fetch2 import make_CAM_dataset
+
+import numpy as np
+import os
+
+# import voc12.dataloader
+from core.libs import torchutils, imutils
+from model.networks.resnet50_cam import CAM
+
+cudnn.enabled = True
+
+
+def _work(process_id, model, dataset, args):
+    databin = dataset[process_id]
+    n_gpus = torch.cuda.device_count()
+    data_loader = DataLoader(databin, batch_size=1, shuffle=False, num_workers=0, pin_memory=False)
+    with torch.no_grad(), cuda.device(process_id):
+        model.cuda()
+
+        # for iter, pack in enumerate(data_loader):
+        for iter, (name, ms_img_list, size, label) in enumerate(data_loader):
+            img_name = name[0]
+            label = label[0]
+            size = size
+
+            valid_cat = torch.nonzero(
+                label > 0, as_tuple=False
+            ).flatten()
+
+            # 纯背景图片：不运行CAM推理
+            if valid_cat.numel() == 0:
+                np.save(
+                    os.path.join(args.cam_out_dir, img_name + '.npy'),
+                    {
+                        "keys": valid_cat.cpu(),
+                        "cam": np.empty((0, 0, 0), dtype=np.float32),
+                        "high_res": np.empty((0, 0, 0), dtype=np.float32),
+                        "is_background": True
+                    }
+                )
+                continue
+
+            strided_size = imutils.get_strided_size(size, 4)
+            strided_up_size = imutils.get_strided_up_size(size, 16)
+
+            outputs = [model.infer(img.cuda(non_blocking=True).float()) for img in ms_img_list]
+
+            strided_cam = torch.sum(torch.stack(
+                [F.interpolate(torch.unsqueeze(o, 0), strided_size, mode='bilinear', align_corners=False)[0] for o
+                 in outputs]), 0)
+
+            highres_cam = [F.interpolate(torch.unsqueeze(o, 1), strided_up_size,
+                                         mode='bilinear', align_corners=False) for o in outputs]
+            highres_cam = torch.sum(torch.stack(highres_cam, 0), 0)[:, 0, :size[0], :size[1]]
+
+            strided_cam = strided_cam[valid_cat]
+            strided_cam /= F.adaptive_max_pool2d(strided_cam, (1, 1)) + 1e-5
+
+            highres_cam = highres_cam[valid_cat]
+            highres_cam /= F.adaptive_max_pool2d(highres_cam, (1, 1)) + 1e-5
+
+            # save cams
+            np.save(
+                os.path.join(args.cam_out_dir, img_name + '.npy'),
+                {
+                    "keys": valid_cat.cpu(),
+                    "cam": strided_cam.cpu(),
+                    "high_res": highres_cam.cpu().numpy(),
+                    "is_background": False
+                }
+            )
+
+            if process_id == n_gpus - 1 and iter % max(1, len(databin) // 20) == 0:
+                print("%d " % ((5 * iter + 1) // (len(databin) // 20)), end='')
+
+
+def run(args):
+    model = CAM()
+    model.load_state_dict(torch.load(args.cam_weights_name), strict=True)
+    model.eval()
+
+    n_gpus = torch.cuda.device_count()
+
+    dataset = make_CAM_dataset()
+
+    dataset = torchutils.split_dataset(dataset, n_gpus)
+
+    print('[ ', end='')
+    multiprocessing.spawn(_work, nprocs=n_gpus, args=(model, dataset, args), join=True)
+    print(']')
+
+    torch.cuda.empty_cache()
+import os
+import numpy as np
+import imageio
+
+from torch import multiprocessing, cuda
+from torch.utils.data import DataLoader
+
+from core.data.data_loader_fetch2 import make_boundary_label_dataset
+from core.libs import torchutils, imutils
+import torch
+from torch.nn import functional as F
+
+
+def _work(process_id, infer_dataset, args):
+    databin = infer_dataset[process_id]
+    n_gpus = torch.cuda.device_count()
+    infer_data_loader = DataLoader(databin, shuffle=False, num_workers=0, pin_memory=False)
+
+    with torch.no_grad(), cuda.device(process_id):
+
+        for iter, (name, img) in enumerate(infer_data_loader):
+            img_name = name[0]
+            img = img[0].numpy()
+
+            cam_dict = np.load(
+                os.path.join(args.cam_out_dir, img_name + '.npy'),
+                allow_pickle=True
+            ).item()
+
+            # 纯背景图片：直接生成全背景标签
+            if cam_dict.get("is_background", False):
+                bg_label = np.zeros(
+                    img.shape[:2], dtype=np.uint8
+                )
+
+                imageio.imwrite(
+                    os.path.join(args.cam_vis_dir, img_name + '.png'),
+                    bg_label
+                )
+
+                imageio.imwrite(
+                    os.path.join(args.boundary_label_dir, img_name + '.png'),
+                    bg_label
+                )
+
+                continue
+
+            cams = cam_dict['high_res']
+            keys = np.pad(cam_dict['keys'] + 1, (1, 0), mode='constant')
+
+            # 1. find confident fg & bg
+            fg_conf_cam = np.pad(cams, ((1, 0), (0, 0), (0, 0)), mode='constant', constant_values=args.conf_fg_thres)
+            fg_conf_cam = np.argmax(fg_conf_cam, axis=0)
+            pred = imutils.crf_inference_label(img, fg_conf_cam, n_labels=keys.shape[0])
+            fg_conf = keys[pred]
+
+            bg_conf_cam = np.pad(cams, ((1, 0), (0, 0), (0, 0)), mode='constant', constant_values=args.conf_bg_thres)
+            bg_conf_cam = np.argmax(bg_conf_cam, axis=0)
+            # bg_conf_cam = np.argmin(bg_conf_cam, axis=0)  # 生成背景标签
+            pred = imutils.crf_inference_label(img, bg_conf_cam, n_labels=keys.shape[0])
+            bg_conf = keys[pred]
+
+            # 2. combine confident fg & bg
+            conf = fg_conf.copy()
+            conf[fg_conf == 0] = 255
+            conf[bg_conf + fg_conf == 0] = 0
+
+            # S-EOR每张图只有一个正类别
+            # 所有非零类别统一作为显著前景
+            # 255仍然保留为IGNORE
+            conf[(conf > 0) & (conf < 255)] = 1
+
+            imageio.imwrite(os.path.join(args.cam_vis_dir, img_name + '.png'),
+                            conf.astype(np.uint8))  # 边界CAM可视化？
+
+            # 3. convert to boundary label
+            window_size = args.window_size
+            seg_label = torch.from_numpy(conf).clamp(max=3).cuda()  # 加背景18
+
+            valid_bg_prop = (seg_label == 0).type(torch.float32)
+            valid_bg_prop = F.avg_pool2d(valid_bg_prop.unsqueeze(0), window_size, padding=window_size // 2,
+                                         stride=1, count_include_pad=False).squeeze() #
+            valid_fg_prop = torch.stack([(seg_label == i).type(torch.float32) for i in range(1, 3)])
+            valid_fg_prop = F.avg_pool2d(valid_fg_prop.unsqueeze(0), window_size, padding=window_size // 2,
+                                         stride=1, count_include_pad=False).squeeze()
+            valid_fg_prop = valid_fg_prop.permute(1, 2, 0)
+            valid_fg_prop = torch.sort(valid_fg_prop, dim=2, descending=True)[0] # 从大到小排序
+
+            boundary_label = torch.ones_like(seg_label, dtype=torch.uint8) * args.boundary_labels['IGNORE']
+            background = (valid_bg_prop > args.theta_scale * 2) * (
+                    (valid_bg_prop - valid_fg_prop[..., 0]) >= args.theta_diff * 2)
+            boundary_label[background] = args.boundary_labels['BG']
+
+            foreground = (valid_fg_prop[..., 0] > args.theta_scale * 2) * (
+                    (valid_fg_prop[..., 0] - valid_bg_prop) >= args.theta_diff * 2)
+            boundary_label[foreground] = args.boundary_labels['FG']
+
+            boundary_bf = (torch.min(valid_fg_prop[..., 0], valid_bg_prop) > args.theta_scale) * (
+                    abs((valid_fg_prop[..., 0] - valid_bg_prop)) < args.theta_diff)
+            boundary_label[boundary_bf] = args.boundary_labels['BOUNDARY_FG_BG']
+
+            boundary_ff = (valid_fg_prop[..., 1] > args.theta_scale) * (
+                    valid_fg_prop[..., 0] - valid_fg_prop[..., 1] < args.theta_diff)
+            boundary_label[boundary_ff] = args.boundary_labels['BOUNDARY_FG_FG']
+
+            boundary_label = boundary_label.cpu().numpy()
+            imageio.imwrite(os.path.join(args.boundary_label_dir, img_name + '.png'),
+                            boundary_label)
+
+            if process_id == n_gpus - 1 and iter % max(1, len(databin) // 20) == 0:
+                print("%d " % ((5 * iter + 1) // (len(databin) // 20)), end='')
+
+
+def run(args):
+    n_gpus = torch.cuda.device_count()
+    dataset = make_boundary_label_dataset()
+    dataset = torchutils.split_dataset(dataset, n_gpus)
+
+    print('[ ', end='')
+    multiprocessing.spawn(_work, nprocs=n_gpus, args=(dataset, args), join=True)
+    print(']')
+import os
+import sys
+graduatesofzypscut@user-SYS-4029GP-TRT2:/home/data2/XintongHu/SBA-Net$

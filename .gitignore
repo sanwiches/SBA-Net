@@ -1,21 +1,21 @@
-# Python ����
+# Python 缓存
 __pycache__/
 *.py[cod]
 .pytest_cache/
 .mypy_cache/
 .ipynb_checkpoints/
 
-# ���⻷��
+# 虚拟环境
 .venv/
 venv/
 env/
 
-# ������������Կ
+# 本地配置与密钥
 .env
 .env.*
 !.env.example
 
-# ��ʱ�ļ��ͱ����ļ�
+# 临时文件和备份文件
 *.bak
 *.bak_*
 *.before_*
@@ -25,11 +25,11 @@ env/
 *.swp
 *~
 
-# ���ݼ�������ʵ�����
+# 数据集与完整实验产物
 /datasets/
 /results/
 
-# ϵͳ�ļ�
+# 系统文件
 .DS_Store
 Thumbs.db
 

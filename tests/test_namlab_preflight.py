@@ -79,5 +79,43 @@ class PreflightSafety(unittest.TestCase):
         self.assertNotIn("abc", text)
 
 
+    def test_archive_manifest_fallback_does_not_restore_working_tree(self):
+        from unittest.mock import patch
+        import hashlib
+        artifact = self.base / "results/frozen/weight.bin"
+        artifact.parent.mkdir(parents=True)
+        artifact.write_bytes(b"fixture weight")
+        manifest = self.base / "docs/reproduction/20261203/run_artifacts.json"
+        manifest.parent.mkdir(parents=True)
+        manifest.write_text(json.dumps({"files": {"checkpoint": {
+            "path": "results/frozen/weight.bin", "size": artifact.stat().st_size,
+            "sha256": hashlib.sha256(artifact.read_bytes()).hexdigest()}}}), encoding="utf-8")
+        self.run_git("add", "docs/reproduction/20261203/run_artifacts.json")
+        self.run_git("-c", "user.name=Preflight Test", "-c", "user.email=test@example.invalid",
+                     "commit", "-qm", "archive manifest fixture")
+        archive_commit = self.run_git("rev-parse", "HEAD").strip()
+        manifest.unlink()
+        before = self.run_git("status", "--porcelain=v1", "--untracked-files=all")
+        index_before = (self.base / ".git/index").read_bytes()
+        with patch.object(audit_server, "BASELINE", archive_commit):
+            result = audit_server.artifact_info(self.base, True)["checkpoint"]
+        self.assertTrue(result["matches_historical_sha256"])
+        self.assertTrue(result["historical_manifest_source"].startswith("git_object:"))
+        self.assertFalse(manifest.exists())
+        self.assertEqual(before, self.run_git("status", "--porcelain=v1", "--untracked-files=all"))
+        self.assertEqual(index_before, (self.base / ".git/index").read_bytes())
+
+    def test_experiment_records_are_valid_utf8_without_replacement_characters(self):
+        paths = [ROOT / ".gitignore", ROOT / "config/namlab/preflight.json",
+                 ROOT / "tools/namlab/README.md"]
+        paths += list((ROOT / "docs/experiments/namlab").rglob("*.md"))
+        paths += list((ROOT / "docs/experiments/namlab").rglob("*.json"))
+        for path in paths:
+            with self.subTest(path=str(path)):
+                self.assertNotIn(chr(65533), path.read_text(encoding="utf-8"))
+        cfg = json.loads((ROOT / "config/namlab/preflight.json").read_text(encoding="utf-8"))
+        self.assertIn("\u5927\u4e09\u4e0a", cfg["local"]["experiment_directory"])
+
+
 if __name__ == "__main__":
     unittest.main()

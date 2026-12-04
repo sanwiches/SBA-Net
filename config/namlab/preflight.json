@@ -8,12 +8,22 @@
     "baseline_path_requested": "/home/data2/XintongHu/SBA-Net",
     "sibling_path_proposed": "/home/data2/XintongHu/SBA-Net-NAMLab-CAM",
     "sibling_created": false,
-    "migration_verified": false
+    "migration_verified": false,
+    "evidence_received": true,
+    "evidence_source": "user_terminal_paste",
+    "baseline_directory_exists_reported": true,
+    "baseline_realpath_reported": "/home/data2/XintongHu/SBA-Net",
+    "working_branch_reported": "repro/s-eor-linux-fix-20261202",
+    "working_head_reported": "647c1fbdfb0459cde758c45e8429a10aef0728f1",
+    "archive_baseline_commit_reported": "ef0a10717683a2781c04c575b3ef1fd894b10829",
+    "namlab_sibling_present_in_listing": false,
+    "source_byte_identity_verified": false,
+    "evidence_record": "docs/experiments/namlab/server_checks/20261204-review.json"
   },
   "local": {
-    "experiment_directory": "D:/myfile/learning/������/������/12.3/SBA-Net-NAMLab-CAM",
+    "experiment_directory": "D:/myfile/learning/大三上/课题组/12.3/SBA-Net-NAMLab-CAM",
     "independent_clone_verified": true,
-    "existing_other_experiment": "D:/myfile/learning/������/������/12.3/SBA-Net-NAMLab",
+    "existing_other_experiment": "D:/myfile/learning/大三上/课题组/12.3/SBA-Net-NAMLab",
     "existing_other_branch": "exp/namlab-region-20261204",
     "existing_other_commit_at_check": "c59c76820485c408c436e3f88d805ec53f7e4d34",
     "existing_other_scope": "auxiliary_saliency_training_loss; outside_current_pseudolabel_scope"
@@ -28,13 +38,23 @@
     "selected_levels": null
   },
   "frozen_baseline_preprocessing": {
-    "conf_fg_thres": 0.30,
+    "conf_fg_thres": 0.3,
     "conf_bg_thres": 0.07,
     "window_size": 13,
-    "theta_scale": 0.30,
-    "theta_diff": 0.10,
-    "boundary_labels": {"BG": 0, "FG": 50, "BOUNDARY_FG_FG": 100, "BOUNDARY_FG_BG": 150, "IGNORE": 200},
-    "conf_labels": {"BG": 0, "FG": 1, "IGNORE": 255}
+    "theta_scale": 0.3,
+    "theta_diff": 0.1,
+    "boundary_labels": {
+      "BG": 0,
+      "FG": 50,
+      "BOUNDARY_FG_FG": 100,
+      "BOUNDARY_FG_BG": 150,
+      "IGNORE": 200
+    },
+    "conf_labels": {
+      "BG": 0,
+      "FG": 1,
+      "IGNORE": 255
+    }
   },
   "inputs_to_verify": {
     "train_split": null,
@@ -49,7 +69,13 @@
     "training_launcher": null,
     "evaluation_launcher": null
   },
-  "control_targets": {"train_images": 1400, "test_images": 600, "epochs": 80, "input_size": 352, "batch_size": 4},
+  "control_targets": {
+    "train_images": 1400,
+    "test_images": 600,
+    "epochs": 80,
+    "input_size": 352,
+    "batch_size": 4
+  },
   "training_started": false,
   "new_metrics": null
 }
