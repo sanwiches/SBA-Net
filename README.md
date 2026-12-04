@@ -2,7 +2,7 @@
 
 本分支从已修正复现ef0a107派生，原始基线与历史记录保留。本机独立目录SBA-Net-NAMLab，GitHub使用个人SBA-Net仓库的独立exp/namlab-region-20261204分支。
 
-先读[状态核查](docs/namlab/20261204/STATE_AUDIT.md)与[实验方案](docs/namlab/20261204/EXPERIMENT_PLAN.md)。当前为迁移前审计和设计阶段，原core/model/config未改；configs/namlab仅是冻结设计，不是已可运行的训练配置。真实服务器审计、数据路径锁定和训练接通尚待完成。
+先读[状态核查](docs/namlab/20261204/STATE_AUDIT.md)与[实验方案](docs/namlab/20261204/EXPERIMENT_PLAN.md)。当前为迁移前审计和设计阶段，原core/model/config未改；configs/namlab仅是冻结设计，不是已可运行的训练配置。已收到并核对服务器审计、锁定训练输入；下一步执行[独立服务器准备与区域标签预检](docs/namlab/20261204/SERVER_PREPARE.md)。原训练器尚未接入新缓存，训练尚未启动。
 
 ---
 

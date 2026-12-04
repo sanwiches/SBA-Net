@@ -1,0 +1,20 @@
+{
+  "source_sha256": {
+    "namlab/__init__.py": "710700a1c3e2b19365ef1dc93d33b912569245696695793fe9dcc0db872d200c",
+    "namlab/region_targets.py": "18475bedd4d63e8114c240df8e17c06c628859c89d9a922a75a2139ff3bb3cc8",
+    "tools/namlab/check_region_inputs.py": "450a3e25071649ec9c0c335fbec62fa5737cdf78db3843cfcf1503b28fab3ffc",
+    "tests/namlab/test_region_targets.py": "c153d0a3c2b9daa1df543fb1bd0c173e4df8f6f20876a21ce365e4852548f173"
+  },
+  "python38_syntax_parsed": true,
+  "baseline_source_files_unchanged": 41,
+  "local_tests": {
+    "run": 14,
+    "passed": 13,
+    "skipped": 1,
+    "skip_reason": "OpenCV absent; actual nearest-neighbor resizing remains to be checked in the existing server environment"
+  },
+  "real_MAT_or_images_tested_locally": false,
+  "CUDA_or_training_started": false,
+  "server_execution": "pending_user_terminal_run",
+  "source_scope": "Pure propagation and offline input/cache preparation only; original trainer/model/config unchanged"
+}
