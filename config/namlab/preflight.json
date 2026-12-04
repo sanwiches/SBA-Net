@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "stage": "input_inspection_ready",
+  "stage": "sample_input_check_passed_pending_visual_review",
   "baseline_commit": "ef0a10717683a2781c04c575b3ef1fd894b10829",
   "experiment_branch": "experiment/namlab-pseudolabel-20261204",
   "server": {
@@ -20,7 +20,7 @@
     "source_byte_identity_verified": true,
     "evidence_record": "docs/experiments/namlab/server_checks/20261204-checkout-report.json",
     "checkout_verified_by_user_report": true,
-    "sibling_commit_reported": "f336b1bd95bdb2c1e81f47ddfcb6887d122b6c7d",
+    "sibling_commit_reported": "fa8d93e36f1eef02ffd83ccf2225c21c5c10e40e",
     "runtime_source_matches": 14,
     "historical_artifacts_sha256_match": true
   },
@@ -39,7 +39,27 @@
     "compiled": false,
     "paper_full_text_checked": false,
     "fusion_rule": null,
-    "selected_levels": null
+    "selected_levels": null,
+    "visual_review_completed": false,
+    "sample_input_check": {
+      "code_commit": "fa8d93e36f1eef02ffd83ccf2225c21c5c10e40e",
+      "run_directory": "/home/data2/XintongHu/SBA-Net-NAMLab-CAM/results/namlab_input_check_20261204T123419Z_317fd140",
+      "summary_record": "docs/experiments/namlab/server_checks/20261204-sample-summary.json",
+      "training_ID_count": 1400,
+      "samples_checked": 6,
+      "sample_ids": [
+        "1337",
+        "0032",
+        "0978",
+        "0225",
+        "0534",
+        "0467"
+      ],
+      "cells_per_sample_from_terminal": 60,
+      "sample_nesting_passed": true,
+      "all_1400_mat_contents_validated": false,
+      "per_image_statistics_reviewed": false
+    }
   },
   "frozen_baseline_preprocessing": {
     "conf_fg_thres": 0.3,

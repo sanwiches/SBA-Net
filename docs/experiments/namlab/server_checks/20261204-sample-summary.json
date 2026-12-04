@@ -1,0 +1,36 @@
+{
+  "state": "completed",
+  "training_ID_count": 1400,
+  "all_input_ID_sets_equal_train": true,
+  "sample_images_checked": 6,
+  "sample_ids": [
+    "1337",
+    "0032",
+    "0978",
+    "0225",
+    "0534",
+    "0467"
+  ],
+  "all_sample_hierarchies_nested": true,
+  "uninspected_training_images": 1394,
+  "all_1400_mat_contents_validated": false,
+  "manifest_sha256": "c99db38c992fd62bdcc465dc6150d06917fbb06adb62cfce9d060d1789382518",
+  "mean_std_sha256": "40541d369a8730f477e9b5e62b3e0fbe5484e474e683bb03047d868397dee435",
+  "mean": [
+    0.36272011690290196,
+    0.3902510814419759,
+    0.3711054201788756
+  ],
+  "std": [
+    0.100470309423213,
+    0.09104949820407007,
+    0.08639941248264701
+  ],
+  "original_git_and_sources_unchanged": true,
+  "training_started": false,
+  "labels_written": false,
+  "cam_values_modified": false,
+  "raw_cam_arrays_deserialized": false,
+  "fusion_rule_selected": false,
+  "elapsed_seconds": 20.92497430401272
+}

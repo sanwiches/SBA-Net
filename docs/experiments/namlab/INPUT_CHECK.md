@@ -40,3 +40,11 @@ CAM 和 cam_vis 候选来自固定边界库的同级目录，依据原完整预�
 PASS 后返回 summary.json、visuals/index.json 和 6 张图；失败返回终端错误与该目录 status.json。当前电脑仅有 NumPy，可执行合同测试；没有 OpenCV/SciPy 或真实 MAT，真实解码、读取和图像输出必须由服务器运行验证。
 
 本步骤不选择融合公式，不将同级区域实验的辅助 loss 或分位层策略迁入本轮。
+
+## 小样本 PASS 后的回传
+
+用户回报显示固定 6 张样本各 60 层且全部相邻层嵌套通过，但本会话尚未收到逐图统计和图片。无需重跑原检查，使用 export_input_review.py --run <已有运行目录> 导出已生成结果。
+
+导出器只依赖 Python 标准库，读取 summary/status/selection/per_image/resolved_inputs/original_state 和 visuals/index，逐张校验图片 SHA256。仅把这些元数据、索引中的 PNG 和新的 review_manifest.json 写入 ignored results/ 下全新 ZIP，打印 ZIP 路径与 SHA256；不复制数据集、权重、MAT 或批量 CAM，不改变旧 run。已有 ZIP、失败状态、图片校验失败或越界路径会停止。
+
+上传 ZIP 后，再进行图片和冲突统计审阅。导出完成不等于视觉验收完成，也不表示已确定融合规则。
