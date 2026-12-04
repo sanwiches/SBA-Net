@@ -1,3 +1,11 @@
+# SBA-Net-NAMLab 独立实验线
+
+本分支从已修正复现ef0a107派生，原始基线与历史记录保留。本机独立目录SBA-Net-NAMLab，GitHub使用个人SBA-Net仓库的独立exp/namlab-region-20261204分支。
+
+先读[状态核查](docs/namlab/20261204/STATE_AUDIT.md)与[实验方案](docs/namlab/20261204/EXPERIMENT_PLAN.md)。当前为迁移前审计和设计阶段，原core/model/config未改；configs/namlab仅是冻结设计，不是已可运行的训练配置。真实服务器审计、数据路径锁定和训练接通尚待完成。
+
+---
+
 ## S-EOR 复现归档（2026-12-03）
 
 当前分支保存用户已运行成功的代码。修改原因、运行证据、精确指标及限制见 [复现说明](docs/reproduction/20261203/README.md)。

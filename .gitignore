@@ -32,3 +32,33 @@ env/
 # 系统文件
 .DS_Store
 Thumbs.db
+
+# NAMLab experiment: large runtime artifacts remain outside ordinary Git
+/data/
+/resources/
+/checkpoints/
+/weights/
+/pretrained/
+/regions/
+/prepared/
+/frozen_supervision/
+/runs/
+/outputs/
+/test_results/
+/raw_logs/
+/envs/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.onnx
+*.npy
+*.npz
+*.mat
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+*.local.json

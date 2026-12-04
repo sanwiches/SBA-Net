@@ -1,0 +1,14 @@
+{
+  "repo": "sanwiches/GeleNet",
+  "branch": "V2-region-supervision",
+  "commit": "fbc73db47ed21bb2fde32b1bbfe15e63e16dc859",
+  "files": {
+    "region_targets.py": "f62bc810e8f3066764d22619e67c271e0dac055a",
+    "region_supervision_loss.py": "fc1eed097328ad3ffc4513d4185a1948052e8051",
+    "region_weight_schedule.py": "ac27c607ba4dd361a3193f789920a04b0d47ef91",
+    "train_region_supervision.py": "3419f8cfd835d8a2631d134edd3a82515d370a3b"
+  },
+  "local_blob_match_verified": true,
+  "transfer_scope": "region-target propagation and auxiliary saliency supervision; no KTM/RC/model migration",
+  "server_state_live_verified": false
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "status": "design_only_not_a_training_entry",
+  "baseline_commit": "ef0a10717683a2781c04c575b3ef1fd894b10829",
+  "model": "SSBANet_VGG",
+  "train_count": 1400,
+  "test_count": 600,
+  "input_size": 352,
+  "batch_size": 4,
+  "epochs": 80,
+  "seed": 10,
+  "checkpoint_selection": "fixed_epoch_80",
+  "optimizer": {
+    "name": "adam",
+    "lr": 0.0001,
+    "weight_decay": 0.0005
+  },
+  "lr_schedule": "baseline_exponential_gamma0.9_step_inside_epoch_ge20_save_block",
+  "original_scribble_weight": 1.0,
+  "edge_weight": 1.0,
+  "smooth_weight": 0.3,
+  "lsc_weight": 1.0,
+  "requires_verified_server_audit": true,
+  "requires_same_initialization_hash": true,
+  "dense_gt_in_target_generation": false,
+  "namlab_at_test": false,
+  "group": "B1",
+  "region_weights": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "region_level_policy": "quartiles_of_available_L",
+  "empty_terms": "zero_no_weight_redistribution",
+  "paths": "explicit_local_paths_after_server_audit"
+}
