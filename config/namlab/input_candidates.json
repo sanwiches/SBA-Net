@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "status": "paths_from_pinned_peer_evidence_current_CAM_project_check_pending",
+  "baseline_directory": "/home/data2/XintongHu/SBA-Net",
+  "baseline_commit": "ef0a10717683a2781c04c575b3ef1fd894b10829",
+  "baseline_source_sha256": {
+    "core/train/make_cam.py": "937285e0c691d2143dd2446a233d31f5c4fa9514c614c17e3d965db5f622f674",
+    "core/train/make_boundary_label.py": "54807ad773c9ba8aa11658ce8a0ee349bd1445f840fc32fc5c17e0c0baceaf18",
+    "core/data/data_loader_fetch2.py": "afc4c44d0b1c584aeef1dd5eb51c0265536153fe31da4f1a71525d9dae8ad424",
+    "core/data/data_loader_fetch4.py": "ce4897e0e977abab1fb4bf6587c05666088e37270558b367d7e87ac931c768ba",
+    "core/train/trainer_SSBANet.py": "61ceb352e089d20a47786686b4eb63f172b6a1a8707b927749b74e0ca808d5e1",
+    "config/config.py": "ebe2cdcdc6ef63db31f42e9ef638f3458438265c674af0fdd2a575a24ff84fa5",
+    "config/S-EOR.yaml": "d430cd8e6d4f5e0668aba51cb55d2176fd0df1d0da3c08c4dd0952de46981f5d",
+    "core/data/transform4cv2_fetch1.py": "37400bf1fec00c66e63cd927ed5403ca6670e7c64bc20193cc5acef9fef1af1a",
+    "core/data/transform4cv2_fetch2.py": "e2f4c9396f489e93d840fb4b2682128e7fa0ed18db747e284800876453507795",
+    "core/data/transform4cv2_fetch4.py": "0256448579082e057434126f29370b44260a322a5d7ebc6dc7f1da50c775090a",
+    "model/networks/resnet50_cam.py": "e311ec507c06c1cce0a699b27987715315e7ddb73216eddddbbf34d80a1331bb",
+    "model/networks/SSBANet.py": "cfd281a7d3a14a509a9e5c9256659bf8cbe955dc8a9eeac3cfc237b719c3a760",
+    "tools/run_full_prep_s_eor_normfix_tf030.py": "0362bf3b1743e2615d2d3928829ed4f90e104dd76ebc55f803d0812f4c912a80",
+    "tools/run_boundary_s_eor_tf030.py": "cfb2de14eca46c71cca4b5c9adab8625089b62ec9492c2e7bdc66530be3d36b1"
+  },
+  "peer_input_source": {
+    "repository": "/home/data2/XintongHu/SBA-Net-NAMLab",
+    "commit": "2e7232043bcf40d78bb54e51d504191a75a3a0e6",
+    "path": "provenance/namlab/server_inputs_20261204.lock.json",
+    "blob_sha": "467fa2c556a4d68eae81f6192d8cb01ecb440b18",
+    "evidence_kind": "pinned_peer_record; not a new direct server connection"
+  },
+  "dataset_root": "/home/data2/XintongHu/SBA-Net/datasets/SBA-Net_S-EOR/inspection_extracted_v1/S-EOR",
+  "train_manifest": {
+    "path": "/home/data2/XintongHu/SBA-Net/datasets/SBA-Net_S-EOR/inspection_extracted_v1/S-EOR/train.txt",
+    "resolved_path": "/home/data2/XintongHu/SBA-Net/datasets/SBA-Net_S-EOR/inspection_extracted_v1/S-EOR/train.txt",
+    "exists": true,
+    "bytes": 8400,
+    "sha256": "c99db38c992fd62bdcc465dc6150d06917fbb06adb62cfce9d060d1789382518",
+    "equals_historical_hash": true
+  },
+  "mean_std": {
+    "path": "/home/data2/XintongHu/SBA-Net/datasets/SBA-Net_S-EOR/inspection_extracted_v1/S-EOR/S-EOR-mean-std.mat",
+    "resolved_path": "/home/data2/XintongHu/SBA-Net/datasets/SBA-Net_S-EOR/inspection_extracted_v1/S-EOR/S-EOR-mean-std.mat",
+    "exists": true,
+    "bytes": 288,
+    "sha256": "40541d369a8730f477e9b5e62b3e0fbe5484e474e683bb03047d868397dee435",
+    "equals_historical_hash": true
+  },
+  "boundary_directory": "/home/data2/XintongHu/SBA-Net/results/sbanet_s_eor_normfix_tf030_20261203_061450/boundary_label",
+  "region_directory_candidate": "/home/data2/XintongHu/GeleNet/experiments/namlab_eorrssd_tuned_20261119/regions",
+  "cam_directory_candidate": "/home/data2/XintongHu/SBA-Net/results/sbanet_s_eor_normfix_tf030_20261203_061450/cam",
+  "confidence_directory_candidate": "/home/data2/XintongHu/SBA-Net/results/sbanet_s_eor_normfix_tf030_20261203_061450/cam_vis",
+  "candidate_derivation": "CAM/confidence directories are siblings of the reported frozen boundary bank as defined by the baseline full-preparation launcher; existence and IDs must be checked before use",
+  "historically_recorded_inputs": [
+    {
+      "kind": "image",
+      "path": "/home/data2/XintongHu/SBA-Net/datasets/SBA-Net_S-EOR/inspection_extracted_v1/S-EOR/train/image",
+      "count": 1400
+    },
+    {
+      "kind": "scribble",
+      "path": "/home/data2/XintongHu/SBA-Net/datasets/SBA-Net_S-EOR/inspection_extracted_v1/S-EOR/train/scribble",
+      "count": 1400
+    },
+    {
+      "kind": "gray",
+      "path": "/home/data2/XintongHu/SBA-Net/datasets/SBA-Net_S-EOR/inspection_extracted_v1/S-EOR/train/gray",
+      "count": 1400
+    }
+  ],
+  "environment_candidate": "/home/data2/XintongHu/GeleNet/envs/sbanet_repro/bin/python",
+  "sample": 6,
+  "selection_seed": 20261204,
+  "fusion_rule": null,
+  "labels_written": false,
+  "training_started": false
+}

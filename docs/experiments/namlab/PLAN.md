@@ -4,6 +4,8 @@
 
 最新进展：已收到用户服务器回报；项目路径/Git 根和归档分支存在，活动工作树有未提交修复，同级 NAMLab 目录在该次清单中不存在。完整迁移及新目录建立仍待核实。详见 [现场核查记录](server_checks/20261204-review.md)。
 
+最新阶段：用户已确认服务器独立 CAM 目录建立，14 个关键文件与 ef0a107 逐字节一致，权重/指标/日志的现场 SHA256 匹配。旧启动器路径已失效；已准备下一步 [输入与层级小样本检查](INPUT_CHECK.md)，尚未改写 CAM 或训练。
+
 ## 实验原则
 
 1. 冻结基线 `ef0a10717683a2781c04c575b3ef1fd894b10829`，保留原始工作树、暂存区、历史、涂鸦、数据、CAM、边界标签、权重和结果。不在基线目录切换实验分支。
@@ -25,7 +27,7 @@
 | GitHub 基线 | `sanwiches/SBA-Net` 的 `repro/s-eor-paper-corrected-baseline-20261203` 指向上述完整 SHA，已通过 GitHub 和 `git ls-remote` 交叉核实 |
 | GitHub 分析分支 | 检查时 `analysis/s-eor-baseline-visualization-20261204` 指向 `860e06a6aaf40ff6f39166c1aad2c822b1e33442`；其诊断工具不作为本实验训练源码基点 |
 | 服务器 | 已收到用户终端回报，本机仍未直接连接；项目路径和 Git 根已确认，完整迁移待核实 |
-| 服务器项目 / 同级目录 | 用户回报确认 `/home/data2/XintongHu/SBA-Net` 为实际 Git 根；父目录当次清单中没有 NAMLab 项目；创建前需再次检查 |
+| 服务器项目 / 同级目录 | 用户回报确认 SBA-Net-NAMLab-CAM 为独立 clone，f336b1b 时工作树干净；同级另有区域辅助损失和 NESSBoundary 实验，均保留 |
 | 历史产物 | 归档 manifest 记录了 80 epoch 权重与 600 张指标的路径和哈希；这些是历史证据，不替代当前文件检查 |
 | NAMLab | 官方仓库 `YunpingZheng/NAMLab`，提交 `3da543a35dfedc09afc43d2ae1338a133d41790a`；已阅读 Linux 源码与论文摘要，尚未取得可核对公式的论文全文，也未编译运行 |
 

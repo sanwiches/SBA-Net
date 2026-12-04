@@ -1,0 +1,1286 @@
+{
+  "schema_version": 1,
+  "read_only": true,
+  "network_used": false,
+  "baseline_expected_commit": "ef0a10717683a2781c04c575b3ef1fd894b10829",
+  "baseline": {
+    "path": "/home/data2/XintongHu/SBA-Net",
+    "lexists": true,
+    "exists": true,
+    "is_symlink": false,
+    "resolved": "/home/data2/XintongHu/SBA-Net",
+    "kind": "directory",
+    "bytes": 4096,
+    "git": {
+      "toplevel": {
+        "returncode": 0,
+        "stdout": "/home/data2/XintongHu/SBA-Net",
+        "stderr": ""
+      },
+      "head": {
+        "returncode": 0,
+        "stdout": "647c1fbdfb0459cde758c45e8429a10aef0728f1",
+        "stderr": ""
+      },
+      "branch": {
+        "returncode": 0,
+        "stdout": "repro/s-eor-linux-fix-20261202",
+        "stderr": ""
+      },
+      "status": {
+        "returncode": 0,
+        "stdout": "## repro/s-eor-linux-fix-20261202\n M core/data/data_loader_fetch2.py\n M core/data/data_loader_fetch4.py\n M core/data/transform4cv2_fetch1.py\n M core/data/transform4cv2_fetch2.py\n M core/data/transform4cv2_fetch4.py\n M core/train/make_boundary_label.py\n M core/train/make_cam.py\n M core/train/trainer_SSBANet.py\n M model/networks/resnet50_cam.py\n?? -remote --heads personal\n?? .gitignore\n?? docs/\n?? experiments logs tools outputs test_results; do\n?? experiments/\n?? logs/\n?? model/backbone/SpatialPath.py\n?? tools/",
+        "stderr": ""
+      },
+      "branches": {
+        "returncode": 0,
+        "stdout": "+ exp/nessnet-edge-supervision-20261204                           ef0a107 (/home/data2/XintongHu/SBA-Net_NESSBoundary) [personal/repro/s-eor-paper-corrected-baseline-20261203] Archive successful S-EOR SBA-Net reproduction (2026-12-03)\n  main                                                            647c1fb [origin/main] Update README.md\n* repro/s-eor-linux-fix-20261202                                  647c1fb Update README.md\n  repro/s-eor-paper-corrected-baseline-20261203                   ef0a107 Archive successful S-EOR SBA-Net reproduction (2026-12-03)\n  remotes/origin/HEAD                                             -> origin/main\n  remotes/origin/main                                             647c1fb Update README.md\n  remotes/personal/analysis/s-eor-baseline-visualization-20261204 0a92946 Verify original baseline inputs and archive 20 detailed representative cases\n  remotes/personal/exp/namlab-region-20261204                     8655fb2 Record received server audit and freeze verified training inputs\n  remotes/personal/experiment/namlab-pseudolabel-20261204         8accaf3 Separate CAM experiment from existing region-loss project\n  remotes/personal/repro/s-eor-paper-corrected-baseline-20261203  ef0a107 Archive successful S-EOR SBA-Net reproduction (2026-12-03)",
+        "stderr": ""
+      },
+      "remotes": {
+        "returncode": 0,
+        "stdout": "origin\thttps://github.com/ZhouHuang23/SBA-Net.git (fetch)\norigin\thttps://github.com/ZhouHuang23/SBA-Net.git (push)\npersonal\tgit@github-sbanet:sanwiches/SBA-Net.git (fetch)\npersonal\tgit@github-sbanet:sanwiches/SBA-Net.git (push)",
+        "stderr": ""
+      },
+      "git_dir": {
+        "returncode": 0,
+        "stdout": "/home/data2/XintongHu/SBA-Net/.git",
+        "stderr": ""
+      },
+      "common_dir": {
+        "returncode": 0,
+        "stdout": ".git",
+        "stderr": ""
+      },
+      "baseline_object": {
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "source_diff_from_baseline": {
+        "returncode": 0,
+        "stdout": "A\tconfig/__pycache__/config.cpython-36.pyc\nA\tcore/data/__pycache__/data_loader_fetch2.cpython-36.pyc\nA\tcore/data/__pycache__/data_loader_fetch3.cpython-36.pyc\nA\tcore/data/__pycache__/data_loader_fetch4.cpython-36.pyc\nA\tcore/data/__pycache__/transform.cpython-36.pyc\nA\tcore/data/__pycache__/transform4cv2_fetch1.cpython-36.pyc\nA\tcore/data/__pycache__/transform4cv2_fetch2.cpython-36.pyc\nA\tcore/data/__pycache__/transform4cv2_fetch3.cpython-36.pyc\nA\tcore/data/__pycache__/transform4cv2_fetch4.cpython-36.pyc\nA\tcore/inference/__pycache__/infer.cpython-36.pyc\nA\tcore/inference/__pycache__/infer_libs.cpython-36.pyc\nA\tcore/libs/__pycache__/__init__.cpython-36.pyc\nA\tcore/libs/__pycache__/imutils.cpython-36.pyc\nA\tcore/libs/__pycache__/logger.cpython-36.pyc\nA\tcore/libs/__pycache__/metric.cpython-36.pyc\nA\tcore/libs/__pycache__/pyutils.cpython-36.pyc\nA\tcore/libs/__pycache__/tools.cpython-36.pyc\nA\tcore/libs/__pycache__/torchutils.cpython-36.pyc\nA\tcore/train/__pycache__/make_boundary_label.cpython-36.pyc\nA\tcore/train/__pycache__/make_cam.cpython-36.pyc\nA\tcore/train/__pycache__/train_cam.cpython-36.pyc\nA\tcore/train/__pycache__/train_libs.cpython-36.pyc\nA\tmodel/loss_function/__pycache__/train_loss.cpython-36.pyc\nA\tmodel/modules/__pycache__/model_libs.cpython-36.pyc\nA\tmodel/networks/__pycache__/resnet50_cam.cpython-36.pyc",
+        "stderr": ""
+      }
+    },
+    "exact_repository_root": true
+  },
+  "audit_script_sha256": "2022dba313ab671989e3d748d8de858729f060a4745f2af48fbcb12a538827c0",
+  "runtime": {
+    "python": "3.8.10 (default, Mar 18 2025, 20:04:55) \n[GCC 9.4.0]",
+    "executable": "/usr/bin/python3",
+    "commands": {
+      "git": "/usr/bin/git",
+      "cmake": "/usr/bin/cmake",
+      "g++": "/usr/bin/g++",
+      "pkg-config": "/usr/bin/pkg-config",
+      "matlab": "/usr/local/bin/matlab"
+    }
+  },
+  "siblings": [
+    {
+      "path": "/home/data2/XintongHu/DPU-Former",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/DPU-Former",
+      "kind": "directory",
+      "bytes": 4096
+    },
+    {
+      "path": "/home/data2/XintongHu/GeleNet",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/GeleNet",
+      "kind": "directory",
+      "bytes": 4096
+    },
+    {
+      "path": "/home/data2/XintongHu/PAFR_original",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/PAFR_original",
+      "kind": "directory",
+      "bytes": 4096
+    },
+    {
+      "path": "/home/data2/XintongHu/SBA-Net",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net",
+      "kind": "directory",
+      "bytes": 4096
+    },
+    {
+      "path": "/home/data2/XintongHu/SBA-Net-NAMLab",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net-NAMLab",
+      "kind": "directory",
+      "bytes": 4096
+    },
+    {
+      "path": "/home/data2/XintongHu/SBA-Net-NAMLab-CAM",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net-NAMLab-CAM",
+      "kind": "directory",
+      "bytes": 4096
+    },
+    {
+      "path": "/home/data2/XintongHu/SBA-Net-Swin-S1",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net-Swin-S1",
+      "kind": "directory",
+      "bytes": 4096
+    },
+    {
+      "path": "/home/data2/XintongHu/SBA-Net_NESSBoundary",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net_NESSBoundary",
+      "kind": "directory",
+      "bytes": 4096
+    },
+    {
+      "path": "/home/data2/XintongHu/SBA-Net_archive_20261203T164717Z_st1jpg8s",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net_archive_20261203T164717Z_st1jpg8s",
+      "kind": "directory",
+      "bytes": 4096
+    },
+    {
+      "path": "/home/data2/XintongHu/SBA-Net_backbone_exp",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net_backbone_exp",
+      "kind": "directory",
+      "bytes": 4096
+    }
+  ],
+  "sources": {
+    "core/train/make_cam.py": {
+      "path": "/home/data2/XintongHu/SBA-Net/core/train/make_cam.py",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/core/train/make_cam.py",
+      "kind": "file",
+      "bytes": 3397,
+      "sha256": "937285e0c691d2143dd2446a233d31f5c4fa9514c614c17e3d965db5f622f674",
+      "matches_frozen_baseline_bytes": true,
+      "relevant_lines": [
+        {
+          "line": 43,
+          "text": "                        \"is_background\": True"
+        },
+        {
+          "line": 74,
+          "text": "                    \"is_background\": False"
+        }
+      ],
+      "literal_absolute_path_references": []
+    },
+    "core/train/make_boundary_label.py": {
+      "path": "/home/data2/XintongHu/SBA-Net/core/train/make_boundary_label.py",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/core/train/make_boundary_label.py",
+      "kind": "file",
+      "bytes": 5318,
+      "sha256": "54807ad773c9ba8aa11658ce8a0ee349bd1445f840fc32fc5c17e0c0baceaf18",
+      "matches_frozen_baseline_bytes": true,
+      "relevant_lines": [
+        {
+          "line": 31,
+          "text": "            if cam_dict.get(\"is_background\", False):"
+        },
+        {
+          "line": 52,
+          "text": "            fg_conf_cam = np.pad(cams, ((1, 0), (0, 0), (0, 0)), mode='constant', constant_values=args.conf_fg_thres)"
+        },
+        {
+          "line": 57,
+          "text": "            bg_conf_cam = np.pad(cams, ((1, 0), (0, 0), (0, 0)), mode='constant', constant_values=args.conf_bg_thres)"
+        },
+        {
+          "line": 65,
+          "text": "            conf[fg_conf == 0] = 255"
+        },
+        {
+          "line": 66,
+          "text": "            conf[bg_conf + fg_conf == 0] = 0"
+        },
+        {
+          "line": 70,
+          "text": "            # 255仍然保留为IGNORE"
+        },
+        {
+          "line": 71,
+          "text": "            conf[(conf > 0) & (conf < 255)] = 1"
+        },
+        {
+          "line": 77,
+          "text": "            window_size = args.window_size"
+        },
+        {
+          "line": 81,
+          "text": "            valid_bg_prop = F.avg_pool2d(valid_bg_prop.unsqueeze(0), window_size, padding=window_size // 2,"
+        },
+        {
+          "line": 84,
+          "text": "            valid_fg_prop = F.avg_pool2d(valid_fg_prop.unsqueeze(0), window_size, padding=window_size // 2,"
+        },
+        {
+          "line": 89,
+          "text": "            boundary_label = torch.ones_like(seg_label, dtype=torch.uint8) * args.boundary_labels['IGNORE']"
+        },
+        {
+          "line": 90,
+          "text": "            background = (valid_bg_prop > args.theta_scale * 2) * ("
+        },
+        {
+          "line": 91,
+          "text": "                    (valid_bg_prop - valid_fg_prop[..., 0]) >= args.theta_diff * 2)"
+        },
+        {
+          "line": 92,
+          "text": "            boundary_label[background] = args.boundary_labels['BG']"
+        },
+        {
+          "line": 94,
+          "text": "            foreground = (valid_fg_prop[..., 0] > args.theta_scale * 2) * ("
+        },
+        {
+          "line": 95,
+          "text": "                    (valid_fg_prop[..., 0] - valid_bg_prop) >= args.theta_diff * 2)"
+        },
+        {
+          "line": 96,
+          "text": "            boundary_label[foreground] = args.boundary_labels['FG']"
+        },
+        {
+          "line": 98,
+          "text": "            boundary_bf = (torch.min(valid_fg_prop[..., 0], valid_bg_prop) > args.theta_scale) * ("
+        },
+        {
+          "line": 99,
+          "text": "                    abs((valid_fg_prop[..., 0] - valid_bg_prop)) < args.theta_diff)"
+        },
+        {
+          "line": 100,
+          "text": "            boundary_label[boundary_bf] = args.boundary_labels['BOUNDARY_FG_BG']"
+        },
+        {
+          "line": 102,
+          "text": "            boundary_ff = (valid_fg_prop[..., 1] > args.theta_scale) * ("
+        },
+        {
+          "line": 103,
+          "text": "                    valid_fg_prop[..., 0] - valid_fg_prop[..., 1] < args.theta_diff)"
+        },
+        {
+          "line": 104,
+          "text": "            boundary_label[boundary_ff] = args.boundary_labels['BOUNDARY_FG_FG']"
+        }
+      ],
+      "literal_absolute_path_references": []
+    },
+    "core/data/data_loader_fetch2.py": {
+      "path": "/home/data2/XintongHu/SBA-Net/core/data/data_loader_fetch2.py",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/core/data/data_loader_fetch2.py",
+      "kind": "file",
+      "bytes": 11482,
+      "sha256": "afc4c44d0b1c584aeef1dd5eb51c0265536153fe31da4f1a71525d9dae8ad424",
+      "matches_frozen_baseline_bytes": true,
+      "relevant_lines": [
+        {
+          "line": 57,
+          "text": "        im_dir, cfg.DATASET.FORMAT_TRAIN_SET"
+        },
+        {
+          "line": 104,
+          "text": "        mean_std = io.loadmat(cfg.DATASET.MEAN_STD)"
+        },
+        {
+          "line": 151,
+          "text": "    dataset = MyDataSet(dataset_dir=cfg.DATASET.TRAIN_SET, p=cfg.TRAIN.DEFAULT_AUG_P)"
+        },
+        {
+          "line": 156,
+          "text": "    logger.warning('Training set: total {} images in dir: {}'.format(dataset.__len__(), cfg.DATASET.TRAIN_SET))"
+        },
+        {
+          "line": 174,
+          "text": "        mean_std = io.loadmat(cfg.DATASET.MEAN_STD)"
+        },
+        {
+          "line": 220,
+          "text": "        mean_std = io.loadmat(cfg.DATASET.MEAN_STD)"
+        },
+        {
+          "line": 267,
+          "text": "    dataset = MyTrainCamDataSet(dataset_dir=cfg.DATASET.TRAIN_SET, p=cfg.TRAIN.DEFAULT_AUG_P)"
+        },
+        {
+          "line": 272,
+          "text": "    logger.warning('Training set: total {} images in dir: {}'.format(dataset.__len__(), cfg.DATASET.TRAIN_SET))"
+        },
+        {
+          "line": 282,
+          "text": "        mean_std = io.loadmat(cfg.DATASET.MEAN_STD)"
+        },
+        {
+          "line": 334,
+          "text": "    dataset = MyMakeCamDataSet(dataset_dir=cfg.DATASET.TRAIN_SET, p=cfg.TRAIN.DEFAULT_AUG_P)"
+        },
+        {
+          "line": 343,
+          "text": "        mean_std = io.loadmat(cfg.DATASET.MEAN_STD)"
+        },
+        {
+          "line": 370,
+          "text": "    dataset = MyMakeBoundaryLabelDataSet(dataset_dir=cfg.DATASET.TRAIN_SET)"
+        }
+      ],
+      "literal_absolute_path_references": []
+    },
+    "core/data/data_loader_fetch4.py": {
+      "path": "/home/data2/XintongHu/SBA-Net/core/data/data_loader_fetch4.py",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/core/data/data_loader_fetch4.py",
+      "kind": "file",
+      "bytes": 6642,
+      "sha256": "ce4897e0e977abab1fb4bf6587c05666088e37270558b367d7e87ac931c768ba",
+      "matches_frozen_baseline_bytes": true,
+      "relevant_lines": [
+        {
+          "line": 48,
+          "text": "                  cfg.DATASET.FORMAT_TRAIN_SET"
+        },
+        {
+          "line": 109,
+          "text": "        edge_dir = os.environ[\"SBANET_BOUNDARY_DIR\"]"
+        },
+        {
+          "line": 112,
+          "text": "        mean_std = io.loadmat(cfg.DATASET.MEAN_STD)"
+        },
+        {
+          "line": 164,
+          "text": "    dataset = MyDataSet(dataset_dir=cfg.DATASET.TRAIN_SET, p=cfg.TRAIN.DEFAULT_AUG_P)"
+        },
+        {
+          "line": 169,
+          "text": "    logger.warning('Training set: total {} images in dir: {}'.format(dataset.__len__(), cfg.DATASET.TRAIN_SET))"
+        },
+        {
+          "line": 186,
+          "text": "        mean_std = io.loadmat(cfg.DATASET.MEAN_STD)"
+        }
+      ],
+      "literal_absolute_path_references": []
+    },
+    "core/train/trainer_SSBANet.py": {
+      "path": "/home/data2/XintongHu/SBA-Net/core/train/trainer_SSBANet.py",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/core/train/trainer_SSBANet.py",
+      "kind": "file",
+      "bytes": 7029,
+      "sha256": "61ceb352e089d20a47786686b4eb63f172b6a1a8707b927749b74e0ca808d5e1",
+      "matches_frozen_baseline_bytes": true,
+      "relevant_lines": [
+        {
+          "line": 77,
+          "text": "            mask_bg_ground = (edges == 0).type(torch.float32)"
+        },
+        {
+          "line": 78,
+          "text": "            mask_fg_ground = (edges == 50).type(torch.float32)"
+        },
+        {
+          "line": 79,
+          "text": "            mask_boundary = ((edges == 100) | (edges == 150)).type(torch.float32)"
+        },
+        {
+          "line": 81,
+          "text": "            loss_bg_ground = (-torch.log(1 - boundary_map) * mask_bg_ground).sum() / (mask_bg_ground.sum() + 1)"
+        },
+        {
+          "line": 82,
+          "text": "            loss_fg_ground = (-torch.log(1 - boundary_map) * mask_fg_ground).sum() / (mask_fg_ground.sum() + 1)"
+        },
+        {
+          "line": 84,
+          "text": "            loss_boundary = (-torch.log(boundary_map) * torch.pow(boundary_map.detach(), 0.5) * mask_boundary).sum() / ("
+        },
+        {
+          "line": 85,
+          "text": "                    mask_boundary.sum() + 1)"
+        }
+      ],
+      "literal_absolute_path_references": []
+    },
+    "config/config.py": {
+      "path": "/home/data2/XintongHu/SBA-Net/config/config.py",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/config/config.py",
+      "kind": "file",
+      "bytes": 3386,
+      "sha256": "ebe2cdcdc6ef63db31f42e9ef638f3458438265c674af0fdd2a575a24ff84fa5",
+      "matches_frozen_baseline_bytes": true,
+      "relevant_lines": [
+        {
+          "line": 52,
+          "text": "    TRAIN_SET = os.path.join(ROOT, NAME, 'train')"
+        },
+        {
+          "line": 53,
+          "text": "    MEAN_STD = os.path.join(ROOT, NAME, NAME + \"-mean-std.mat\")"
+        },
+        {
+          "line": 56,
+          "text": "    FORMAT_TRAIN_SET = '.jpg'"
+        },
+        {
+          "line": 96,
+          "text": "    SELECTED_INFER_CKPT = '20-ckpt.pth'"
+        }
+      ],
+      "literal_absolute_path_references": []
+    },
+    "config/S-EOR.yaml": {
+      "path": "/home/data2/XintongHu/SBA-Net/config/S-EOR.yaml",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/config/S-EOR.yaml",
+      "kind": "file",
+      "bytes": 526,
+      "sha256": "d430cd8e6d4f5e0668aba51cb55d2176fd0df1d0da3c08c4dd0952de46981f5d",
+      "matches_frozen_baseline_bytes": true,
+      "relevant_lines": []
+    },
+    "core/data/transform4cv2_fetch1.py": {
+      "path": "/home/data2/XintongHu/SBA-Net/core/data/transform4cv2_fetch1.py",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/core/data/transform4cv2_fetch1.py",
+      "kind": "file",
+      "bytes": 1596,
+      "sha256": "37400bf1fec00c66e63cd927ed5403ca6670e7c64bc20193cc5acef9fef1af1a",
+      "matches_frozen_baseline_bytes": true,
+      "relevant_lines": [],
+      "literal_absolute_path_references": []
+    },
+    "core/data/transform4cv2_fetch2.py": {
+      "path": "/home/data2/XintongHu/SBA-Net/core/data/transform4cv2_fetch2.py",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/core/data/transform4cv2_fetch2.py",
+      "kind": "file",
+      "bytes": 1937,
+      "sha256": "e2f4c9396f489e93d840fb4b2682128e7fa0ed18db747e284800876453507795",
+      "matches_frozen_baseline_bytes": true,
+      "relevant_lines": [],
+      "literal_absolute_path_references": []
+    },
+    "core/data/transform4cv2_fetch4.py": {
+      "path": "/home/data2/XintongHu/SBA-Net/core/data/transform4cv2_fetch4.py",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/core/data/transform4cv2_fetch4.py",
+      "kind": "file",
+      "bytes": 3102,
+      "sha256": "0256448579082e057434126f29370b44260a322a5d7ebc6dc7f1da50c775090a",
+      "matches_frozen_baseline_bytes": true,
+      "relevant_lines": [],
+      "literal_absolute_path_references": []
+    },
+    "model/networks/resnet50_cam.py": {
+      "path": "/home/data2/XintongHu/SBA-Net/model/networks/resnet50_cam.py",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/model/networks/resnet50_cam.py",
+      "kind": "file",
+      "bytes": 2422,
+      "sha256": "e311ec507c06c1cce0a699b27987715315e7ddb73216eddddbbf34d80a1331bb",
+      "matches_frozen_baseline_bytes": true,
+      "relevant_lines": [],
+      "literal_absolute_path_references": []
+    },
+    "model/networks/SSBANet.py": {
+      "path": "/home/data2/XintongHu/SBA-Net/model/networks/SSBANet.py",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/model/networks/SSBANet.py",
+      "kind": "file",
+      "bytes": 5146,
+      "sha256": "cfd281a7d3a14a509a9e5c9256659bf8cbe955dc8a9eeac3cfc237b719c3a760",
+      "matches_frozen_baseline_bytes": true,
+      "relevant_lines": [],
+      "literal_absolute_path_references": []
+    },
+    "tools/run_full_prep_s_eor_normfix_tf030.py": {
+      "path": "/home/data2/XintongHu/SBA-Net/tools/run_full_prep_s_eor_normfix_tf030.py",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/tools/run_full_prep_s_eor_normfix_tf030.py",
+      "kind": "file",
+      "bytes": 2805,
+      "sha256": "0362bf3b1743e2615d2d3928829ed4f90e104dd76ebc55f803d0812f4c912a80",
+      "matches_frozen_baseline_bytes": true,
+      "relevant_lines": [
+        {
+          "line": 19,
+          "text": "DATA = \"/home/data2/XintongHu/GeleNet/datasets/weak_downloads_20261119/SBA-Net_S-EOR/inspection_extracted_v1/S-EOR/train\""
+        },
+        {
+          "line": 21,
+          "text": "MEAN = \"/home/data2/XintongHu/GeleNet/datasets/weak_downloads_20261119/SBA-Net_S-EOR/inspection_extracted_v1/S-EOR/S-EOR-mean-std.mat\""
+        },
+        {
+          "line": 23,
+          "text": "CKPT = \"/home/data2/XintongHu/GeleNet/experiments/sbanet_A_cam_20261202_172156/checkpoints/res50_cam_attention.pth\""
+        },
+        {
+          "line": 45,
+          "text": "        \"/home/data2/XintongHu/GeleNet/experiments\","
+        },
+        {
+          "line": 57,
+          "text": "    cfg.DATASET.TRAIN_SET = DATA"
+        },
+        {
+          "line": 58,
+          "text": "    cfg.DATASET.MEAN_STD = MEAN"
+        },
+        {
+          "line": 66,
+          "text": "        conf_fg_thres=0.30,"
+        },
+        {
+          "line": 67,
+          "text": "        conf_bg_thres=0.07,"
+        },
+        {
+          "line": 68,
+          "text": "        window_size=13,"
+        },
+        {
+          "line": 69,
+          "text": "        theta_scale=0.30,"
+        },
+        {
+          "line": 70,
+          "text": "        theta_diff=0.10,"
+        },
+        {
+          "line": 71,
+          "text": "        boundary_labels={"
+        },
+        {
+          "line": 76,
+          "text": "            'IGNORE': 200"
+        }
+      ],
+      "literal_absolute_path_references": [
+        {
+          "path": "/home/data2/XintongHu/GeleNet/datasets/weak_downloads_20261119/SBA-Net_S-EOR/inspection_extracted_v1/S-EOR/S-EOR-mean-std.mat",
+          "lexists": false,
+          "exists": false,
+          "is_symlink": false,
+          "resolved": "/home/data2/XintongHu/GeleNet/datasets/weak_downloads_20261119/SBA-Net_S-EOR/inspection_extracted_v1/S-EOR/S-EOR-mean-std.mat"
+        },
+        {
+          "path": "/home/data2/XintongHu/GeleNet/datasets/weak_downloads_20261119/SBA-Net_S-EOR/inspection_extracted_v1/S-EOR/train",
+          "lexists": false,
+          "exists": false,
+          "is_symlink": false,
+          "resolved": "/home/data2/XintongHu/GeleNet/datasets/weak_downloads_20261119/SBA-Net_S-EOR/inspection_extracted_v1/S-EOR/train"
+        },
+        {
+          "path": "/home/data2/XintongHu/GeleNet/experiments",
+          "lexists": true,
+          "exists": true,
+          "is_symlink": false,
+          "resolved": "/home/data2/XintongHu/GeleNet/experiments",
+          "kind": "directory",
+          "bytes": 4096
+        },
+        {
+          "path": "/home/data2/XintongHu/GeleNet/experiments/sbanet_A_cam_20261202_172156/checkpoints/res50_cam_attention.pth",
+          "lexists": false,
+          "exists": false,
+          "is_symlink": false,
+          "resolved": "/home/data2/XintongHu/GeleNet/experiments/sbanet_A_cam_20261202_172156/checkpoints/res50_cam_attention.pth"
+        }
+      ]
+    },
+    "tools/run_boundary_s_eor_tf030.py": {
+      "path": "/home/data2/XintongHu/SBA-Net/tools/run_boundary_s_eor_tf030.py",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/tools/run_boundary_s_eor_tf030.py",
+      "kind": "file",
+      "bytes": 3579,
+      "sha256": "cfb2de14eca46c71cca4b5c9adab8625089b62ec9492c2e7bdc66530be3d36b1",
+      "matches_frozen_baseline_bytes": true,
+      "relevant_lines": [
+        {
+          "line": 19,
+          "text": "    \"/home/data2/XintongHu/GeleNet/datasets/\""
+        },
+        {
+          "line": 25,
+          "text": "    \"/home/data2/XintongHu/GeleNet/datasets/\""
+        },
+        {
+          "line": 32,
+          "text": "    \"/home/data2/XintongHu/GeleNet/experiments/\""
+        },
+        {
+          "line": 64,
+          "text": "        \"/home/data2/XintongHu/GeleNet/experiments/\""
+        },
+        {
+          "line": 75,
+          "text": "    cfg.DATASET.TRAIN_SET = DATA"
+        },
+        {
+          "line": 76,
+          "text": "    cfg.DATASET.MEAN_STD = MEAN"
+        },
+        {
+          "line": 88,
+          "text": "        conf_fg_thres=0.30,"
+        },
+        {
+          "line": 89,
+          "text": "        conf_bg_thres=0.07,"
+        },
+        {
+          "line": 91,
+          "text": "        window_size=13,"
+        },
+        {
+          "line": 92,
+          "text": "        theta_scale=0.30,"
+        },
+        {
+          "line": 93,
+          "text": "        theta_diff=0.10,"
+        },
+        {
+          "line": 95,
+          "text": "        boundary_labels={"
+        },
+        {
+          "line": 100,
+          "text": "            \"IGNORE\": 200"
+        },
+        {
+          "line": 108,
+          "text": "    print(\"前景阈值:\", args.conf_fg_thres, flush=True)"
+        },
+        {
+          "line": 109,
+          "text": "    print(\"背景阈值:\", args.conf_bg_thres, flush=True)"
+        },
+        {
+          "line": 110,
+          "text": "    print(\"Window:\", args.window_size, flush=True)"
+        },
+        {
+          "line": 111,
+          "text": "    print(\"theta_scale:\", args.theta_scale, flush=True)"
+        },
+        {
+          "line": 112,
+          "text": "    print(\"theta_diff:\", args.theta_diff, flush=True)"
+        }
+      ],
+      "literal_absolute_path_references": [
+        {
+          "path": "/home/data2/XintongHu/GeleNet/datasets/weak_downloads_20261119/SBA-Net_S-EOR/inspection_extracted_v1/S-EOR/S-EOR-mean-std.mat",
+          "lexists": false,
+          "exists": false,
+          "is_symlink": false,
+          "resolved": "/home/data2/XintongHu/GeleNet/datasets/weak_downloads_20261119/SBA-Net_S-EOR/inspection_extracted_v1/S-EOR/S-EOR-mean-std.mat"
+        },
+        {
+          "path": "/home/data2/XintongHu/GeleNet/datasets/weak_downloads_20261119/SBA-Net_S-EOR/inspection_extracted_v1/S-EOR/train",
+          "lexists": false,
+          "exists": false,
+          "is_symlink": false,
+          "resolved": "/home/data2/XintongHu/GeleNet/datasets/weak_downloads_20261119/SBA-Net_S-EOR/inspection_extracted_v1/S-EOR/train"
+        },
+        {
+          "path": "/home/data2/XintongHu/GeleNet/experiments/sbanet_s_eor_boundary_tf030_",
+          "lexists": false,
+          "exists": false,
+          "is_symlink": false,
+          "resolved": "/home/data2/XintongHu/GeleNet/experiments/sbanet_s_eor_boundary_tf030_"
+        },
+        {
+          "path": "/home/data2/XintongHu/GeleNet/experiments/sbanet_s_eor_prep_20261203_024551/cam",
+          "lexists": false,
+          "exists": false,
+          "is_symlink": false,
+          "resolved": "/home/data2/XintongHu/GeleNet/experiments/sbanet_s_eor_prep_20261203_024551/cam"
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "proposed_sibling": {
+    "path": "/home/data2/XintongHu/SBA-Net-NAMLab-CAM",
+    "lexists": true,
+    "exists": true,
+    "is_symlink": false,
+    "resolved": "/home/data2/XintongHu/SBA-Net-NAMLab-CAM",
+    "kind": "directory",
+    "bytes": 4096,
+    "git": {
+      "toplevel": {
+        "returncode": 0,
+        "stdout": "/home/data2/XintongHu/SBA-Net-NAMLab-CAM",
+        "stderr": ""
+      },
+      "head": {
+        "returncode": 0,
+        "stdout": "f336b1bd95bdb2c1e81f47ddfcb6887d122b6c7d",
+        "stderr": ""
+      },
+      "branch": {
+        "returncode": 0,
+        "stdout": "experiment/namlab-pseudolabel-20261204",
+        "stderr": ""
+      },
+      "status": {
+        "returncode": 0,
+        "stdout": "## experiment/namlab-pseudolabel-20261204...origin/experiment/namlab-pseudolabel-20261204",
+        "stderr": ""
+      },
+      "branches": {
+        "returncode": 0,
+        "stdout": "* experiment/namlab-pseudolabel-20261204                f336b1b [origin/experiment/namlab-pseudolabel-20261204] Record server preflight evidence and prepare guarded sibling setup\n  remotes/origin/experiment/namlab-pseudolabel-20261204 f336b1b Record server preflight evidence and prepare guarded sibling setup",
+        "stderr": ""
+      },
+      "remotes": {
+        "returncode": 0,
+        "stdout": "origin\tgit@github-sbanet:sanwiches/SBA-Net.git (fetch)\norigin\tgit@github-sbanet:sanwiches/SBA-Net.git (push)",
+        "stderr": ""
+      },
+      "git_dir": {
+        "returncode": 0,
+        "stdout": "/home/data2/XintongHu/SBA-Net-NAMLab-CAM/.git",
+        "stderr": ""
+      },
+      "common_dir": {
+        "returncode": 0,
+        "stdout": ".git",
+        "stderr": ""
+      },
+      "baseline_object": {
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "source_diff_from_baseline": {
+        "returncode": 0,
+        "stdout": "A\tconfig/namlab/preflight.json",
+        "stderr": ""
+      }
+    },
+    "exact_repository_root": true
+  },
+  "other_namlab_sibling": {
+    "path": "/home/data2/XintongHu/SBA-Net-NAMLab",
+    "lexists": true,
+    "exists": true,
+    "is_symlink": false,
+    "resolved": "/home/data2/XintongHu/SBA-Net-NAMLab",
+    "kind": "directory",
+    "bytes": 4096,
+    "git": {
+      "toplevel": {
+        "returncode": 0,
+        "stdout": "/home/data2/XintongHu/SBA-Net-NAMLab",
+        "stderr": ""
+      },
+      "head": {
+        "returncode": 0,
+        "stdout": "2e7232043bcf40d78bb54e51d504191a75a3a0e6",
+        "stderr": ""
+      },
+      "branch": {
+        "returncode": 0,
+        "stdout": "exp/namlab-region-20261204",
+        "stderr": ""
+      },
+      "status": {
+        "returncode": 0,
+        "stdout": "## exp/namlab-region-20261204...personal/exp/namlab-region-20261204",
+        "stderr": ""
+      },
+      "branches": {
+        "returncode": 0,
+        "stdout": "* exp/namlab-region-20261204                                      2e72320 [personal/exp/namlab-region-20261204] Add isolated NAMLab target propagation and offline input preflight\n  remotes/personal/HEAD                                           -> personal/repro/s-eor-paper-corrected-baseline-20261203\n  remotes/personal/analysis/s-eor-baseline-visualization-20261204 0a92946 Verify original baseline inputs and archive 20 detailed representative cases\n  remotes/personal/exp/namlab-region-20261204                     2e72320 Add isolated NAMLab target propagation and offline input preflight\n  remotes/personal/experiment/namlab-pseudolabel-20261204         8accaf3 Separate CAM experiment from existing region-loss project\n  remotes/personal/repro/s-eor-paper-corrected-baseline-20261203  ef0a107 Archive successful S-EOR SBA-Net reproduction (2026-12-03)",
+        "stderr": ""
+      },
+      "remotes": {
+        "returncode": 0,
+        "stdout": "personal\thttps://github.com/sanwiches/SBA-Net.git (fetch)\npersonal\tgit@github-sbanet:sanwiches/SBA-Net.git (push)\nupstream\thttps://github.com/ZhouHuang23/SBA-Net.git (fetch)\nupstream\thttps://github.com/ZhouHuang23/SBA-Net.git (push)",
+        "stderr": ""
+      },
+      "git_dir": {
+        "returncode": 0,
+        "stdout": "/home/data2/XintongHu/SBA-Net-NAMLab/.git",
+        "stderr": ""
+      },
+      "common_dir": {
+        "returncode": 0,
+        "stdout": ".git",
+        "stderr": ""
+      },
+      "baseline_object": {
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "source_diff_from_baseline": {
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      }
+    },
+    "exact_repository_root": true
+  },
+  "structure": [
+    {
+      "path": "/home/data2/XintongHu/SBA-Net/-remote --heads personal",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/-remote --heads personal",
+      "kind": "file",
+      "bytes": 12484
+    },
+    {
+      "path": "/home/data2/XintongHu/SBA-Net/.gitignore",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/.gitignore",
+      "kind": "file",
+      "bytes": 353
+    },
+    {
+      "path": "/home/data2/XintongHu/SBA-Net/README.md",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/README.md",
+      "kind": "file",
+      "bytes": 599
+    },
+    {
+      "path": "/home/data2/XintongHu/SBA-Net/__pycache__",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/__pycache__",
+      "kind": "directory",
+      "bytes": 4096
+    },
+    {
+      "path": "/home/data2/XintongHu/SBA-Net/config",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/config",
+      "kind": "directory",
+      "bytes": 4096
+    },
+    {
+      "path": "/home/data2/XintongHu/SBA-Net/config/ORSSD.yaml",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/config/ORSSD.yaml",
+      "kind": "file",
+      "bytes": 526
+    },
+    {
+      "path": "/home/data2/XintongHu/SBA-Net/config/S-EOR.yaml",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/config/S-EOR.yaml",
+      "kind": "file",
+      "bytes": 526
+    },
+    {
+      "path": "/home/data2/XintongHu/SBA-Net/config/__pycache__",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/config/__pycache__",
+      "kind": "directory",
+      "bytes": 4096
+    },
+    {
+      "path": "/home/data2/XintongHu/SBA-Net/config/config.py",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/config/config.py",
+      "kind": "file",
+      "bytes": 3386
+    },
+    {
+      "path": "/home/data2/XintongHu/SBA-Net/core",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/core",
+      "kind": "directory",
+      "bytes": 4096
+    },
+    {
+      "path": "/home/data2/XintongHu/SBA-Net/core/data",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/core/data",
+      "kind": "directory",
+      "bytes": 4096
+    },
+    {
+      "path": "/home/data2/XintongHu/SBA-Net/core/inference",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/core/inference",
+      "kind": "directory",
+      "bytes": 4096
+    },
+    {
+      "path": "/home/data2/XintongHu/SBA-Net/core/libs",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/core/libs",
+      "kind": "directory",
+      "bytes": 4096
+    },
+    {
+      "path": "/home/data2/XintongHu/SBA-Net/core/train",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/core/train",
+      "kind": "directory",
+      "bytes": 4096
+    },
+    {
+      "path": "/home/data2/XintongHu/SBA-Net/datasets",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/datasets",
+      "kind": "directory",
+      "bytes": 4096
+    },
+    {
+      "path": "/home/data2/XintongHu/SBA-Net/docs",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/docs",
+      "kind": "directory",
+      "bytes": 4096
+    },
+    {
+      "path": "/home/data2/XintongHu/SBA-Net/docs/migration",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/docs/migration",
+      "kind": "directory",
+      "bytes": 4096
+    },
+    {
+      "path": "/home/data2/XintongHu/SBA-Net/experiments",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/experiments",
+      "kind": "directory",
+      "bytes": 4096
+    },
+    {
+      "path": "/home/data2/XintongHu/SBA-Net/experiments logs tools outputs test_results; do",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/experiments logs tools outputs test_results; do",
+      "kind": "file",
+      "bytes": 12484
+    },
+    {
+      "path": "/home/data2/XintongHu/SBA-Net/logs",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/logs",
+      "kind": "directory",
+      "bytes": 4096
+    },
+    {
+      "path": "/home/data2/XintongHu/SBA-Net/main.py",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/main.py",
+      "kind": "file",
+      "bytes": 559
+    },
+    {
+      "path": "/home/data2/XintongHu/SBA-Net/model",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/model",
+      "kind": "directory",
+      "bytes": 4096
+    },
+    {
+      "path": "/home/data2/XintongHu/SBA-Net/model/backbone",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/model/backbone",
+      "kind": "directory",
+      "bytes": 4096
+    },
+    {
+      "path": "/home/data2/XintongHu/SBA-Net/model/loss_function",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/model/loss_function",
+      "kind": "directory",
+      "bytes": 4096
+    },
+    {
+      "path": "/home/data2/XintongHu/SBA-Net/model/modules",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/model/modules",
+      "kind": "directory",
+      "bytes": 4096
+    },
+    {
+      "path": "/home/data2/XintongHu/SBA-Net/model/networks",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/model/networks",
+      "kind": "directory",
+      "bytes": 4096
+    },
+    {
+      "path": "/home/data2/XintongHu/SBA-Net/outputs",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/outputs",
+      "kind": "directory",
+      "bytes": 4096
+    },
+    {
+      "path": "/home/data2/XintongHu/SBA-Net/results",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/results",
+      "kind": "directory",
+      "bytes": 4096
+    },
+    {
+      "path": "/home/data2/XintongHu/SBA-Net/run_sample.py",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/run_sample.py",
+      "kind": "file",
+      "bytes": 3529
+    },
+    {
+      "path": "/home/data2/XintongHu/SBA-Net/run_sample.py.bak_20261202_171122",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/run_sample.py.bak_20261202_171122",
+      "kind": "file",
+      "bytes": 3651
+    },
+    {
+      "path": "/home/data2/XintongHu/SBA-Net/run_sample.py.before_indent_fix_20261202_171845",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/run_sample.py.before_indent_fix_20261202_171845",
+      "kind": "file",
+      "bytes": 3651
+    },
+    {
+      "path": "/home/data2/XintongHu/SBA-Net/run_sample.py.pre_fix_20261202_171627",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/run_sample.py.pre_fix_20261202_171627",
+      "kind": "file",
+      "bytes": 3651
+    },
+    {
+      "path": "/home/data2/XintongHu/SBA-Net/test_results",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/test_results",
+      "kind": "directory",
+      "bytes": 4096
+    },
+    {
+      "path": "/home/data2/XintongHu/SBA-Net/tools",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/tools",
+      "kind": "directory",
+      "bytes": 4096
+    },
+    {
+      "path": "/home/data2/XintongHu/SBA-Net/tools/__pycache__",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/tools/__pycache__",
+      "kind": "directory",
+      "bytes": 4096
+    },
+    {
+      "path": "/home/data2/XintongHu/SBA-Net/tools/run_boundary_s_eor_tf030.py",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/tools/run_boundary_s_eor_tf030.py",
+      "kind": "file",
+      "bytes": 3579
+    },
+    {
+      "path": "/home/data2/XintongHu/SBA-Net/tools/run_full_prep_s_eor.py",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/tools/run_full_prep_s_eor.py",
+      "kind": "file",
+      "bytes": 2796
+    },
+    {
+      "path": "/home/data2/XintongHu/SBA-Net/tools/run_full_prep_s_eor.py.bak_before_main_20261203",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/tools/run_full_prep_s_eor.py.bak_before_main_20261203",
+      "kind": "file",
+      "bytes": 2118
+    },
+    {
+      "path": "/home/data2/XintongHu/SBA-Net/tools/run_full_prep_s_eor_normfix_tf030.py",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/tools/run_full_prep_s_eor_normfix_tf030.py",
+      "kind": "file",
+      "bytes": 2805
+    }
+  ],
+  "historical_artifact_recheck": {
+    "metrics": {
+      "path": "/home/data2/XintongHu/SBA-Net/results/sbanet_s_eor_normfix_tf030_20261203_061450/train_20261203_065536_retry/evaluation_test600_20261203/metrics/metrics.json",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/results/sbanet_s_eor_normfix_tf030_20261203_061450/train_20261203_065536_retry/evaluation_test600_20261203/metrics/metrics.json",
+      "kind": "file",
+      "bytes": 313,
+      "historical_manifest_source": "git_object:ef0a10717683a2781c04c575b3ef1fd894b10829:docs/reproduction/20261203/run_artifacts.json",
+      "historical_sha256": "b705a7b484f03bf1d8b4df0398878d5d0d6b7f58b4c9e7df48b99d5c86c8fafb",
+      "historical_bytes": 313,
+      "sha256": "b705a7b484f03bf1d8b4df0398878d5d0d6b7f58b4c9e7df48b99d5c86c8fafb",
+      "matches_historical_sha256": true
+    },
+    "checkpoint": {
+      "path": "/home/data2/XintongHu/SBA-Net/results/sbanet_s_eor_normfix_tf030_20261203_061450/train_20261203_065536_retry/checkpoints/80-ckpt.pth",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/results/sbanet_s_eor_normfix_tf030_20261203_061450/train_20261203_065536_retry/checkpoints/80-ckpt.pth",
+      "kind": "file",
+      "bytes": 258996591,
+      "historical_manifest_source": "git_object:ef0a10717683a2781c04c575b3ef1fd894b10829:docs/reproduction/20261203/run_artifacts.json",
+      "historical_sha256": "a34fe231b8bc792898086b50c381f58d7c12f3a2824726b02167fc32a7986515",
+      "historical_bytes": 258996591,
+      "sha256": "a34fe231b8bc792898086b50c381f58d7c12f3a2824726b02167fc32a7986515",
+      "matches_historical_sha256": true
+    },
+    "train_log": {
+      "path": "/home/data2/XintongHu/SBA-Net/results/sbanet_s_eor_normfix_tf030_20261203_061450/train_20261203_065536_retry/train.log",
+      "lexists": true,
+      "exists": true,
+      "is_symlink": false,
+      "resolved": "/home/data2/XintongHu/SBA-Net/results/sbanet_s_eor_normfix_tf030_20261203_061450/train_20261203_065536_retry/train.log",
+      "kind": "file",
+      "bytes": 3552718,
+      "historical_manifest_source": "git_object:ef0a10717683a2781c04c575b3ef1fd894b10829:docs/reproduction/20261203/run_artifacts.json",
+      "historical_sha256": "e1bb75544a4246d26c69d586a8c2b88a08ce75c2f9685f9f502ea94f9307b665",
+      "historical_bytes": 3552718,
+      "sha256": "e1bb75544a4246d26c69d586a8c2b88a08ce75c2f9685f9f502ea94f9307b665",
+      "matches_historical_sha256": true
+    }
+  },
+  "migration_verdict": "unresolved: compare current paths, source references, data and artifact checks; directory name alone is insufficient"
+}

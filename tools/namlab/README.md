@@ -38,3 +38,7 @@ python3 -B -m unittest discover -s tests -p test_namlab_preflight.py -v
 服务器新 clone 使用用户回报中已配置的个人远程 `git@github-sbanet:sanwiches/SBA-Net.git`，但须在服务器实际执行才能确认成功。完整回报见 `docs/experiments/namlab/server_checks/20261204-review.md`。
 
 `server_create_and_audit.sh` 接收一个已发布的完整实验提交 SHA，在实验室 Linux 服务器执行。它使用已报告的 personal SSH 别名，先检查原路径、原 HEAD、归档分支、父目录和目标不存在，再 clone；随后检查实验版本、核心源码、原 HEAD/工作树状态，最后把只读审计报告写入新项目被忽略的 results/。失败时保留现场，不删除重试；不启动 GPU 训练。不要在当前 Windows 电脑执行建立步骤。
+
+## 输入与层级检查
+
+服务器独立目录已建立，下一步参见 docs/experiments/namlab/INPUT_CHECK.md。check_pseudolabel_inputs.py 默认读取固定 6 张训练图，检查全部 ID 集合和样本的完整层级嵌套，生成原标签对照图；不改 CAM，不生成扩展标签，不训练。路径候选从固定同级项目输入锁获得，并在使用前重新核验。
