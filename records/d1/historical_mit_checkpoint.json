@@ -1,0 +1,28 @@
+{
+  "checkpoint": "/home/data2/XintongHu/SBA-Net_backbone_exp/experiments/mitb1_spatialpath/runs/train_isolated_20261204_140430_7eaa61a6/checkpoints/80-ckpt.pth",
+  "checkpoint_sha256": "fb4d0440a478efb8613c68d7a914c2cbfd693904bc7da4c5f0f2521da81d768e",
+  "checkpoint_epoch_index": 79,
+  "network_state_tensors": 995,
+  "parameter_count": 23546483,
+  "mit_changed_tensors": 176,
+  "test_fingerprints": {
+    "gt": "85ffb2a32b3319bab624adce8788e2b1868abb9fad51a48a964858db56785b94",
+    "image": "20abdde69f397d1fcedf2ca72b66ca9688bd3f782c1979965e7fa081aedea253"
+  },
+  "baseline": {
+    "data": {
+      "E-adaptive": 0.8894648530491062,
+      "Eavg": 0.9286532349752463,
+      "Emax": 0.9385204198360949,
+      "F-adaptive": 0.7277036112061857,
+      "Favg": 0.8006565647945225,
+      "Fmax": 0.8199025962508636,
+      "Images": 600,
+      "MAE": 0.015138125626271638,
+      "S-measure": 0.8639265113805716,
+      "Weighted-F": 0.7520514408287561
+    },
+    "path": "/home/data2/XintongHu/SBA-Net/results/sbanet_s_eor_normfix_tf030_20261203_061450/train_20261203_065536_retry/evaluation_test600_20261203/metrics/metrics.json",
+    "sha256": "b705a7b484f03bf1d8b4df0398878d5d0d6b7f58b4c9e7df48b99d5c86c8fafb"
+  }
+}

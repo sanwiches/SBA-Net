@@ -1,0 +1,6 @@
+# Observed MiT server versions, not a complete pip installation lock.
+# Reuse exact installed packages via d1.setup_environment; full copy manifest is recorded.
+# Python 3.8; OpenCV module version 4.12.0 (distribution name not yet inspected).
+torch==2.1.2+cu118
+numpy==1.24.1
+# All remaining actual versions come from the verified source environment snapshot.

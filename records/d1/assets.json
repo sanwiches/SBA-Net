@@ -1,0 +1,28 @@
+{
+  "policy": "No dataset, checkpoint, target cache, predictions or environment included in normal Git",
+  "training_manifest": {
+    "path": "/home/data2/XintongHu/SBA-Net/datasets/SBA-Net_S-EOR/inspection_extracted_v1/S-EOR/train.txt",
+    "sha256": "c99db38c992fd62bdcc465dc6150d06917fbb06adb62cfce9d060d1789382518"
+  },
+  "pretrained": {
+    "path": "/home/data2/XintongHu/SBA-Net_backbone_exp/pretrained/mit_b1_imagenet1k_from_hf.pth",
+    "sha256": "b78b1406dc196a2df23b6b21405503c459bf0a2759853209bddd80792c30afe4"
+  },
+  "historical_mit_checkpoint": {
+    "path": "/home/data2/XintongHu/SBA-Net_backbone_exp/experiments/mitb1_spatialpath/runs/train_isolated_20261204_140430_7eaa61a6/checkpoints/80-ckpt.pth",
+    "bytes": 275781803,
+    "sha256": "fb4d0440a478efb8613c68d7a914c2cbfd693904bc7da4c5f0f2521da81d768e",
+    "used_as_D1_initialization": false
+  },
+  "boundary_bank": {
+    "path": "/home/data2/XintongHu/SBA-Net/results/sbanet_s_eor_normfix_tf030_20261203_061450/boundary_label",
+    "aggregate_sha256": "95256d785e435d1915e250506a8038c9351818d55559c583c1277854091de7eb",
+    "hash_policy": "sorted PNG filenames and complete file SHA256; per-file hashes in provenance/namlab/server_inputs_20261204.lock.json"
+  },
+  "region_cache": {
+    "path": "/home/data2/XintongHu/SBA-Net-NAMLab/runs/preflight_20261204T115718Z_cb898baf/targets",
+    "hash_manifest": "records/namlab/preflight_20261204T115718Z_cb898baf/per_image.json",
+    "hash_field": "cache_sha256"
+  },
+  "new_D1_checkpoint": null
+}

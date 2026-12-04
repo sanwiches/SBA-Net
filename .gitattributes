@@ -1,0 +1,9 @@
+*.py text eol=lf
+*.json text eol=lf
+*.yaml text eol=lf
+*.md text eol=lf
+*.sh text eol=lf
+*.csv text eol=lf
+*.txt text eol=lf
+/vendor/mit_source/** -text
+/d1/*_reference.py -text

@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "model": "SSBANet_MiT_B1",
+  "backbone": "mit_b1_spatialpath",
+  "source_project": "/home/data2/XintongHu/SBA-Net_backbone_exp",
+  "namlab_project": "/home/data2/XintongHu/SBA-Net-NAMLab",
+  "preparation_run": "/home/data2/XintongHu/SBA-Net-NAMLab/runs/preflight_20261204T115718Z_cb898baf",
+  "pretrained": "/home/data2/XintongHu/SBA-Net_backbone_exp/pretrained/mit_b1_imagenet1k_from_hf.pth",
+  "pretrained_sha256": "b78b1406dc196a2df23b6b21405503c459bf0a2759853209bddd80792c30afe4",
+  "group": "B1",
+  "region_weights": [
+    0,
+    0,
+    0
+  ],
+  "seed": 10,
+  "input_size": 352,
+  "batch_size": 4,
+  "epochs": 80,
+  "checkpoint_epoch": 80,
+  "save_from_epoch": 20,
+  "optimizer": {
+    "name": "adam",
+    "lr": 0.0001,
+    "weight_decay": 0.0005
+  },
+  "scheduler": {
+    "name": "exponential",
+    "gamma": 0.9,
+    "step_after_saved_epoch": true
+  },
+  "cudnn": {
+    "benchmark": true,
+    "deterministic": false
+  },
+  "num_workers": 0,
+  "train_count": 1400,
+  "test_count": 600
+}

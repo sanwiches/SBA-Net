@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "standard_library_checks": {
+    "tests": 9,
+    "passed": true,
+    "environment": ".venv-check",
+    "python": "3.10.4",
+    "pip_installed": false
+  },
+  "combined_cpu_checks": {
+    "tests": 15,
+    "passed": true,
+    "python": "3.11.15",
+    "torch": "2.8.0+cu129",
+    "numpy": "2.4.3",
+    "actual_SBANet_or_remote_data": false,
+    "synthetic_optimizer_steps": "80 tiny 8x8 single-convolution CPU fixture steps in temporary directory"
+  },
+  "plan_cli_passed": true,
+  "evaluation_help_cli_passed": true,
+  "real_MiT_model_source_present": false,
+  "server_connection_available": false,
+  "server_training_environment_created": false,
+  "real_batch4_check": "pending",
+  "formal_training_started": false,
+  "new_D1_metrics": null
+}

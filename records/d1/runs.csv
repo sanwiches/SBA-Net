@@ -1,0 +1,2 @@
+run_id,group,status,source_commit,checkpoint_sha256,record_path
+D1_setup_20261205,B1+R1,prepared_server_validation_pending,67c0ccf1af191c4d7f3a1e0a3759dbb602e5b5ba,,records/d1
