@@ -64,3 +64,16 @@ sod_eval_162 使用已验证的 Python3.10/PySODMetrics1.6.2/NumPy1.24.4/SciPy1.
 将 records/d1 下新生成的小型记录、runs.csv 与必要源码提交并推送本独立分支。
 不会复制 checkpoint、数据集、区域NPZ或600张预测；assets.json只记录路径/大小/SHA256。
 训练产生的源码commit记录指向训练前提交，后续结果提交不改变其来源。
+
+## 环境和B1已完成、R1因显卡暂忙停止（2026-12-05）
+
+收到终端日志报告：独立环境创建通过、11份真实模型源已采集、7002份输入核验通过、B1真实batch零更新检查通过；R1在GPU空闲门槛处停止，未进入模型计算。原始JSON尚待核查包回传核验。
+此时保留现有安装，不重跑安装器。将 tools/d1/retry_region_check.py 另存为 /home/data2/XintongHu/retry_D1_region_check_20261205.py，然后执行：
+
+```bash
+cd /home/data2/XintongHu
+set -o pipefail
+/usr/bin/python3 -B retry_D1_region_check_20261205.py --apply 2>&1 | tee "D1_R1_retry_$(date +%Y%m%d_%H%M%S).log"
+```
+
+脚本重新三次采样选择空闲GPU，沿用物理2及既定UUID排除规则、22GiB和无进程门槛，只执行R1零更新check；仅当再次在模型初始化前遇到同一GPU忙错误时有限换卡重试。其他失败保留并停止。不会重建环境、重跑B1、启动训练或改原源码。输出ZIP含B1与新R1记录、模型Python源码和来源锁；完成后回传最后RETURN_REVIEW_ZIP文件。

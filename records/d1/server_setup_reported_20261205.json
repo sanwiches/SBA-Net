@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-05",
+  "evidence": "User supplied server terminal log; JSON/state verification awaits returned review ZIP",
+  "terminal_log_sha256": "c44a16ffc5c4460cfa2464a212fd45215af1130a6c23a19f344e55044af2be92",
+  "source_commit": "dd7a7e7709c586fabe45951103718b4f34df4613",
+  "captured_model_source_files": 11,
+  "independent_environment": "reported PASS",
+  "versions": {
+    "python": "3.8",
+    "torch": "2.1.2+cu118",
+    "torchvision": "0.16.2+cu118",
+    "numpy": "1.24.1",
+    "opencv": "4.12.0",
+    "scipy": "1.10.1",
+    "Pillow": "7.0.0",
+    "tensorboard": "2.14.0"
+  },
+  "B1": {
+    "status": "reported PASS",
+    "optimizer_updates": 0,
+    "run": "/home/data2/XintongHu/SBA-Net-MiTB1-NAMLab-D1/runs/d1/check_B1_20261204T164525Z_ec82a8a8",
+    "verified_input_and_cache_files": 7002
+  },
+  "R1": {
+    "status": "stopped at GPU idle guard before model setup",
+    "error": "Requested GPU is busy or has less than 22 GiB free",
+    "selected_gpu_index": 3,
+    "retry_server_status": "not_yet_run"
+  },
+  "formal_training_started": false,
+  "new_D1_evaluation_metrics": null,
+  "retry_tool": "tools/d1/retry_region_check.py",
+  "retry_tool_local_tests": {
+    "passed": 5,
+    "Python38_syntax": "passed",
+    "real_server_execution": false
+  }
+}
