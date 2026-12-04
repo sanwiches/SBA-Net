@@ -1,0 +1,26 @@
+{
+  "local_interpreter": "D:/software/anaconda3/envs/torch/python.exe",
+  "torch_version": "2.8.0+cu129",
+  "tests_run": 26,
+  "tests_passed": 25,
+  "tests_skipped": 1,
+  "skip_reason": "OpenCV missing in this local interpreter; real OpenCV/data/GPU check remains server-side",
+  "original_five_outputs_and_NumPy_state_preserved_on_CPU_fixtures": true,
+  "both_flip_directions_tested": true,
+  "original_actual_private_method_reference_wrapper_tested": true,
+  "original_loss_value_and_logit_gradients_equal_with_zero_aux_on_CPU": true,
+  "original_smoothness_and_LSC_runtime": "CPU equality uses lightweight differentiable fixtures; real original modules are tested by server entry",
+  "empty_auxiliary_differentiable_zero_and_no_weight_redistribution": true,
+  "original_constructor_not_called_and_optimizer_not_stepped_in_reference_test": true,
+  "baseline_sources_sha256_equal": 41,
+  "new_source_python38_syntax_parsed": true,
+  "source_sha256": {
+    "namlab/data.py": "315c15fee7c3faa1624bdedef9610fad00d14b08e31699f1b9776831671df576",
+    "namlab/losses.py": "033d155b5db5f1fceb29289d137ad72c886ff9cbd1ea08fe9202cc6efd155683",
+    "namlab/check_runtime.py": "4868113af98203610564a1c28f5592a47ef9c1652b94c7802c6779159b7bec8c",
+    "tools/namlab/check_real_batch.py": "3f9e0d544c79ebf4eb3dea9413924639fd3356d7350096c83e6a91e5e8d7a403",
+    "tests/namlab/test_integration.py": "03b99d0c73d0710b8fc8de5bc832a9131c52aa978d9be6b934096b371054d732"
+  },
+  "server_real_model_and_GPU_execution": "pending",
+  "formal_training_started": false
+}
