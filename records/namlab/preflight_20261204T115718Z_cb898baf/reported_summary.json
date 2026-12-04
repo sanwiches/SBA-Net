@@ -1,0 +1,36 @@
+{
+  "state": "completed",
+  "images": 1400,
+  "baseline_sources_equal": 41,
+  "all_input_hashes_equal_received_audit": true,
+  "region_IDs_equal_train": true,
+  "original_git_state_unchanged": true,
+  "model_code_changed": false,
+  "training_started": false,
+  "optimizer_updates": 0,
+  "dense_gt_used": false,
+  "targets_written": true,
+  "available_level_histogram": {
+    "60": 1399,
+    "41": 1
+  },
+  "repeated_level_images": 0,
+  "empty_auxiliary_images_by_slot": [
+    2,
+    2,
+    2
+  ],
+  "expanded_foreground_pixels_by_slot": [
+    16476629,
+    16232828,
+    16086105
+  ],
+  "expanded_background_pixels_by_slot": [
+    252602292,
+    252405985,
+    243739407
+  ],
+  "elapsed_seconds": 116.45023167700856,
+  "full_hierarchy_nesting_checked": false,
+  "meaning": "Offline supervision preparation; no model/loss/GPU acceptance or training result"
+}

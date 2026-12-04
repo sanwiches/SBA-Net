@@ -1,0 +1,20 @@
+{
+  "run_id": "preflight_20261204T115718Z_cb898baf",
+  "kind": "offline_auxiliary_target_preparation",
+  "server_path": "/home/data2/XintongHu/SBA-Net-NAMLab/runs/preflight_20261204T115718Z_cb898baf",
+  "code_commit_from_verified_launch_command": "2e7232043bcf40d78bb54e51d504191a75a3a0e6",
+  "evidence_source": "User-supplied complete terminal output; raw config/per_image/visuals not yet received",
+  "attachment_sha256": "edccd901c0b6d27d69abfa101fb817c75b852587b0a3e9235948dd53cb9b867c",
+  "reported_complete": true,
+  "raw_metadata_independently_verified": false,
+  "visual_review_complete": false,
+  "training_started": false,
+  "pending": [
+    "config.json",
+    "summary.json original",
+    "per_image.json",
+    "git_states.json",
+    "visuals/index.json",
+    "six training-target overlay images"
+  ]
+}
