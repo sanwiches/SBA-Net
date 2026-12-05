@@ -1,0 +1,104 @@
+{
+  "run_directory": "/home/data2/XintongHu/SBA-Net-NAMLab/runs/train_pair_20261205T035828Z_8b758a0c/R1",
+  "group": "R1",
+  "mode": "train",
+  "source_code_commit": "1ed3ec131d0e88716d1bd2e8585c40e433bd7a10",
+  "pair_protocol_sha256": "220b1a9d471b7c396aa67aaee3e3b50106771e9388f2b8537a59934eaca19896",
+  "recipe_sha256": "e99cdb99450080810a06714bd983bc615ed1ca6739236409a33a05e7bfb08884",
+  "initial_model_state_sha256": "7a6aef7d54a52dd21e5ae57bc5b973e33531125d1c2f1b9c4535e97a9f0dac33",
+  "initial_parameter_sha256": "75fe4852847b4c8ebd52a6a5ced4c03e7f4b3ca6d56f2de713ea8dd2f28cefc3",
+  "pretrained_sha256": "6c64b3138f2f4fcb3bcc4cafde11619c4f440eb1631787e93a682fd88305888a",
+  "pretrained_path": "/home/graduatesofzypscut/.cache/torch/hub/checkpoints/vgg16_bn-6c64b313.pth",
+  "accepted_smoke_directory": "/home/data2/XintongHu/SBA-Net-NAMLab/runs/smoke_pair_20261204T163055Z_3f21d336",
+  "accepted_check_matches": [
+    "/home/data2/XintongHu/SBA-Net-NAMLab/runs/check_20261204T155450Z_66431d3c"
+  ],
+  "preparation_run": "/home/data2/XintongHu/SBA-Net-NAMLab/runs/preflight_20261204T115718Z_cb898baf",
+  "input_and_cache_hashes_verified": 7002,
+  "plan": {
+    "schema_version": 1,
+    "groups": [
+      "B1",
+      "R1"
+    ],
+    "epochs": 80,
+    "train_images": 1400,
+    "batch_size": 4,
+    "steps_per_epoch": 350,
+    "updates_per_group": 28000,
+    "seed": 10,
+    "input_size": 352,
+    "scheduler_start_epoch": 20,
+    "scheduler_gamma": 0.9,
+    "checkpoint_epochs": [
+      20,
+      40,
+      60,
+      80
+    ],
+    "checkpoint_before_scheduler_step": true,
+    "primary_evaluation_epoch": 80,
+    "test_based_checkpoint_selection": false,
+    "resume_supported": false,
+    "smoke_weights_used": false,
+    "minimum_free_disk_gib": 5,
+    "minimum_free_gpu_mib": 23000,
+    "initial_model_state_sha256": "7a6aef7d54a52dd21e5ae57bc5b973e33531125d1c2f1b9c4535e97a9f0dac33",
+    "result_milestones": [
+      20,
+      40,
+      60,
+      80
+    ],
+    "result_sync_branch": "results/namlab_<train_pair_run>",
+    "training_source_branch": "exp/namlab-region-20261204",
+    "automatic_evaluation": false
+  },
+  "region_weights": [
+    0.1,
+    0.15,
+    0.25
+  ],
+  "original_scribble_weight": 1,
+  "batch_size": 4,
+  "seed": 10,
+  "GPU": "NVIDIA GeForce RTX 3090",
+  "visible_devices": "GPU-81cd79f7-4a8d-2a51-bbf8-49601d367c86",
+  "torch": "1.9.0+cu111",
+  "numpy": "1.23.5",
+  "cudnn_benchmark": true,
+  "cudnn_deterministic": false,
+  "compatibility": {
+    "tensorboard": {
+      "version_attribute_present_before": false,
+      "version_module_file": "/home/data2/XintongHu/GeleNet/envs/sbanet_repro/lib/python3.8/site-packages/setuptools/_distutils/version.py",
+      "policy": "import existing submodule only; no package installation or baseline edit"
+    },
+    "model": {
+      "torchvision_import": "existing torchvision.models.utils",
+      "legacy_BN_counters_kept_at_original_default": [
+        "features.1.num_batches_tracked",
+        "features.4.num_batches_tracked",
+        "features.8.num_batches_tracked",
+        "features.11.num_batches_tracked",
+        "features.15.num_batches_tracked",
+        "features.18.num_batches_tracked",
+        "features.21.num_batches_tracked",
+        "features.25.num_batches_tracked",
+        "features.28.num_batches_tracked",
+        "features.31.num_batches_tracked",
+        "features.35.num_batches_tracked",
+        "features.38.num_batches_tracked",
+        "features.41.num_batches_tracked"
+      ],
+      "torch_load": {
+        "weights_only_argument_supported": false,
+        "policy": "legacy_existing_local_cache"
+      }
+    }
+  },
+  "resume": false,
+  "smoke_weights_used": false,
+  "GT_or_test_set_read": false,
+  "logging": "JSON components; no pseudo-dense training accuracy used as an evaluation metric"
+}
