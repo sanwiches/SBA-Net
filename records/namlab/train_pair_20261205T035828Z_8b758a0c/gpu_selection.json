@@ -1,0 +1,10 @@
+[
+  {
+    "index": "2",
+    "uuid": "GPU-81cd79f7-4a8d-2a51-bbf8-49601d367c86",
+    "free_mib": 24246,
+    "returncode": 0,
+    "stdout": "NVIDIA GeForce RTX 3090\n",
+    "stderr": ""
+  }
+]

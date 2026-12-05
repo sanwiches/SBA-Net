@@ -1,0 +1,44 @@
+{
+  "state": "training",
+  "mode": "train",
+  "group": "B1",
+  "run_directory": "/home/data2/XintongHu/SBA-Net-NAMLab/runs/train_pair_20261205T035828Z_8b758a0c/B1",
+  "epoch_completed": 20,
+  "optimizer_updates": 7000,
+  "formal_training_started": true,
+  "lr_next": 9e-05,
+  "last_epoch": {
+    "epoch": 20,
+    "optimizer_updates_total": 7000,
+    "batches": 350,
+    "unique_train_images": 1400,
+    "data_stream_sha256": "ec2f2f60804dafe2764b75641f8a84a8a2c24e29322475e7aa1ae8916fc6a7b7",
+    "lr_used": 0.0001,
+    "lr_next_epoch": 9e-05,
+    "scheduler_stepped": true,
+    "baseline_losses_mean": {
+      "edge_loss": 0.06858920031094125,
+      "loss_ref": 0.06930364223995379,
+      "loss_ref_lsc": 0.016105912384976235,
+      "smoothLoss_sal_ref": 0.024374949490385395,
+      "loss_ground": 0.0398075129996453,
+      "loss_boundary": 0.02878168731129595,
+      "valid_pixel_count": 15026.737142857142,
+      "ratio": 37.671217509678435,
+      "loss": 0.15399875507823058
+    },
+    "auxiliary_raw_BCE_mean": [
+      0.07646319172212056,
+      0.07017313669568725,
+      0.06905918190521854
+    ],
+    "auxiliary_weighted_mean": 0.0,
+    "total_loss_mean": 0.15399875507823058,
+    "boundary_positive_pixels": 6781,
+    "batches_with_positive_boundary": 92,
+    "all_losses_gradients_finite": true,
+    "peak_gpu_allocated_mib": 18504.1484375,
+    "elapsed_seconds": 328.6995366520132,
+    "checkpoint_sha256": "4a40b6a46fd74cd16b7d8c1b033a3423d8acfd5d328eba7f33b86504f2a01525"
+  }
+}
