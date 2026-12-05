@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "diagnostic_only": true,
+  "training_allowed": false,
+  "sample_ids": [
+    "1337",
+    "0032",
+    "0978",
+    "0225",
+    "0534",
+    "0467"
+  ],
+  "checkpoint": {
+    "path": "/home/data2/XintongHu/SBA-Net/results/sbanet_A_cam_20261202_172156/checkpoints/res50_cam_attention.pth",
+    "bytes": 94583768,
+    "sha256": "e62fdd0f903c0f189a902bf89e13c9216256364969da4766d5b495896e569b94",
+    "provenance": "user_returned_spatial_inventory; historical saved-CAM binding not yet proven"
+  },
+  "sample_records": "docs/experiments/namlab/candidate_review_20261205/source_per_image.json",
+  "sample_records_sha256": "ea8605ddb15716b46b288f3e9b529ae8d9077ab1b2955c48cee44b70082b9c4e",
+  "source_hashes": {
+    "model/backbone/ResNet50.py": "afe9a1d5f0d379a3decf80fd99c5a0228aa074391ba20c9aa9401d14654bd3b5",
+    "model/networks/resnet50_cam.py": "e311ec507c06c1cce0a699b27987715315e7ddb73216eddddbbf34d80a1331bb"
+  },
+  "recipes": [
+    {
+      "name": "current_normfix",
+      "commit": "ef0a10717683a2781c04c575b3ef1fd894b10829",
+      "path": "core/data/transform4cv2_fetch1.py",
+      "sha256": "37400bf1fec00c66e63cd927ed5403ca6670e7c64bc20193cc5acef9fef1af1a"
+    },
+    {
+      "name": "historical_raw_scale_probe",
+      "commit": "647c1fbdfb0459cde758c45e8429a10aef0728f1",
+      "path": "core/data/transform4cv2_fetch1.py",
+      "sha256": "e4b9c59069c2be55d8fc79e00ea31bd5ec6e6cf5c665d34cfb9b63b55602c736"
+    }
+  ],
+  "cpu_threads": 2,
+  "allclose_atol": 0.0001,
+  "allclose_rtol": 0.0001,
+  "comparison_tolerance_use": "CPU versus saved artifact numerical diagnostic, not semantic acceptance",
+  "historical_training_recipe_proven": false,
+  "source_cam_overwrite_allowed": false
+}

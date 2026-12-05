@@ -1,0 +1,9 @@
+{
+  "diagnostic_only": true,
+  "training_started": false,
+  "network_forward_run": false,
+  "checkpoint_weights_loaded": false,
+  "cam_values_modified": false,
+  "labels_written": false,
+  "state": "completed"
+}

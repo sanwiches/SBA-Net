@@ -1,0 +1,17 @@
+{
+  "spatial_review_completed": true,
+  "checkpoint_readable_candidate_found": true,
+  "checkpoint_sha256": "e62fdd0f903c0f189a902bf89e13c9216256364969da4766d5b495896e569b94",
+  "checkpoint_used_for_historical_CAM_proven": false,
+  "historical_training_recipe_proven": false,
+  "aircraft_low_res_peaks_at_first_row": true,
+  "pond_tank_low_and_high_all_zero": true,
+  "annotation_conflict_0881_retained": true,
+  "annotation_membership_changed": false,
+  "normalization_source_difference_verified": true,
+  "next_step": "fixed_weight_CPU_recipe_replay",
+  "replay_executed": false,
+  "production_fusion_accepted": false,
+  "training_started": false,
+  "new_formal_metrics": null
+}

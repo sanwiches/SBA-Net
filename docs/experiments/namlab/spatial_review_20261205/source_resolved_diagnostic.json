@@ -1,0 +1,60 @@
+{
+  "diagnostic_only": true,
+  "training_started": false,
+  "network_forward_run": false,
+  "checkpoint_weights_loaded": false,
+  "cam_values_modified": false,
+  "labels_written": false,
+  "code_commit": "b6717bc2fef031c2b9e1aa02aa971105e11fc9d8",
+  "baseline_commit": "ef0a10717683a2781c04c575b3ef1fd894b10829",
+  "config": {
+    "schema_version": 1,
+    "diagnostic_only": true,
+    "source_preview_commit": "a9bcb7cad7a6a836f861a9bef502c0227e50ec29",
+    "source_preview_record": "docs/experiments/namlab/candidate_review_20261205/source_per_image.json",
+    "source_per_image_sha256": "ea8605ddb15716b46b288f3e9b529ae8d9077ab1b2955c48cee44b70082b9c4e",
+    "sample_ids": [
+      "1337",
+      "0032",
+      "0978",
+      "0225",
+      "0534",
+      "0467"
+    ],
+    "additional_png_review_ids": [
+      "0881",
+      "0736"
+    ],
+    "checkpoint_discovery_roots": [
+      "/home/data2/XintongHu/SBA-Net/results",
+      "/home/data2/XintongHu/GeleNet/experiments"
+    ],
+    "checkpoint_relative_pattern": "*/checkpoints/res50_cam_attention.pth",
+    "max_checkpoint_candidates_hashed": 8,
+    "checkpoint_weights_loaded": false,
+    "network_forward_run": false,
+    "training_allowed": false
+  },
+  "config_sha256": "b2e1c373fe68b3658be30075a5e44874a62c6c6d93011accb9bf83bec3a3b739",
+  "input_config_sha256": "1962d54c7116255b729c1ad51cece88ef6418fa6c4e5fd904e1e71466e2e53d0",
+  "source_records_sha256": "ea8605ddb15716b46b288f3e9b529ae8d9077ab1b2955c48cee44b70082b9c4e",
+  "train_manifest_sha256": "c99db38c992fd62bdcc465dc6150d06917fbb06adb62cfce9d060d1789382518",
+  "mean_std_sha256": "40541d369a8730f477e9b5e62b3e0fbe5484e474e683bb03047d868397dee435",
+  "mean": [
+    0.36272011690290196,
+    0.3902510814419759,
+    0.3711054201788756
+  ],
+  "std": [
+    0.100470309423213,
+    0.09104949820407007,
+    0.08639941248264701
+  ],
+  "class_labels_sha256": "460f024e7ddae77553de404cea3550bc2686db1114cadea7c8411011019d67e6",
+  "python": "/home/data2/XintongHu/GeleNet/envs/sbanet_repro/bin/python",
+  "numpy": "1.23.5",
+  "torch": "1.9.0+cu111",
+  "opencv": "4.12.0",
+  "scipy": "1.10.1",
+  "cuda_visible_devices": ""
+}

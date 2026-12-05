@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "stage": "candidate_preview_reviewed_cam_spatial_provenance_required",
+  "stage": "cam_spatial_reviewed_cpu_recipe_replay_required",
   "baseline_commit": "ef0a10717683a2781c04c575b3ef1fd894b10829",
   "experiment_branch": "experiment/namlab-pseudolabel-20261204",
   "server": {
@@ -20,7 +20,7 @@
     "source_byte_identity_verified": true,
     "evidence_record": "docs/experiments/namlab/server_checks/20261204-checkout-report.json",
     "checkout_verified_by_user_report": true,
-    "sibling_commit_reported": "a9bcb7cad7a6a836f861a9bef502c0227e50ec29",
+    "sibling_commit_reported": "b6717bc2fef031c2b9e1aa02aa971105e11fc9d8",
     "runtime_source_matches": 14,
     "historical_artifacts_sha256_match": true
   },
@@ -61,7 +61,7 @@
       "per_image_statistics_reviewed": true
     },
     "visual_review_passed": false,
-    "semantic_quality_gate": "requires_cam_spatial_provenance_and_annotation_conflict_audit",
+    "semantic_quality_gate": "requires_fixed_weight_cam_recipe_replay_and_annotation_conflict_review",
     "visual_review_record": "docs/experiments/namlab/visual_review_20261205/quality_summary.json",
     "cam_origin_trace_received": true,
     "cam_origin_trace_record": "docs/experiments/namlab/cam_trace_20261205/REPORT.md",
@@ -78,6 +78,13 @@
       "implementation_contract_passed": true,
       "review_record": "docs/experiments/namlab/candidate_review_20261205/REPORT.md",
       "decision": "hold_training_for_upstream_CAM_spatial_provenance"
+    },
+    "spatial_review": {
+      "completed": true,
+      "record": "docs/experiments/namlab/spatial_review_20261205/REPORT.md",
+      "checkpoint_candidate_found": true,
+      "historical_training_recipe_proven": false,
+      "cpu_recipe_replay_completed": false
     }
   },
   "frozen_baseline_preprocessing": {
@@ -114,7 +121,14 @@
       ]
     },
     "mean_std": null,
-    "cam_checkpoint": null,
+    "cam_checkpoint": {
+      "path": "/home/data2/XintongHu/SBA-Net/results/sbanet_A_cam_20261202_172156/checkpoints/res50_cam_attention.pth",
+      "bytes": 94583768,
+      "sha256": "e62fdd0f903c0f189a902bf89e13c9216256364969da4766d5b495896e569b94",
+      "evidence": "user_returned_spatial_review_zip",
+      "loaded_for_replay": false,
+      "historical_saved_CAM_binding_proven": false
+    },
     "original_cam_directory": null,
     "original_boundary_directory": null,
     "network_initialization": null,

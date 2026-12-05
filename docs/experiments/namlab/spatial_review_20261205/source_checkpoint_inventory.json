@@ -1,0 +1,70 @@
+{
+  "declared_CKPT": "/home/data2/XintongHu/GeleNet/experiments/sbanet_A_cam_20261202_172156/checkpoints/res50_cam_attention.pth",
+  "launcher_sha256": "0362bf3b1743e2615d2d3928829ed4f90e104dd76ebc55f803d0812f4c912a80",
+  "search_roots": [
+    {
+      "path": "/home/data2/XintongHu/SBA-Net/results",
+      "exists": true,
+      "matches": 1
+    },
+    {
+      "path": "/home/data2/XintongHu/GeleNet/experiments",
+      "exists": true,
+      "matches": 0
+    }
+  ],
+  "relative_pattern": "*/checkpoints/res50_cam_attention.pth",
+  "search_recursive_outside_pattern": false,
+  "candidates": [
+    {
+      "path": "/home/data2/XintongHu/GeleNet/experiments/sbanet_A_cam_20261202_172156/checkpoints/res50_cam_attention.pth",
+      "resolved": "/home/data2/XintongHu/GeleNet/experiments/sbanet_A_cam_20261202_172156/checkpoints/res50_cam_attention.pth",
+      "exists": false,
+      "declared_by_frozen_launcher": true,
+      "used_for_saved_CAM_proven": false
+    },
+    {
+      "path": "/home/data2/XintongHu/SBA-Net/results/sbanet_A_cam_20261202_172156/checkpoints/res50_cam_attention.pth",
+      "resolved": "/home/data2/XintongHu/SBA-Net/results/sbanet_A_cam_20261202_172156/checkpoints/res50_cam_attention.pth",
+      "exists": true,
+      "declared_by_frozen_launcher": false,
+      "used_for_saved_CAM_proven": false,
+      "bytes": 94583768,
+      "sha256": "e62fdd0f903c0f189a902bf89e13c9216256364969da4766d5b495896e569b94",
+      "nearby_log_evidence": [
+        {
+          "path": "/home/data2/XintongHu/SBA-Net/results/sbanet_A_cam_20261202_172156/constraints.txt",
+          "bytes": 112,
+          "sha256": "dfde01b3ebc1485f9d02a1dcb8cbd62b0f3a5a4d598b712ae84055c591c91782",
+          "searched_prefix_bytes_max": 262144,
+          "matching_lines": []
+        },
+        {
+          "path": "/home/data2/XintongHu/SBA-Net/results/sbanet_A_cam_20261202_172156/logs/cam_train.log",
+          "bytes": 1775,
+          "sha256": "eba14560651bda7bea73a6b7635afb8494f79f66f010e4b4d2bedbd33faabb86",
+          "searched_prefix_bytes_max": 262144,
+          "matching_lines": [
+            {
+              "line": 1,
+              "text": "{'seed': 5, 'cam_network': 'net.resnet50_cam', 'cam_batch_size': 4, 'cam_num_epoches': 2, 'cam_learning_rate': 0.1, 'cam_weight_decay': 0.0001, 'cam_eval_thres': 0.11, 'cam_scales': (1.0,), 'conf_fg_thres': 0.2, 'conf_bg_thres': 0.07, 'window_size': 13, 'theta_scale': 0.3, 'theta_diff': 0.1, 'boundary_labels': {'BG': 0, 'FG': 50, 'BOUNDARY_FG_FG': 100, 'BOUNDARY_FG_BG': 150, 'IGNORE': 200}, 'log_name': 'SBA_CAM_A_20261202', 'cam_weights_name': '/home/data2/XintongHu/GeleNet/experiments/sbanet_A_cam_20261202_172156/checkpoints/res50_cam_attention.pth', 'bes_weights_name': 'outputs/weights/sess/res50_bes.pth', 'cam_out_dir': 'test_results/cam', 'cam_vis_dir': 'test_results/cam_vis', 'boundary_label_dir': 'test_results/boundary_label', 'sem_seg_out_dir': 'test_results/sem_seg', 'train_cam_pass': True, 'make_cam_pass': False, 'make_boundary_label_pass': False}"
+            },
+            {
+              "line": 13,
+              "text": "CAM weights saved to: /home/data2/XintongHu/GeleNet/experiments/sbanet_A_cam_20261202_172156/checkpoints/res50_cam_attention.pth"
+            }
+          ]
+        },
+        {
+          "path": "/home/data2/XintongHu/SBA-Net/results/sbanet_A_cam_20261202_172156/logs/dependencies.log",
+          "bytes": 8506,
+          "sha256": "410e1ebd3ced033d511d35e7048923d40824b01493e27fc8c46c2c62f7f9a255",
+          "searched_prefix_bytes_max": 262144,
+          "matching_lines": []
+        }
+      ]
+    }
+  ],
+  "checkpoint_loaded": false,
+  "training_recipe_and_saved_CAM_binding_proven": false
+}

@@ -1,0 +1,64 @@
+[
+  {
+    "id": "0881",
+    "input_sha256": {
+      "image": "15c49645aae20b776157c7cc4c1d126571e04dab6ca5a9ca072d879a3b77ed9a",
+      "scribble": "ff68860df8ab9fae49fa67a0de0ff11870d592b770da5e17b61164a7b344f8fe",
+      "confidence": "53b8c84d7b62de914225c6519e279735f6bb67c661b4c6dab87f39bc6285739b",
+      "boundary": "53b8c84d7b62de914225c6519e279735f6bb67c661b4c6dab87f39bc6285739b"
+    },
+    "native_hw": [
+      517,
+      640
+    ],
+    "current_class_positive_indices": [],
+    "quality": {
+      "foreground_seed_pixels": 355,
+      "background_seed_pixels": 7441,
+      "unannotated": false,
+      "foreground_seed_as_confident_background": 355,
+      "foreground_seed_as_uncertain": 0,
+      "foreground_seed_as_foreground": 0,
+      "all_foreground_seeds_confident_background": true,
+      "foreground_seed_present_but_no_foreground_response": true,
+      "confidence_all_background": true,
+      "boundary_all_zero": true,
+      "boundary_positive_pixels": 0
+    },
+    "saved_CAM_file_sha256": "a4faf0bb284995f8d642137b32d40e8f72a0626f0c4d2bbc70dbb124924e27f7",
+    "saved_CAM_object_loaded": false,
+    "inference_from_frozen_code": "empty current class row would skip inference",
+    "class_labels_or_sample_membership_changed": false
+  },
+  {
+    "id": "0736",
+    "input_sha256": {
+      "image": "cd492142b54138863132b6fb80b07cccda1eef7957a3ad46e97e6498313833bc",
+      "scribble": "431a7c2a12b51c2f643823decaa4419a0e8b61640b7ca25b268f47b7a7bb00ea",
+      "confidence": "b320b723503067cd07437686114056062194982483f2e7bfa2df7d7616db48f9",
+      "boundary": "b320b723503067cd07437686114056062194982483f2e7bfa2df7d7616db48f9"
+    },
+    "native_hw": [
+      373,
+      382
+    ],
+    "current_class_positive_indices": [],
+    "quality": {
+      "foreground_seed_pixels": 0,
+      "background_seed_pixels": 0,
+      "unannotated": true,
+      "foreground_seed_as_confident_background": 0,
+      "foreground_seed_as_uncertain": 0,
+      "foreground_seed_as_foreground": 0,
+      "all_foreground_seeds_confident_background": false,
+      "foreground_seed_present_but_no_foreground_response": false,
+      "confidence_all_background": true,
+      "boundary_all_zero": true,
+      "boundary_positive_pixels": 0
+    },
+    "saved_CAM_file_sha256": "57701d7b9b17a59c3c8dd5c647f7377301e7c1c6b7577c8c8ccb2fb150768410",
+    "saved_CAM_object_loaded": false,
+    "inference_from_frozen_code": "empty current class row would skip inference",
+    "class_labels_or_sample_membership_changed": false
+  }
+]

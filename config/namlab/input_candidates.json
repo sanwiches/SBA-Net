@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "candidate_preview_reviewed_upstream_CAM_spatial_evidence_required",
+  "status": "cam_spatial_reviewed_fixed_weight_CPU_recipe_replay_pending",
   "baseline_directory": "/home/data2/XintongHu/SBA-Net",
   "baseline_commit": "ef0a10717683a2781c04c575b3ef1fd894b10829",
   "baseline_source_sha256": {
@@ -77,5 +77,6 @@
   "semantic_quality_accepted": false,
   "cam_origin_trace_record": "docs/experiments/namlab/cam_trace_20261205/REPORT.md",
   "candidate_preview_record": "docs/experiments/namlab/candidate_review_20261205/REPORT.md",
-  "next_audit_config": "config/namlab/spatial_audit.json"
+  "next_audit_config": "config/namlab/cam_replay.json",
+  "spatial_review_record": "docs/experiments/namlab/spatial_review_20261205/REPORT.md"
 }

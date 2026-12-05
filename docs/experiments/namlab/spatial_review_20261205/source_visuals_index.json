@@ -1,0 +1,20 @@
+[
+  {
+    "id": "0881",
+    "path": "visuals/0881.png",
+    "sha256": "0337b156a5c59a7a96d1c69bbd8cffeb35f517eff96c1afe359a57dbc7d0f689",
+    "native_hw": [
+      517,
+      640
+    ]
+  },
+  {
+    "id": "0736",
+    "path": "visuals/0736.png",
+    "sha256": "c29fbd652c4ddaae24f0ad475f943ba955c8e3051105630bc1ee52e9ac34e81b",
+    "native_hw": [
+      373,
+      382
+    ]
+  }
+]

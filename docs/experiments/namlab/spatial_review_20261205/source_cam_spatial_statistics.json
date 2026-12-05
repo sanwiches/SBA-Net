@@ -1,0 +1,1006 @@
+[
+  {
+    "id": "1337",
+    "input_sha256": {
+      "image": "3064f1af3e24d4eb374879b6fb4e5dc07ff1f324d000a037adafca238df528c0",
+      "scribble": "56ffdc5f55bd2a585e68d120add414ab4763e148a12676c62906946e0822cc4d",
+      "cam": "f54b2e6e3d9ced510d86ae029f64df625f441afec978b95f5205c779f4ce6478"
+    },
+    "native_hw": [
+      378,
+      373
+    ],
+    "current_class_positive_indices": [
+      0
+    ],
+    "saved_CAM": {
+      "is_background": false,
+      "keys": [
+        0
+      ],
+      "high_res_shape": [
+        1,
+        378,
+        373
+      ],
+      "high_res_dtype": "float32",
+      "high_res_all_zero": false,
+      "channels": [
+        {
+          "class_key": 0,
+          "min": 0.0,
+          "max": 0.9999937415122986,
+          "mean": 0.0036761360242962837,
+          "pixels_gt_030": 704,
+          "pixels_gt_007": 1219,
+          "quantiles_0_25_50_75_95_99_100": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.015120874159038067,
+            0.9999937415122986
+          ]
+        }
+      ]
+    },
+    "low_res_shape": [
+      1,
+      95,
+      94
+    ],
+    "normalized_RGB_input": {
+      "min": [
+        -2.0879695415496826,
+        -2.8648078441619873,
+        -2.888176918029785
+      ],
+      "max": [
+        6.3429670333862305,
+        6.696894645690918,
+        7.278922080993652
+      ],
+      "mean": [
+        1.2861512899398804,
+        1.260477066040039,
+        1.6616640090942383
+      ],
+      "std": [
+        1.2152717113494873,
+        1.1756235361099243,
+        1.1045408248901367
+      ],
+      "formula": "(RGB_float32/255 - mean)/std; no model invoked"
+    },
+    "channels": [
+      {
+        "class_key": 0,
+        "low_res": {
+          "shape": [
+            95,
+            94
+          ],
+          "min": 0.0,
+          "max": 0.9999932646751404,
+          "mean": 0.0037966242525726557,
+          "all_zero": false,
+          "positive_pixels": 96,
+          "positive_mass": 33.90385303553194,
+          "first_max_yx": [
+            0,
+            5
+          ],
+          "max_position_count": 2,
+          "first_max_normalized_yx": [
+            0.0,
+            0.053763440860215055
+          ],
+          "mass_centroid_yx": [
+            1.6648936545453716,
+            46.05522456530666
+          ],
+          "thresholds": {
+            "030": {
+              "pixels": 48,
+              "bbox_y0_x0_y1_x1_exclusive": [
+                0,
+                3,
+                5,
+                91
+              ],
+              "top_5percent_rows": 48,
+              "top_5percent_rows_fraction_of_response": 1.0
+            },
+            "007": {
+              "pixels": 80,
+              "bbox_y0_x0_y1_x1_exclusive": [
+                0,
+                2,
+                6,
+                92
+              ],
+              "top_5percent_rows": 73,
+              "top_5percent_rows_fraction_of_response": 0.9125
+            }
+          }
+        },
+        "high_res": {
+          "shape": [
+            378,
+            373
+          ],
+          "min": 0.0,
+          "max": 0.9999937415122986,
+          "mean": 0.0036761360242962837,
+          "all_zero": false,
+          "positive_pixels": 1464,
+          "positive_mass": 518.3131010486977,
+          "first_max_yx": [
+            0,
+            23
+          ],
+          "max_position_count": 16,
+          "first_max_normalized_yx": [
+            0.0,
+            0.06182795698924731
+          ],
+          "mass_centroid_yx": [
+            8.171875000450939,
+            188.07070753724082
+          ],
+          "thresholds": {
+            "030": {
+              "pixels": 704,
+              "bbox_y0_x0_y1_x1_exclusive": [
+                0,
+                13,
+                19,
+                371
+              ],
+              "top_5percent_rows": 704,
+              "top_5percent_rows_fraction_of_response": 1.0
+            },
+            "007": {
+              "pixels": 1219,
+              "bbox_y0_x0_y1_x1_exclusive": [
+                0,
+                9,
+                23,
+                373
+              ],
+              "top_5percent_rows": 1075,
+              "top_5percent_rows_fraction_of_response": 0.881870385561936
+            }
+          },
+          "scribble_support": {
+            "foreground": {
+              "pixels": 345,
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "gt030": 0,
+              "gt007": 0
+            },
+            "background": {
+              "pixels": 1945,
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "gt030": 0,
+              "gt007": 0
+            },
+            "unannotated": {
+              "pixels": 138704,
+              "min": 0.0,
+              "max": 0.9999937415122986,
+              "mean": 0.0037368289195001125,
+              "gt030": 704,
+              "gt007": 1219
+            }
+          }
+        }
+      }
+    ],
+    "low_res_matches_frozen_stride4_shape": true
+  },
+  {
+    "id": "0032",
+    "input_sha256": {
+      "image": "18f27af9e6302c263424b8f2584946e1a9b5eeb47246cf1fbd32edf67d759605",
+      "scribble": "bd2ba9ab69ff523f07436f11ee774074c152ddd3cb5b4d27d17af6c534098ca4",
+      "cam": "0ff04e5438c2441d7ef3954ec2b3f2a1e0a9fc5dad73da9728ff686149a12851"
+    },
+    "native_hw": [
+      256,
+      256
+    ],
+    "current_class_positive_indices": [
+      0
+    ],
+    "saved_CAM": {
+      "is_background": false,
+      "keys": [
+        0
+      ],
+      "high_res_shape": [
+        1,
+        256,
+        256
+      ],
+      "high_res_dtype": "float32",
+      "high_res_all_zero": false,
+      "channels": [
+        {
+          "class_key": 0,
+          "min": 0.0,
+          "max": 0.9999985694885254,
+          "mean": 0.007227581460028887,
+          "pixels_gt_030": 650,
+          "pixels_gt_007": 1222,
+          "quantiles_0_25_50_75_95_99_100": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.29939472675323486,
+            0.9999985694885254
+          ]
+        }
+      ]
+    },
+    "low_res_shape": [
+      1,
+      64,
+      64
+    ],
+    "normalized_RGB_input": {
+      "min": [
+        -3.6102218627929688,
+        -4.286141872406006,
+        -4.295230865478516
+      ],
+      "max": [
+        6.3429670333862305,
+        6.696894645690918,
+        7.278922080993652
+      ],
+      "mean": [
+        2.283560037612915,
+        2.2772979736328125,
+        1.759909749031067
+      ],
+      "std": [
+        2.0095858573913574,
+        2.1490471363067627,
+        2.3454439640045166
+      ],
+      "formula": "(RGB_float32/255 - mean)/std; no model invoked"
+    },
+    "channels": [
+      {
+        "class_key": 0,
+        "low_res": {
+          "shape": [
+            64,
+            64
+          ],
+          "min": 0.0,
+          "max": 0.9999984502792358,
+          "mean": 0.0080019636079669,
+          "all_zero": false,
+          "positive_pixels": 96,
+          "positive_mass": 32.7760421987623,
+          "first_max_yx": [
+            0,
+            57
+          ],
+          "max_position_count": 4,
+          "first_max_normalized_yx": [
+            0.0,
+            0.9047619047619048
+          ],
+          "mass_centroid_yx": [
+            1.6874999918698337,
+            34.510690512874596
+          ],
+          "thresholds": {
+            "030": {
+              "pixels": 44,
+              "bbox_y0_x0_y1_x1_exclusive": [
+                0,
+                3,
+                5,
+                61
+              ],
+              "top_5percent_rows": 42,
+              "top_5percent_rows_fraction_of_response": 0.9545454545454546
+            },
+            "007": {
+              "pixels": 84,
+              "bbox_y0_x0_y1_x1_exclusive": [
+                0,
+                2,
+                6,
+                62
+              ],
+              "top_5percent_rows": 64,
+              "top_5percent_rows_fraction_of_response": 0.7619047619047619
+            }
+          }
+        },
+        "high_res": {
+          "shape": [
+            256,
+            256
+          ],
+          "min": 0.0,
+          "max": 0.9999985694885254,
+          "mean": 0.007227581460028887,
+          "all_zero": false,
+          "positive_pixels": 1536,
+          "positive_mass": 473.6667628289433,
+          "first_max_yx": [
+            0,
+            231
+          ],
+          "max_position_count": 16,
+          "first_max_normalized_yx": [
+            0.0,
+            0.9058823529411765
+          ],
+          "mass_centroid_yx": [
+            8.17187500720681,
+            139.54276037894067
+          ],
+          "thresholds": {
+            "030": {
+              "pixels": 650,
+              "bbox_y0_x0_y1_x1_exclusive": [
+                0,
+                14,
+                19,
+                243
+              ],
+              "top_5percent_rows": 530,
+              "top_5percent_rows_fraction_of_response": 0.8153846153846154
+            },
+            "007": {
+              "pixels": 1222,
+              "bbox_y0_x0_y1_x1_exclusive": [
+                0,
+                9,
+                23,
+                247
+              ],
+              "top_5percent_rows": 770,
+              "top_5percent_rows_fraction_of_response": 0.630114566284779
+            }
+          },
+          "scribble_support": {
+            "foreground": {
+              "pixels": 538,
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "gt030": 0,
+              "gt007": 0
+            },
+            "background": {
+              "pixels": 950,
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "gt030": 0,
+              "gt007": 0
+            },
+            "unannotated": {
+              "pixels": 64048,
+              "min": 0.0,
+              "max": 0.9999985694885254,
+              "mean": 0.007395496591925621,
+              "gt030": 650,
+              "gt007": 1222
+            }
+          }
+        }
+      }
+    ],
+    "low_res_matches_frozen_stride4_shape": true
+  },
+  {
+    "id": "0978",
+    "input_sha256": {
+      "image": "2bcda0a17ee9629a62fb88f3e2c17ab8e374095c00634c23d0d982216a7f6cbf",
+      "scribble": "ff299e994669f6517835bb01f6b0afd320ce31abdffc499aea45db4f993568e9",
+      "cam": "4889bccf876c48a71973c16b5f0b7e1662fb89311269a941b2b49f13e575b43f"
+    },
+    "native_hw": [
+      317,
+      320
+    ],
+    "current_class_positive_indices": [
+      0
+    ],
+    "saved_CAM": {
+      "is_background": false,
+      "keys": [
+        0
+      ],
+      "high_res_shape": [
+        1,
+        317,
+        320
+      ],
+      "high_res_dtype": "float32",
+      "high_res_all_zero": false,
+      "channels": [
+        {
+          "class_key": 0,
+          "min": 0.0,
+          "max": 0.9999985694885254,
+          "mean": 0.005167841445654631,
+          "pixels_gt_030": 704,
+          "pixels_gt_007": 1248,
+          "quantiles_0_25_50_75_95_99_100": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.15867196023464203,
+            0.9999985694885254
+          ]
+        }
+      ]
+    },
+    "low_res_shape": [
+      1,
+      80,
+      80
+    ],
+    "normalized_RGB_input": {
+      "min": [
+        -0.6828132271766663,
+        -1.2711905241012573,
+        -1.0726234912872314
+      ],
+      "max": [
+        5.952646255493164,
+        6.352329254150391,
+        7.278922080993652
+      ],
+      "mean": [
+        2.1461100578308105,
+        1.8388592004776,
+        2.2306087017059326
+      ],
+      "std": [
+        0.5017529129981995,
+        0.5684220194816589,
+        0.5882502198219299
+      ],
+      "formula": "(RGB_float32/255 - mean)/std; no model invoked"
+    },
+    "channels": [
+      {
+        "class_key": 0,
+        "low_res": {
+          "shape": [
+            80,
+            80
+          ],
+          "min": 0.0,
+          "max": 0.9999983906745911,
+          "mean": 0.0056678978726267815,
+          "all_zero": false,
+          "positive_pixels": 96,
+          "positive_mass": 36.27454850822687,
+          "first_max_yx": [
+            0,
+            5
+          ],
+          "max_position_count": 4,
+          "first_max_normalized_yx": [
+            0.0,
+            0.06329113924050633
+          ],
+          "mass_centroid_yx": [
+            1.6875000014505963,
+            39.221790777458374
+          ],
+          "thresholds": {
+            "030": {
+              "pixels": 48,
+              "bbox_y0_x0_y1_x1_exclusive": [
+                0,
+                3,
+                5,
+                77
+              ],
+              "top_5percent_rows": 44,
+              "top_5percent_rows_fraction_of_response": 0.9166666666666666
+            },
+            "007": {
+              "pixels": 84,
+              "bbox_y0_x0_y1_x1_exclusive": [
+                0,
+                2,
+                6,
+                78
+              ],
+              "top_5percent_rows": 64,
+              "top_5percent_rows_fraction_of_response": 0.7619047619047619
+            }
+          }
+        },
+        "high_res": {
+          "shape": [
+            317,
+            320
+          ],
+          "min": 0.0,
+          "max": 0.9999985694885254,
+          "mean": 0.005167841445654631,
+          "all_zero": false,
+          "positive_pixels": 1536,
+          "positive_mass": 524.2258385755122,
+          "first_max_yx": [
+            0,
+            23
+          ],
+          "max_position_count": 16,
+          "first_max_normalized_yx": [
+            0.0,
+            0.07210031347962383
+          ],
+          "mass_centroid_yx": [
+            8.171874979904912,
+            158.38716138570487
+          ],
+          "thresholds": {
+            "030": {
+              "pixels": 704,
+              "bbox_y0_x0_y1_x1_exclusive": [
+                0,
+                13,
+                19,
+                307
+              ],
+              "top_5percent_rows": 654,
+              "top_5percent_rows_fraction_of_response": 0.9289772727272727
+            },
+            "007": {
+              "pixels": 1248,
+              "bbox_y0_x0_y1_x1_exclusive": [
+                0,
+                9,
+                23,
+                311
+              ],
+              "top_5percent_rows": 944,
+              "top_5percent_rows_fraction_of_response": 0.7564102564102564
+            }
+          },
+          "scribble_support": {
+            "foreground": {
+              "pixels": 332,
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "gt030": 0,
+              "gt007": 0
+            },
+            "background": {
+              "pixels": 2706,
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "gt030": 0,
+              "gt007": 0
+            },
+            "unannotated": {
+              "pixels": 98402,
+              "min": 0.0,
+              "max": 0.9999985694885254,
+              "mean": 0.005327390041202307,
+              "gt030": 704,
+              "gt007": 1248
+            }
+          }
+        }
+      }
+    ],
+    "low_res_matches_frozen_stride4_shape": true
+  },
+  {
+    "id": "0225",
+    "input_sha256": {
+      "image": "c40923951a3705aac568170222e2641010f49f2fee3561b474c8d48dec3a20b3",
+      "scribble": "a616a5b9203e070418436fec1e795a24218e682b6b558b8f6f87c8fc212c3770",
+      "cam": "98c546f1554b7ece353e1885fa615e81103e9e1d6ed6e03b5029f7c6dd4a0381"
+    },
+    "native_hw": [
+      600,
+      600
+    ],
+    "current_class_positive_indices": [
+      11
+    ],
+    "saved_CAM": {
+      "is_background": false,
+      "keys": [
+        11
+      ],
+      "high_res_shape": [
+        1,
+        600,
+        600
+      ],
+      "high_res_dtype": "float32",
+      "high_res_all_zero": true,
+      "channels": [
+        {
+          "class_key": 11,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "pixels_gt_030": 0,
+          "pixels_gt_007": 0,
+          "quantiles_0_25_50_75_95_99_100": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    "low_res_shape": [
+      1,
+      150,
+      150
+    ],
+    "normalized_RGB_input": {
+      "min": [
+        -3.6102218627929688,
+        -4.286141872406006,
+        -4.295230865478516
+      ],
+      "max": [
+        4.664586544036865,
+        5.017136573791504,
+        4.873313903808594
+      ],
+      "mean": [
+        -0.24427564442157745,
+        -0.28359219431877136,
+        -1.0544332265853882
+      ],
+      "std": [
+        1.034091591835022,
+        1.2315229177474976,
+        0.9723508358001709
+      ],
+      "formula": "(RGB_float32/255 - mean)/std; no model invoked"
+    },
+    "channels": [
+      {
+        "class_key": 11,
+        "low_res": {
+          "shape": [
+            150,
+            150
+          ],
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "all_zero": true,
+          "positive_pixels": 0,
+          "positive_mass": 0.0,
+          "first_max_yx": null,
+          "max_position_count": 0,
+          "first_max_normalized_yx": null,
+          "mass_centroid_yx": null,
+          "thresholds": {
+            "030": {
+              "pixels": 0,
+              "bbox_y0_x0_y1_x1_exclusive": null,
+              "top_5percent_rows": 0,
+              "top_5percent_rows_fraction_of_response": null
+            },
+            "007": {
+              "pixels": 0,
+              "bbox_y0_x0_y1_x1_exclusive": null,
+              "top_5percent_rows": 0,
+              "top_5percent_rows_fraction_of_response": null
+            }
+          }
+        },
+        "high_res": {
+          "shape": [
+            600,
+            600
+          ],
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "all_zero": true,
+          "positive_pixels": 0,
+          "positive_mass": 0.0,
+          "first_max_yx": null,
+          "max_position_count": 0,
+          "first_max_normalized_yx": null,
+          "mass_centroid_yx": null,
+          "thresholds": {
+            "030": {
+              "pixels": 0,
+              "bbox_y0_x0_y1_x1_exclusive": null,
+              "top_5percent_rows": 0,
+              "top_5percent_rows_fraction_of_response": null
+            },
+            "007": {
+              "pixels": 0,
+              "bbox_y0_x0_y1_x1_exclusive": null,
+              "top_5percent_rows": 0,
+              "top_5percent_rows_fraction_of_response": null
+            }
+          },
+          "scribble_support": {
+            "foreground": {
+              "pixels": 12090,
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "gt030": 0,
+              "gt007": 0
+            },
+            "background": {
+              "pixels": 17511,
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "gt030": 0,
+              "gt007": 0
+            },
+            "unannotated": {
+              "pixels": 330399,
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "gt030": 0,
+              "gt007": 0
+            }
+          }
+        }
+      }
+    ],
+    "low_res_matches_frozen_stride4_shape": true
+  },
+  {
+    "id": "0534",
+    "input_sha256": {
+      "image": "6c9be26f585c92d5c7bce54b79104372ed1dff79d5f9e3419a257bf74ed66024",
+      "scribble": "ef233da03845bb3b491761af06a382ef40d9213161743360a988f2df0b626fb0",
+      "cam": "fc7c8eef5f52daec8bc9c48f22d174cb407d9bcabd7c10f7c97882437a505eb2"
+    },
+    "native_hw": [
+      399,
+      395
+    ],
+    "current_class_positive_indices": [
+      15
+    ],
+    "saved_CAM": {
+      "is_background": false,
+      "keys": [
+        15
+      ],
+      "high_res_shape": [
+        1,
+        399,
+        395
+      ],
+      "high_res_dtype": "float32",
+      "high_res_all_zero": true,
+      "channels": [
+        {
+          "class_key": 15,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "pixels_gt_030": 0,
+          "pixels_gt_007": 0,
+          "quantiles_0_25_50_75_95_99_100": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    "low_res_shape": [
+      1,
+      100,
+      99
+    ],
+    "normalized_RGB_input": {
+      "min": [
+        -3.2589328289031982,
+        -3.6831517219543457,
+        -3.52362060546875
+      ],
+      "max": [
+        6.3429670333862305,
+        6.696894645690918,
+        7.278922080993652
+      ],
+      "mean": [
+        -0.14414609968662262,
+        -0.7911754846572876,
+        -0.7153375148773193
+      ],
+      "std": [
+        1.9242002964019775,
+        1.90913724899292,
+        1.8299845457077026
+      ],
+      "formula": "(RGB_float32/255 - mean)/std; no model invoked"
+    },
+    "channels": [
+      {
+        "class_key": 15,
+        "low_res": {
+          "shape": [
+            100,
+            99
+          ],
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "all_zero": true,
+          "positive_pixels": 0,
+          "positive_mass": 0.0,
+          "first_max_yx": null,
+          "max_position_count": 0,
+          "first_max_normalized_yx": null,
+          "mass_centroid_yx": null,
+          "thresholds": {
+            "030": {
+              "pixels": 0,
+              "bbox_y0_x0_y1_x1_exclusive": null,
+              "top_5percent_rows": 0,
+              "top_5percent_rows_fraction_of_response": null
+            },
+            "007": {
+              "pixels": 0,
+              "bbox_y0_x0_y1_x1_exclusive": null,
+              "top_5percent_rows": 0,
+              "top_5percent_rows_fraction_of_response": null
+            }
+          }
+        },
+        "high_res": {
+          "shape": [
+            399,
+            395
+          ],
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "all_zero": true,
+          "positive_pixels": 0,
+          "positive_mass": 0.0,
+          "first_max_yx": null,
+          "max_position_count": 0,
+          "first_max_normalized_yx": null,
+          "mass_centroid_yx": null,
+          "thresholds": {
+            "030": {
+              "pixels": 0,
+              "bbox_y0_x0_y1_x1_exclusive": null,
+              "top_5percent_rows": 0,
+              "top_5percent_rows_fraction_of_response": null
+            },
+            "007": {
+              "pixels": 0,
+              "bbox_y0_x0_y1_x1_exclusive": null,
+              "top_5percent_rows": 0,
+              "top_5percent_rows_fraction_of_response": null
+            }
+          },
+          "scribble_support": {
+            "foreground": {
+              "pixels": 3115,
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "gt030": 0,
+              "gt007": 0
+            },
+            "background": {
+              "pixels": 4720,
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "gt030": 0,
+              "gt007": 0
+            },
+            "unannotated": {
+              "pixels": 149770,
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "gt030": 0,
+              "gt007": 0
+            }
+          }
+        }
+      }
+    ],
+    "low_res_matches_frozen_stride4_shape": true
+  },
+  {
+    "id": "0467",
+    "input_sha256": {
+      "image": "e3d70a8e5a93879a805773c6c81a78197824db3c718efe843cf7b3a4b77d0780",
+      "scribble": "5b08c63f002f1ac7abcfeb651b8cc9de2adacaae671bd470ac43cb881ad01970",
+      "cam": "3d2df1c2620bbe69de790166315173766606e053b5761d7f00ef9c7f6c886ce7"
+    },
+    "native_hw": [
+      600,
+      800
+    ],
+    "current_class_positive_indices": [],
+    "saved_CAM": {
+      "is_background": true,
+      "keys": [],
+      "high_res_shape": [
+        0,
+        0,
+        0
+      ],
+      "high_res_dtype": "float32",
+      "high_res_all_zero": true,
+      "channels": [],
+      "background_payload_empty": true
+    },
+    "low_res_shape": [
+      0,
+      0,
+      0
+    ],
+    "normalized_RGB_input": {
+      "min": [
+        -3.6102218627929688,
+        -3.209373712539673,
+        -3.024343490600586
+      ],
+      "max": [
+        -0.7218453288078308,
+        0.2362849861383438,
+        0.6067633628845215
+      ],
+      "mean": [
+        -2.8248519897460938,
+        -2.187467336654663,
+        -1.9700316190719604
+      ],
+      "std": [
+        0.20620658993721008,
+        0.1558162420988083,
+        0.1740795522928238
+      ],
+      "formula": "(RGB_float32/255 - mean)/std; no model invoked"
+    },
+    "channels": []
+  }
+]

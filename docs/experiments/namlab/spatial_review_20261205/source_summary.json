@@ -1,0 +1,26 @@
+{
+  "diagnostic_only": true,
+  "training_started": false,
+  "network_forward_run": false,
+  "checkpoint_weights_loaded": false,
+  "cam_values_modified": false,
+  "labels_written": false,
+  "state": "completed",
+  "sample_ids": [
+    "1337",
+    "0032",
+    "0978",
+    "0225",
+    "0534",
+    "0467"
+  ],
+  "additional_png_review_ids": [
+    "0881",
+    "0736"
+  ],
+  "original_state_unchanged": true,
+  "source_inputs_sha256_unchanged": true,
+  "low_and_high_spatial_geometry_recorded": true,
+  "checkpoint_and_training_recipe_identity_accepted": false,
+  "production_fusion_accepted": false
+}

@@ -1,0 +1,41 @@
+[
+  {
+    "ids": [
+      "1337",
+      "0032"
+    ],
+    "class_key": 0,
+    "area_grid_hw": [
+      16,
+      16
+    ],
+    "cosine_similarity": 0.46209984527091497,
+    "meaning": "descriptive spatial repetition only; does not prove root cause"
+  },
+  {
+    "ids": [
+      "1337",
+      "0978"
+    ],
+    "class_key": 0,
+    "area_grid_hw": [
+      16,
+      16
+    ],
+    "cosine_similarity": 0.6526046531479875,
+    "meaning": "descriptive spatial repetition only; does not prove root cause"
+  },
+  {
+    "ids": [
+      "0032",
+      "0978"
+    ],
+    "class_key": 0,
+    "area_grid_hw": [
+      16,
+      16
+    ],
+    "cosine_similarity": 0.952777739823714,
+    "meaning": "descriptive spatial repetition only; does not prove root cause"
+  }
+]

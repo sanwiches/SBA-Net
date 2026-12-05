@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "archive_path": "D:\\myfile\\learning\\大三上\\课题组\\12.3\\SBANet\\B2\\spatial_review.zip",
+  "archive_bytes": 801788,
+  "archive_sha256": "1b4746df2fefc897aa0dc51f654b7904e80fc71050e36fc0b65450976af5e18a",
+  "members_verified": 12,
+  "runtime_code_commit": "b6717bc2fef031c2b9e1aa02aa971105e11fc9d8",
+  "direct_lab_server_connection": false,
+  "both_additional_PNGs_visually_reviewed": true,
+  "files": [
+    {
+      "path": "additional_png_review.json",
+      "bytes": 2509,
+      "sha256": "ff3607ef0f24a6f89c04a15fb63e72cfedf14d23226ac32a2d66b798310ffc7a"
+    },
+    {
+      "path": "cam_spatial_statistics.json",
+      "bytes": 24666,
+      "sha256": "a0c623a0ee54d0b5dedb59b29e071e342b3305c6735976aedb88d1c15c9c12bb"
+    },
+    {
+      "path": "checkpoint_inventory.json",
+      "bytes": 3689,
+      "sha256": "14076bf102ce79d4779116e437015f89bbb39aefef0f869b1d2714fd38a00213"
+    },
+    {
+      "path": "export_manifest.json",
+      "bytes": 1790,
+      "sha256": "158f67414846cc902b74ce29b772474f55237d94d771b15a6f1c8b8bc0964da1"
+    },
+    {
+      "path": "original_state.json",
+      "bytes": 7500,
+      "sha256": "a70f743eba6c585239e5998ae6261e5262ec4807253b1f6f6898d38859e8c3a4"
+    },
+    {
+      "path": "resolved_diagnostic.json",
+      "bytes": 2128,
+      "sha256": "0406f90f7cfe3baac8f1e59131165797b03a437d348521d9e160b8cf560aa2f4"
+    },
+    {
+      "path": "same_class_spatial_similarity.json",
+      "bytes": 750,
+      "sha256": "e4be3a8731d46aee7eabec62a7437fec922241390eab5c95d53efb711cc16453"
+    },
+    {
+      "path": "status.json",
+      "bytes": 212,
+      "sha256": "55447695d8837a1ad9bfb365c1879fa6b5684c3e7dbc799b9699d9b0e29fc4d4"
+    },
+    {
+      "path": "summary.json",
+      "bytes": 595,
+      "sha256": "34a69ca02d5f884bc9e9f70fd1ce519c27c06cccdd815a5d7ea9d40522ba4f7e"
+    },
+    {
+      "path": "visuals/0736.png",
+      "bytes": 523347,
+      "sha256": "c29fbd652c4ddaae24f0ad475f943ba955c8e3051105630bc1ee52e9ac34e81b"
+    },
+    {
+      "path": "visuals/0881.png",
+      "bytes": 339968,
+      "sha256": "0337b156a5c59a7a96d1c69bbd8cffeb35f517eff96c1afe359a57dbc7d0f689"
+    },
+    {
+      "path": "visuals_index.json",
+      "bytes": 377,
+      "sha256": "1b65f4d4e9526c035fb20876f1733fc9b20a2812c0c1d6d3561b5511baf77e99"
+    }
+  ],
+  "raw_CAM_arrays_or_checkpoint_added_to_git": false
+}

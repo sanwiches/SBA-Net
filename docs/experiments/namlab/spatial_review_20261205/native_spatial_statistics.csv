@@ -1,0 +1,6 @@
+id,native_height,native_width,class_key,low_height,low_width,low_all_zero,low_peak_y,low_peak_x,high_all_zero,high_peak_y,high_peak_x,fg_seed_pixels,fg_seed_cam_max,fg_seed_gt030,fg_seed_gt007,high_gt030_pixels,top5percent_fraction_gt030
+1337,378,373,0,95,94,False,0,5,False,0,23,345,0.0,0,0,704,1.0
+0032,256,256,0,64,64,False,0,57,False,0,231,538,0.0,0,0,650,0.8153846153846154
+0978,317,320,0,80,80,False,0,5,False,0,23,332,0.0,0,0,704,0.9289772727272727
+0225,600,600,11,150,150,True,,,True,,,12090,0.0,0,0,0,
+0534,399,395,15,100,99,True,,,True,,,3115,0.0,0,0,0,

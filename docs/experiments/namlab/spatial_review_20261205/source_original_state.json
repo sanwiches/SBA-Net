@@ -1,0 +1,44 @@
+{
+  "before": {
+    "head": "647c1fbdfb0459cde758c45e8429a10aef0728f1",
+    "branch": "repro/s-eor-linux-fix-20261202",
+    "status": "M core/data/data_loader_fetch2.py\n M core/data/data_loader_fetch4.py\n M core/data/transform4cv2_fetch1.py\n M core/data/transform4cv2_fetch2.py\n M core/data/transform4cv2_fetch4.py\n M core/train/make_boundary_label.py\n M core/train/make_cam.py\n M core/train/trainer_SSBANet.py\n M model/networks/resnet50_cam.py\n?? -remote --heads personal\n?? .gitignore\n?? docs/migration/20261203_171102/branch_before.txt\n?? docs/migration/20261203_171102/branches_before.txt\n?? docs/migration/20261203_171102/experiment_dirs.txt\n?? docs/migration/20261203_171102/git_status_before.txt\n?? docs/migration/20261203_171102/head_before.txt\n?? docs/migration/20261203_171102/remotes_before.txt\n?? docs/migration/20261203_171102/sbanet_repro_python.txt\n?? docs/migration/20261203_171102/sbanet_repro_requirements.txt\n?? docs/migration/20261203_171102/sbanet_repro_size.txt\n?? docs/migration/20261203_171102/sod_eval_162_python.txt\n?? docs/migration/20261203_171102/sod_eval_162_requirements.txt\n?? docs/migration/20261203_171102/sod_eval_162_size.txt\n?? docs/migration/20261203_171102/worktree_before.patch\n?? experiments logs tools outputs test_results; do\n?? experiments/sbanet_A_original/cam_blg.log\n?? experiments/sbanet_A_original/config/worktree_before_A.patch\n?? experiments/sbanet_cam_backup_20261202_193336/data_loader_fetch2.py\n?? experiments/sbanet_cam_backup_20261202_193336/make_boundary_label.py\n?? experiments/sbanet_cam_backup_20261202_193336/make_cam.py\n?? experiments/sbanet_cam_backup_20261202_193336/run_sample.py\n?? experiments/sbanet_cam_backup_20261202_193336/worktree.patch\n?? logs/S-EOR_CAM_BLG_20261202_170311/01_CAM_train.log\n?? logs/run_boundary_s_eor_tf030_gpu1_20261203_051453.log\n?? logs/run_full_prep_normfix_tf030_20261203_061449.log\n?? logs/run_full_prep_s_eor_20261203_022602.log\n?? logs/run_full_prep_s_eor_20261203_022908.log\n?? logs/run_full_prep_s_eor_gpu1_20261203_024549.log\n?? model/backbone/SpatialPath.py\n?? tools/run_boundary_s_eor_tf030.py\n?? tools/run_full_prep_s_eor.py\n?? tools/run_full_prep_s_eor_normfix_tf030.py",
+    "source_sha256": {
+      "core/train/make_cam.py": "937285e0c691d2143dd2446a233d31f5c4fa9514c614c17e3d965db5f622f674",
+      "core/train/make_boundary_label.py": "54807ad773c9ba8aa11658ce8a0ee349bd1445f840fc32fc5c17e0c0baceaf18",
+      "core/data/data_loader_fetch2.py": "afc4c44d0b1c584aeef1dd5eb51c0265536153fe31da4f1a71525d9dae8ad424",
+      "core/data/data_loader_fetch4.py": "ce4897e0e977abab1fb4bf6587c05666088e37270558b367d7e87ac931c768ba",
+      "core/train/trainer_SSBANet.py": "61ceb352e089d20a47786686b4eb63f172b6a1a8707b927749b74e0ca808d5e1",
+      "config/config.py": "ebe2cdcdc6ef63db31f42e9ef638f3458438265c674af0fdd2a575a24ff84fa5",
+      "config/S-EOR.yaml": "d430cd8e6d4f5e0668aba51cb55d2176fd0df1d0da3c08c4dd0952de46981f5d",
+      "core/data/transform4cv2_fetch1.py": "37400bf1fec00c66e63cd927ed5403ca6670e7c64bc20193cc5acef9fef1af1a",
+      "core/data/transform4cv2_fetch2.py": "e2f4c9396f489e93d840fb4b2682128e7fa0ed18db747e284800876453507795",
+      "core/data/transform4cv2_fetch4.py": "0256448579082e057434126f29370b44260a322a5d7ebc6dc7f1da50c775090a",
+      "model/networks/resnet50_cam.py": "e311ec507c06c1cce0a699b27987715315e7ddb73216eddddbbf34d80a1331bb",
+      "model/networks/SSBANet.py": "cfd281a7d3a14a509a9e5c9256659bf8cbe955dc8a9eeac3cfc237b719c3a760",
+      "tools/run_full_prep_s_eor_normfix_tf030.py": "0362bf3b1743e2615d2d3928829ed4f90e104dd76ebc55f803d0812f4c912a80",
+      "tools/run_boundary_s_eor_tf030.py": "cfb2de14eca46c71cca4b5c9adab8625089b62ec9492c2e7bdc66530be3d36b1"
+    }
+  },
+  "after": {
+    "head": "647c1fbdfb0459cde758c45e8429a10aef0728f1",
+    "branch": "repro/s-eor-linux-fix-20261202",
+    "status": "M core/data/data_loader_fetch2.py\n M core/data/data_loader_fetch4.py\n M core/data/transform4cv2_fetch1.py\n M core/data/transform4cv2_fetch2.py\n M core/data/transform4cv2_fetch4.py\n M core/train/make_boundary_label.py\n M core/train/make_cam.py\n M core/train/trainer_SSBANet.py\n M model/networks/resnet50_cam.py\n?? -remote --heads personal\n?? .gitignore\n?? docs/migration/20261203_171102/branch_before.txt\n?? docs/migration/20261203_171102/branches_before.txt\n?? docs/migration/20261203_171102/experiment_dirs.txt\n?? docs/migration/20261203_171102/git_status_before.txt\n?? docs/migration/20261203_171102/head_before.txt\n?? docs/migration/20261203_171102/remotes_before.txt\n?? docs/migration/20261203_171102/sbanet_repro_python.txt\n?? docs/migration/20261203_171102/sbanet_repro_requirements.txt\n?? docs/migration/20261203_171102/sbanet_repro_size.txt\n?? docs/migration/20261203_171102/sod_eval_162_python.txt\n?? docs/migration/20261203_171102/sod_eval_162_requirements.txt\n?? docs/migration/20261203_171102/sod_eval_162_size.txt\n?? docs/migration/20261203_171102/worktree_before.patch\n?? experiments logs tools outputs test_results; do\n?? experiments/sbanet_A_original/cam_blg.log\n?? experiments/sbanet_A_original/config/worktree_before_A.patch\n?? experiments/sbanet_cam_backup_20261202_193336/data_loader_fetch2.py\n?? experiments/sbanet_cam_backup_20261202_193336/make_boundary_label.py\n?? experiments/sbanet_cam_backup_20261202_193336/make_cam.py\n?? experiments/sbanet_cam_backup_20261202_193336/run_sample.py\n?? experiments/sbanet_cam_backup_20261202_193336/worktree.patch\n?? logs/S-EOR_CAM_BLG_20261202_170311/01_CAM_train.log\n?? logs/run_boundary_s_eor_tf030_gpu1_20261203_051453.log\n?? logs/run_full_prep_normfix_tf030_20261203_061449.log\n?? logs/run_full_prep_s_eor_20261203_022602.log\n?? logs/run_full_prep_s_eor_20261203_022908.log\n?? logs/run_full_prep_s_eor_gpu1_20261203_024549.log\n?? model/backbone/SpatialPath.py\n?? tools/run_boundary_s_eor_tf030.py\n?? tools/run_full_prep_s_eor.py\n?? tools/run_full_prep_s_eor_normfix_tf030.py",
+    "source_sha256": {
+      "core/train/make_cam.py": "937285e0c691d2143dd2446a233d31f5c4fa9514c614c17e3d965db5f622f674",
+      "core/train/make_boundary_label.py": "54807ad773c9ba8aa11658ce8a0ee349bd1445f840fc32fc5c17e0c0baceaf18",
+      "core/data/data_loader_fetch2.py": "afc4c44d0b1c584aeef1dd5eb51c0265536153fe31da4f1a71525d9dae8ad424",
+      "core/data/data_loader_fetch4.py": "ce4897e0e977abab1fb4bf6587c05666088e37270558b367d7e87ac931c768ba",
+      "core/train/trainer_SSBANet.py": "61ceb352e089d20a47786686b4eb63f172b6a1a8707b927749b74e0ca808d5e1",
+      "config/config.py": "ebe2cdcdc6ef63db31f42e9ef638f3458438265c674af0fdd2a575a24ff84fa5",
+      "config/S-EOR.yaml": "d430cd8e6d4f5e0668aba51cb55d2176fd0df1d0da3c08c4dd0952de46981f5d",
+      "core/data/transform4cv2_fetch1.py": "37400bf1fec00c66e63cd927ed5403ca6670e7c64bc20193cc5acef9fef1af1a",
+      "core/data/transform4cv2_fetch2.py": "e2f4c9396f489e93d840fb4b2682128e7fa0ed18db747e284800876453507795",
+      "core/data/transform4cv2_fetch4.py": "0256448579082e057434126f29370b44260a322a5d7ebc6dc7f1da50c775090a",
+      "model/networks/resnet50_cam.py": "e311ec507c06c1cce0a699b27987715315e7ddb73216eddddbbf34d80a1331bb",
+      "model/networks/SSBANet.py": "cfd281a7d3a14a509a9e5c9256659bf8cbe955dc8a9eeac3cfc237b719c3a760",
+      "tools/run_full_prep_s_eor_normfix_tf030.py": "0362bf3b1743e2615d2d3928829ed4f90e104dd76ebc55f803d0812f4c912a80",
+      "tools/run_boundary_s_eor_tf030.py": "cfb2de14eca46c71cca4b5c9adab8625089b62ec9492c2e7bdc66530be3d36b1"
+    }
+  }
+}
