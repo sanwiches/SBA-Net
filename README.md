@@ -2,7 +2,9 @@
 
 本分支从已修正复现ef0a107派生，原始基线与历史记录保留。本机独立目录SBA-Net-NAMLab，GitHub使用个人SBA-Net仓库的独立exp/namlab-region-20261204分支。
 
-先读[状态核查](docs/namlab/20261204/STATE_AUDIT.md)与[实验方案](docs/namlab/20261204/EXPERIMENT_PLAN.md)。当前为迁移前审计和设计阶段，原core/model/config未改；configs/namlab仅是冻结设计，不是已可运行的训练配置。已收到并核对服务器审计、锁定训练输入；下一步执行[独立服务器准备与区域标签预检](docs/namlab/20261204/SERVER_PREPARE.md)。区域标签元数据和6张固定训练图已审阅；独立adapter与原损失已接到[零参数更新的真实batch4检查入口](docs/namlab/20261204/REAL_BATCH_CHECK.md)。真实模型/GPU的零更新验收已通过，下一步是[B1/R1各三步真实更新](docs/namlab/PAIRED_SMOKE.md)。正式80轮训练入口尚未开放。
+先读[状态核查](docs/namlab/20261204/STATE_AUDIT.md)与[实验方案](docs/namlab/20261204/EXPERIMENT_PLAN.md)。原core/model/config字节保持不变。区域标签元数据、固定训练图、真实batch4零更新检查及B1/R1各三步更新均已验收。
+
+[正式80轮入口](docs/namlab/FORMAL_TRAINING.md)已实现并完成本地验证，默认只打印方案。服务器执行 `--start --gpu auto --sync-results` 后，从相同新初态先训练B1、再训练R1，各80轮/28000次更新，固定第80轮评价。结果摘要在独立results分支同步。正式训练尚待服务器启动与回传，尚无NAMLab正式SOD指标。
 
 ---
 

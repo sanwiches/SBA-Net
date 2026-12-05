@@ -1,0 +1,44 @@
+{
+  "recorded_utc": "2026-12-05T03:54:16.974032+00:00",
+  "client_date": "2026-12-05",
+  "scope": "Local CPU and temporary local bare Git; not formal server training",
+  "test_command": "D:\\software\\anaconda3\\envs\\torch\\python.exe -B -m unittest discover -s tests/namlab -v",
+  "python_environment": "D:\\software\\anaconda3\\envs\\torch\\python.exe",
+  "torch": "2.8.0+cu129",
+  "tests_total": 49,
+  "passed": 48,
+  "skipped": 1,
+  "failures": 0,
+  "skip_reason": "OpenCV not installed in local interpreter; existing real-nearest-resize unit test skipped",
+  "test_seconds": 18.16,
+  "original_source_files_unchanged": 41,
+  "previously_smoke_tested_files_unchanged": 18,
+  "python38_syntax": "passed",
+  "plan_only_cli": "passed, no Torch dependency loaded / no training",
+  "source_sha256": {
+    "namlab/train.py": "df187ff565fcbfadfda5b97d4bd41c42ab79f823c14b88f16ae7520921f72eb1",
+    "namlab/result_sync.py": "63cff1b67d5773f51f70a26d1b08a39a7581121797bd3d4b66103cff30dac000",
+    "tools/namlab/train_pair.py": "45504a47b4c8913710523e360bc0e05f147e9c4e1c802eb05238ae7a8e3ec3ef",
+    "configs/namlab/train_pair.json": "9afd1f559b2bc963f1640ca94fcaec2f3b088295e4fad692091b33aecf8a7e67",
+    "tests/namlab/test_formal_train.py": "94d52fc45452d7744eceba95d8ba6c0cad3bcfdbecdcec541303f9d67ab1e72b"
+  },
+  "verified": [
+    "61 scheduler steps at epoch20 through80",
+    "checkpoint before scheduler at20/40/60/80",
+    "tested optimizer engine plus scheduler wrapper",
+    "epoch input order/flip/hash and no duplicates",
+    "late-epoch corruption rejected",
+    "checkpoint exclusive save/load",
+    "separate result branch real local push and SHA readback",
+    "running source HEAD/index/status unchanged",
+    "failed push preserves local commit and retry works"
+  ],
+  "formal_server_training_started": false,
+  "formal_sod_evaluation_performed": false,
+  "post_publication_pin_fix_targeted_tests": {
+    "total": 9,
+    "passed": 9,
+    "failures": 0,
+    "seconds": 12.469
+  }
+}

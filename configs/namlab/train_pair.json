@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "groups": [
+    "B1",
+    "R1"
+  ],
+  "epochs": 80,
+  "train_images": 1400,
+  "batch_size": 4,
+  "steps_per_epoch": 350,
+  "updates_per_group": 28000,
+  "seed": 10,
+  "input_size": 352,
+  "scheduler_start_epoch": 20,
+  "scheduler_gamma": 0.9,
+  "checkpoint_epochs": [
+    20,
+    40,
+    60,
+    80
+  ],
+  "checkpoint_before_scheduler_step": true,
+  "primary_evaluation_epoch": 80,
+  "test_based_checkpoint_selection": false,
+  "resume_supported": false,
+  "smoke_weights_used": false,
+  "minimum_free_disk_gib": 5,
+  "minimum_free_gpu_mib": 23000,
+  "initial_model_state_sha256": "7a6aef7d54a52dd21e5ae57bc5b973e33531125d1c2f1b9c4535e97a9f0dac33",
+  "result_milestones": [
+    20,
+    40,
+    60,
+    80
+  ],
+  "result_sync_branch": "results/namlab_<train_pair_run>",
+  "training_source_branch": "exp/namlab-region-20261204",
+  "automatic_evaluation": false
+}
