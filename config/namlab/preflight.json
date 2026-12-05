@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "stage": "cam_origin_diagnostics_required",
+  "stage": "candidate_preview_implementation_ready_runtime_pending",
   "baseline_commit": "ef0a10717683a2781c04c575b3ef1fd894b10829",
   "experiment_branch": "experiment/namlab-pseudolabel-20261204",
   "server": {
@@ -61,8 +61,20 @@
       "per_image_statistics_reviewed": true
     },
     "visual_review_passed": false,
-    "semantic_quality_gate": "requires_cam_origin_audit",
-    "visual_review_record": "docs/experiments/namlab/visual_review_20261205/quality_summary.json"
+    "semantic_quality_gate": "requires_candidate_preview_and_input_conflict_review",
+    "visual_review_record": "docs/experiments/namlab/visual_review_20261205/quality_summary.json",
+    "cam_origin_trace_received": true,
+    "cam_origin_trace_record": "docs/experiments/namlab/cam_trace_20261205/REPORT.md",
+    "candidate_rule": {
+      "name": "region_ignore_preview",
+      "design": "docs/experiments/namlab/CANDIDATE_DESIGN.md",
+      "region_selection": "last_native_cell_verified_finest",
+      "production_accepted": false,
+      "server_preview_run_completed": false,
+      "additional_case_review_required": [
+        "0881"
+      ]
+    }
   },
   "frozen_baseline_preprocessing": {
     "conf_fg_thres": 0.3,
@@ -87,7 +99,16 @@
     "train_split": null,
     "test_split": null,
     "scribbles": null,
-    "class_labels": null,
+    "class_labels": {
+      "path": "/home/data2/XintongHu/SBA-Net/datasets/SBA-Net_S-EOR/inspection_extracted_v1/S-EOR/train/cls_labels.npy",
+      "sha256": "460f024e7ddae77553de404cea3550bc2686db1114cadea7c8411011019d67e6",
+      "source": "user_returned_trace_summary",
+      "current_rows_checked": true,
+      "historical_order_proven": false,
+      "conflict_ids": [
+        "0881"
+      ]
+    },
     "mean_std": null,
     "cam_checkpoint": null,
     "original_cam_directory": null,

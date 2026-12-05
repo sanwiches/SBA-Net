@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "six_sample_geometry_passed_semantic_quality_requires_cam_origin_trace",
+  "status": "six_sample_geometry_and_cam_trace_received_candidate_preview_pending",
   "baseline_directory": "/home/data2/XintongHu/SBA-Net",
   "baseline_commit": "ef0a10717683a2781c04c575b3ef1fd894b10829",
   "baseline_source_sha256": {
@@ -74,5 +74,6 @@
   "native_samples_checked": 6,
   "remaining_native_samples_unchecked": 1394,
   "visual_review_completed": true,
-  "semantic_quality_accepted": false
+  "semantic_quality_accepted": false,
+  "cam_origin_trace_record": "docs/experiments/namlab/cam_trace_20261205/REPORT.md"
 }

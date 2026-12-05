@@ -1,0 +1,29 @@
+{
+  "received_date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "evidence_kind": "user_returned_diagnostic_json",
+  "direct_lab_server_connection": false,
+  "requested_diagnostic_commit": "084ac39649fd3586047519b5f9ef2aa73f826e5c",
+  "actual_diagnostic_commit_independently_verified": false,
+  "files": [
+    {
+      "local_source": "D:\\myfile\\learning\\大三上\\课题组\\12.3\\SBANet\\B2\\sample_cam_trace.json",
+      "repository_path": "docs/experiments/namlab/cam_trace_20261205/source_sample_cam_trace.json",
+      "bytes": 9179,
+      "sha256": "8c212942537d68b2f84b417f3d9f43e8254002cec317b6b1e0bf7cf8c7fdff5f"
+    },
+    {
+      "local_source": "D:\\myfile\\learning\\大三上\\课题组\\12.3\\SBANet\\B2\\summary.json",
+      "repository_path": "docs/experiments/namlab/cam_trace_20261205/source_summary.json",
+      "bytes": 19712,
+      "sha256": "1e89f3b1f212587af8feafc1f7aef17b1b01ee5f9353171b741be8fb7cdb1e89"
+    },
+    {
+      "local_source": "D:\\myfile\\learning\\大三上\\课题组\\12.3\\SBANet\\B2\\training_path_evidence.json",
+      "repository_path": "docs/experiments/namlab/cam_trace_20261205/source_training_path_evidence.json",
+      "bytes": 288,
+      "sha256": "940646e2fef429c7445e2edf7b2a413048a2b90b18001287638b4023a221f352"
+    }
+  ],
+  "large_artifacts_added": false
+}

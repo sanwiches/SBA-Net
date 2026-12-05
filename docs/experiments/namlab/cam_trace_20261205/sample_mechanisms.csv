@@ -1,0 +1,7 @@
+id,class_keys,raw_all_zero,is_background,fg_scribble_pixels,raw_gt030,raw_gt007,post_crf_fg_positive,post_crf_bg_positive,saved_confidence_difference_pixels,mechanism
+1337,[0],False,False,345,704,1219,0,0,0,nonzero_threshold_response_removed_by_original_crf
+0032,[0],False,False,538,650,1222,0,0,0,nonzero_threshold_response_removed_by_original_crf
+0978,[0],False,False,332,704,1248,0,0,0,nonzero_threshold_response_removed_by_original_crf
+0225,[11],True,False,12090,0,0,0,0,0,raw_cam_already_zero
+0534,[15],True,False,3115,0,0,0,0,0,raw_cam_already_zero
+0467,[],True,True,0,0,0,0,0,0,background_branch

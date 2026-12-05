@@ -1,0 +1,378 @@
+[
+  {
+    "is_background": false,
+    "keys": [
+      0
+    ],
+    "high_res_shape": [
+      1,
+      378,
+      373
+    ],
+    "high_res_dtype": "float32",
+    "high_res_all_zero": false,
+    "channels": [
+      {
+        "class_key": 0,
+        "min": 0.0,
+        "max": 0.9999937415122986,
+        "mean": 0.0036761360242962837,
+        "pixels_gt_030": 704,
+        "pixels_gt_007": 1219,
+        "quantiles_0_25_50_75_95_99_100": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.015120874159038067,
+          0.9999937415122986
+        ]
+      }
+    ],
+    "id": "1337",
+    "current_class_positive_indices": [
+      0
+    ],
+    "keys_match_current_class_row": true,
+    "foreground_scribble_pixels": 345,
+    "pre_crf_foreground_index_counts": {
+      "0": 140290,
+      "1": 704
+    },
+    "pre_crf_background_index_counts": {
+      "0": 139775,
+      "1": 1219
+    },
+    "post_crf_foreground_index_counts": {
+      "0": 140994
+    },
+    "post_crf_background_index_counts": {
+      "0": 140994
+    },
+    "replayed_confidence_counts": {
+      "0": 140994
+    },
+    "pixels_different_from_saved_confidence": 0,
+    "saved_quality": {
+      "foreground_seed_pixels": 345,
+      "background_seed_pixels": 1945,
+      "unannotated": false,
+      "foreground_seed_as_confident_background": 345,
+      "foreground_seed_as_uncertain": 0,
+      "foreground_seed_as_foreground": 0,
+      "all_foreground_seeds_confident_background": true,
+      "foreground_seed_present_but_no_foreground_response": true,
+      "confidence_all_background": true,
+      "boundary_all_zero": true,
+      "boundary_positive_pixels": 0
+    }
+  },
+  {
+    "is_background": false,
+    "keys": [
+      0
+    ],
+    "high_res_shape": [
+      1,
+      256,
+      256
+    ],
+    "high_res_dtype": "float32",
+    "high_res_all_zero": false,
+    "channels": [
+      {
+        "class_key": 0,
+        "min": 0.0,
+        "max": 0.9999985694885254,
+        "mean": 0.007227581460028887,
+        "pixels_gt_030": 650,
+        "pixels_gt_007": 1222,
+        "quantiles_0_25_50_75_95_99_100": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.29939472675323486,
+          0.9999985694885254
+        ]
+      }
+    ],
+    "id": "0032",
+    "current_class_positive_indices": [
+      0
+    ],
+    "keys_match_current_class_row": true,
+    "foreground_scribble_pixels": 538,
+    "pre_crf_foreground_index_counts": {
+      "0": 64886,
+      "1": 650
+    },
+    "pre_crf_background_index_counts": {
+      "0": 64314,
+      "1": 1222
+    },
+    "post_crf_foreground_index_counts": {
+      "0": 65536
+    },
+    "post_crf_background_index_counts": {
+      "0": 65536
+    },
+    "replayed_confidence_counts": {
+      "0": 65536
+    },
+    "pixels_different_from_saved_confidence": 0,
+    "saved_quality": {
+      "foreground_seed_pixels": 538,
+      "background_seed_pixels": 950,
+      "unannotated": false,
+      "foreground_seed_as_confident_background": 538,
+      "foreground_seed_as_uncertain": 0,
+      "foreground_seed_as_foreground": 0,
+      "all_foreground_seeds_confident_background": true,
+      "foreground_seed_present_but_no_foreground_response": true,
+      "confidence_all_background": true,
+      "boundary_all_zero": true,
+      "boundary_positive_pixels": 0
+    }
+  },
+  {
+    "is_background": false,
+    "keys": [
+      0
+    ],
+    "high_res_shape": [
+      1,
+      317,
+      320
+    ],
+    "high_res_dtype": "float32",
+    "high_res_all_zero": false,
+    "channels": [
+      {
+        "class_key": 0,
+        "min": 0.0,
+        "max": 0.9999985694885254,
+        "mean": 0.005167841445654631,
+        "pixels_gt_030": 704,
+        "pixels_gt_007": 1248,
+        "quantiles_0_25_50_75_95_99_100": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.15867196023464203,
+          0.9999985694885254
+        ]
+      }
+    ],
+    "id": "0978",
+    "current_class_positive_indices": [
+      0
+    ],
+    "keys_match_current_class_row": true,
+    "foreground_scribble_pixels": 332,
+    "pre_crf_foreground_index_counts": {
+      "0": 100736,
+      "1": 704
+    },
+    "pre_crf_background_index_counts": {
+      "0": 100192,
+      "1": 1248
+    },
+    "post_crf_foreground_index_counts": {
+      "0": 101440
+    },
+    "post_crf_background_index_counts": {
+      "0": 101440
+    },
+    "replayed_confidence_counts": {
+      "0": 101440
+    },
+    "pixels_different_from_saved_confidence": 0,
+    "saved_quality": {
+      "foreground_seed_pixels": 332,
+      "background_seed_pixels": 2706,
+      "unannotated": false,
+      "foreground_seed_as_confident_background": 332,
+      "foreground_seed_as_uncertain": 0,
+      "foreground_seed_as_foreground": 0,
+      "all_foreground_seeds_confident_background": true,
+      "foreground_seed_present_but_no_foreground_response": true,
+      "confidence_all_background": true,
+      "boundary_all_zero": true,
+      "boundary_positive_pixels": 0
+    }
+  },
+  {
+    "is_background": false,
+    "keys": [
+      11
+    ],
+    "high_res_shape": [
+      1,
+      600,
+      600
+    ],
+    "high_res_dtype": "float32",
+    "high_res_all_zero": true,
+    "channels": [
+      {
+        "class_key": 11,
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "pixels_gt_030": 0,
+        "pixels_gt_007": 0,
+        "quantiles_0_25_50_75_95_99_100": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "id": "0225",
+    "current_class_positive_indices": [
+      11
+    ],
+    "keys_match_current_class_row": true,
+    "foreground_scribble_pixels": 12090,
+    "pre_crf_foreground_index_counts": {
+      "0": 360000
+    },
+    "pre_crf_background_index_counts": {
+      "0": 360000
+    },
+    "post_crf_foreground_index_counts": {
+      "0": 360000
+    },
+    "post_crf_background_index_counts": {
+      "0": 360000
+    },
+    "replayed_confidence_counts": {
+      "0": 360000
+    },
+    "pixels_different_from_saved_confidence": 0,
+    "saved_quality": {
+      "foreground_seed_pixels": 12090,
+      "background_seed_pixels": 17511,
+      "unannotated": false,
+      "foreground_seed_as_confident_background": 12090,
+      "foreground_seed_as_uncertain": 0,
+      "foreground_seed_as_foreground": 0,
+      "all_foreground_seeds_confident_background": true,
+      "foreground_seed_present_but_no_foreground_response": true,
+      "confidence_all_background": true,
+      "boundary_all_zero": true,
+      "boundary_positive_pixels": 0
+    }
+  },
+  {
+    "is_background": false,
+    "keys": [
+      15
+    ],
+    "high_res_shape": [
+      1,
+      399,
+      395
+    ],
+    "high_res_dtype": "float32",
+    "high_res_all_zero": true,
+    "channels": [
+      {
+        "class_key": 15,
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "pixels_gt_030": 0,
+        "pixels_gt_007": 0,
+        "quantiles_0_25_50_75_95_99_100": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "id": "0534",
+    "current_class_positive_indices": [
+      15
+    ],
+    "keys_match_current_class_row": true,
+    "foreground_scribble_pixels": 3115,
+    "pre_crf_foreground_index_counts": {
+      "0": 157605
+    },
+    "pre_crf_background_index_counts": {
+      "0": 157605
+    },
+    "post_crf_foreground_index_counts": {
+      "0": 157605
+    },
+    "post_crf_background_index_counts": {
+      "0": 157605
+    },
+    "replayed_confidence_counts": {
+      "0": 157605
+    },
+    "pixels_different_from_saved_confidence": 0,
+    "saved_quality": {
+      "foreground_seed_pixels": 3115,
+      "background_seed_pixels": 4720,
+      "unannotated": false,
+      "foreground_seed_as_confident_background": 3115,
+      "foreground_seed_as_uncertain": 0,
+      "foreground_seed_as_foreground": 0,
+      "all_foreground_seeds_confident_background": true,
+      "foreground_seed_present_but_no_foreground_response": true,
+      "confidence_all_background": true,
+      "boundary_all_zero": true,
+      "boundary_positive_pixels": 0
+    }
+  },
+  {
+    "is_background": true,
+    "keys": [],
+    "high_res_shape": [
+      0,
+      0,
+      0
+    ],
+    "high_res_dtype": "float32",
+    "high_res_all_zero": true,
+    "channels": [],
+    "background_payload_empty": true,
+    "id": "0467",
+    "current_class_positive_indices": [],
+    "keys_match_current_class_row": true,
+    "foreground_scribble_pixels": 0,
+    "crf_replay_skipped": "Original background flag bypasses CRF",
+    "replayed_confidence_counts": {
+      "0": 480000
+    },
+    "pixels_different_from_saved_confidence": 0,
+    "saved_quality": {
+      "foreground_seed_pixels": 0,
+      "background_seed_pixels": 0,
+      "unannotated": true,
+      "foreground_seed_as_confident_background": 0,
+      "foreground_seed_as_uncertain": 0,
+      "foreground_seed_as_foreground": 0,
+      "all_foreground_seeds_confident_background": false,
+      "foreground_seed_present_but_no_foreground_response": false,
+      "confidence_all_background": true,
+      "boundary_all_zero": true,
+      "boundary_positive_pixels": 0
+    }
+  }
+]

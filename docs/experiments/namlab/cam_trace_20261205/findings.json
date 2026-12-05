@@ -1,0 +1,31 @@
+{
+  "images": 1400,
+  "confidence_all_background_images": 987,
+  "boundary_all_zero_images": 1171,
+  "foreground_annotated_images": 1347,
+  "all_fg_seeds_confident_background_images_count": 1310,
+  "fg_scribble_with_zero_class_label_images": [
+    "0881"
+  ],
+  "unannotated_images": [
+    "0467",
+    "0736"
+  ],
+  "confidence_pixel_counts": {
+    "0": 377788992,
+    "255": 834281,
+    "1": 117748
+  },
+  "boundary_pixel_counts": {
+    "0": 377743040,
+    "50": 93829,
+    "150": 8701,
+    "200": 895451
+  },
+  "six_sample_class_rows_match": true,
+  "six_sample_confidence_replay_difference_pixels": 0,
+  "historical_training_input_binding_proven": false,
+  "runtime_commit_independently_verified": false,
+  "cam_generation_cause_for_zero_samples_resolved": false,
+  "new_training_started": false
+}
