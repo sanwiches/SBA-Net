@@ -19,5 +19,12 @@
     "sha256": "0b1b1c08b016982dabaacc6c1809e3a164129584d51395df89fe94bbde4e20a9",
     "epoch": 60,
     "optimizer_updates": 21000
+  },
+  {
+    "path": "/home/data2/XintongHu/SBA-Net-NAMLab/runs/train_pair_20261205T035828Z_8b758a0c/B1/checkpoints/80-ckpt.pth",
+    "bytes": 259016940,
+    "sha256": "c7e8c6f836634e542e6b9f97736834d398a193180f5af365929ab893df40070d",
+    "epoch": 80,
+    "optimizer_updates": 28000
   }
 ]
