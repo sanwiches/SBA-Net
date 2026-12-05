@@ -4,7 +4,7 @@
 本分支从 NAMLab 已验证实现 `67c0ccf` 派生；继承的 `core/`、`config/`、`model/`、`namlab/` 无内容改动。
 
 **当前状态：B1/R1真实batch4零更新验收均通过；真实MiT源码已按回传包逐文件核验并归档。未启动正式训练，没有D1新评价指标。**
-详见 [真实验收记录](docs/d1/REAL_BATCH_VERIFIED.md)。服务器执行归档同步并保持Git工作区干净后，才能进入另行授权的正式训练。
+详见 [真实验收记录](docs/d1/REAL_BATCH_VERIFIED.md)。服务器归档已确认成功且工作区干净；另行决定启动长训练时使用 [后台配对启动器](docs/d1/PAIRED_TRAINING.md)。
 
 - [审计与最小改动方案](docs/d1/AUDIT.md)
 - [服务器准备、检查、训练与评价命令](docs/d1/SERVER.md)
