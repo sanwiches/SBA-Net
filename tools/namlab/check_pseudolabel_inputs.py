@@ -15,6 +15,7 @@ import uuid
 import numpy as np
 from audit_server import git, sha256
 from region_checks import require, scalar_labels, hierarchy_cells, normalize_regions, region_statistics, nesting_statistics
+from cam_diagnostics import foreground_quality
 
 ROOT = Path(__file__).resolve().parents[2]
 BASELINE = "ef0a10717683a2781c04c575b3ef1fd894b10829"
@@ -221,7 +222,8 @@ def execute(args):
                    "conf_counts": {str(v): int((conf == v).sum()) for v in (0, 1, 255)},
                    "boundary_counts": {str(v): int((boundary == v).sum()) for v in (0, 50, 100, 150, 200)},
                    "conf_disagrees_with_fg_seed_pixels": int(((scribble == 1) & (conf == 0)).sum()),
-                   "conf_disagrees_with_bg_seed_pixels": int(((scribble == 2) & (conf == 1)).sum())}
+                   "conf_disagrees_with_bg_seed_pixels": int(((scribble == 2) & (conf == 1)).sum()),
+                   "semantic_quality": foreground_quality(scribble, conf, boundary)}
             records.append(row)
             chosen = sorted(set([0, (len(cells) - 1) // 2, len(cells) - 1]))
             visuals.append(make_panel(cv2, out, sid, decoded["image"], scribble, conf, boundary, cells, chosen))
@@ -237,6 +239,9 @@ def execute(args):
                    "manifest_sha256": manifest_hash, "mean_std_sha256": mean_hash,
                    "mean": mean.tolist(), "std": std.tolist(), "original_git_and_sources_unchanged": True,
                    "training_started": False, "labels_written": False, "cam_values_modified": False,
+                   "structural_validation": "passed",
+                   "semantic_quality_gate": ("requires_cam_origin_audit" if any(r["semantic_quality"]["foreground_seed_present_but_no_foreground_response"] for r in records) else "pending_visual_review"),
+                   "foreground_seed_all_confident_background_ids": [r["id"] for r in records if r["semantic_quality"]["all_foreground_seeds_confident_background"]],
                    "raw_cam_arrays_deserialized": False, "fusion_rule_selected": False,
                    "elapsed_seconds": time.monotonic() - started}
         write_json(out / "per_image.json", records)
@@ -245,7 +250,8 @@ def execute(args):
         write_json(out / "original_state.json", {"before": before, "after": after})
         status.update(state="completed", sample_images_checked=len(records))
         print(json.dumps(summary, indent=2), flush=True)
-        print("NAMLAB_INPUT_SAMPLE_CHECK: PASS", flush=True)
+        print("NAMLAB_INPUT_SAMPLE_CHECK: PASS (structure only)", flush=True)
+        print("SEMANTIC_QUALITY_GATE:", summary["semantic_quality_gate"], flush=True)
         print("RETURN:", out / "summary.json", out / "visuals/index.json", out / "visuals", flush=True)
     except Exception as exc:
         status.update(state="failed", error=type(exc).__name__ + ": " + str(exc), completed_images=len(records))

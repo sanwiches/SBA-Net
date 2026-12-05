@@ -1,0 +1,7 @@
+id,height,width,foreground_scribble_pixels,background_scribble_pixels,confidence_fg_pixels,confidence_uncertain_pixels,boundary_positive_pixels,foreground_seed_as_bg,conflict_regions_cell_15,seedless_regions_cell_15,conflict_regions_cell_30,seedless_regions_cell_30,conflict_regions_cell_45,seedless_regions_cell_45,conflict_regions_cell_60,seedless_regions_cell_60
+1337,378,373,345,1945,0,0,0,345,1,1,1,11,1,25,0,34
+0032,256,256,538,950,0,0,0,538,2,5,1,13,1,25,1,36
+0978,317,320,332,2706,0,0,0,332,0,5,0,14,0,25,0,38
+0225,600,600,12090,17511,0,0,0,12090,0,4,0,13,0,18,0,24
+0534,399,395,3115,4720,0,0,0,3115,0,4,0,10,0,20,0,28
+0467,600,800,0,0,0,0,0,0,0,15,0,30,0,45,0,60

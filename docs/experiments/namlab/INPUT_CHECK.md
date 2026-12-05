@@ -48,3 +48,7 @@ PASS 后返回 summary.json、visuals/index.json 和 6 张图；失败返回终�
 导出器只依赖 Python 标准库，读取 summary/status/selection/per_image/resolved_inputs/original_state 和 visuals/index，逐张校验图片 SHA256。仅把这些元数据、索引中的 PNG 和新的 review_manifest.json 写入 ignored results/ 下全新 ZIP，打印 ZIP 路径与 SHA256；不复制数据集、权重、MAT 或批量 CAM，不改变旧 run。已有 ZIP、失败状态、图片校验失败或越界路径会停止。
 
 上传 ZIP 后，再进行图片和冲突统计审阅。导出完成不等于视觉验收完成，也不表示已确定融合规则。
+
+## 2026-12-05 语义质量门槛
+
+实际审阅六张图后，确认五张有前景涂鸦的样本，其置信图和边界仍全部为0。原 PASS 仅为结构/编码/层级通过，不是伪标签语义质量通过。新版检查器在 summary 中独立给出 structural_validation 和 semantic_quality_gate；255不计为确定背景，无涂鸦不当作背景真值。当前先按 CAM_ORIGIN_AUDIT.md 做只读溯源，不重跑已有六图检查，不改变其旧记录。

@@ -1,0 +1,68 @@
+[
+  {
+    "id": "1337",
+    "path": "visuals/1337.png",
+    "sha256": "0c78501d95e7b51df7c0a10450687e0e36a82783fd693d29865615c2ff356d25",
+    "cell_indices_one_based": [
+      1,
+      30,
+      60
+    ],
+    "meaning": "Display-only cells; contours are appearance regions, not semantic edges; no GT"
+  },
+  {
+    "id": "0032",
+    "path": "visuals/0032.png",
+    "sha256": "fc494a38419de305055465e174770f2beb9eb95da41e476f6f343be9df56532a",
+    "cell_indices_one_based": [
+      1,
+      30,
+      60
+    ],
+    "meaning": "Display-only cells; contours are appearance regions, not semantic edges; no GT"
+  },
+  {
+    "id": "0978",
+    "path": "visuals/0978.png",
+    "sha256": "f9a014146bde35da1d8a2a9fdb88992803e1595d5f89703bb209e166e563621e",
+    "cell_indices_one_based": [
+      1,
+      30,
+      60
+    ],
+    "meaning": "Display-only cells; contours are appearance regions, not semantic edges; no GT"
+  },
+  {
+    "id": "0225",
+    "path": "visuals/0225.png",
+    "sha256": "0d38f5fc7f9b806409e3cd2599f6ca17b769a5c42829c1a9926cd029a2435862",
+    "cell_indices_one_based": [
+      1,
+      30,
+      60
+    ],
+    "meaning": "Display-only cells; contours are appearance regions, not semantic edges; no GT"
+  },
+  {
+    "id": "0534",
+    "path": "visuals/0534.png",
+    "sha256": "238a2a51499ba5afe03cb5d1ff642083c8e9734569bd182b9391f515026b36c3",
+    "cell_indices_one_based": [
+      1,
+      30,
+      60
+    ],
+    "meaning": "Display-only cells; contours are appearance regions, not semantic edges; no GT"
+  },
+  {
+    "id": "0467",
+    "path": "visuals/0467.png",
+    "sha256": "c7a763b38cd7a8adcb42a30c151b0b7b6f65def3959d33ac84b6d6466d623128",
+    "cell_indices_one_based": [
+      1,
+      30,
+      60
+    ],
+    "meaning": "Display-only cells; contours are appearance regions, not semantic edges; no GT"
+  }
+]

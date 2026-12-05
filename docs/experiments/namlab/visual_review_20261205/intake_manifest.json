@@ -1,0 +1,84 @@
+{
+  "review_date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "archive": {
+    "path": "D:\\myfile\\learning\\大三上\\课题组\\12.3\\SBANet\\B2\\results.rar",
+    "bytes": 4147958,
+    "sha256": "4c86941cbc7a1404f8d3f0a076d6f365b66e0693ef57910c71cbb159b1cf5eb6"
+  },
+  "all_extracted_files_match_RAR": true,
+  "files": [
+    {
+      "path": "results/namlab_input_check_20261204T123419Z_317fd140/original_state.json",
+      "bytes": 7500,
+      "sha256": "a70f743eba6c585239e5998ae6261e5262ec4807253b1f6f6898d38859e8c3a4"
+    },
+    {
+      "path": "results/namlab_input_check_20261204T123419Z_317fd140/per_image.json",
+      "bytes": 281135,
+      "sha256": "2fb0539ad3275ce8e1f90c30bfc05f93d062628096254e6cf3d5e21388ff6436"
+    },
+    {
+      "path": "results/namlab_input_check_20261204T123419Z_317fd140/resolved_inputs.json",
+      "bytes": 505608,
+      "sha256": "34928cfe610aa513b18678f6014c05f3b4e63ed9fb15caddfdb1e198cc5716c5"
+    },
+    {
+      "path": "results/namlab_input_check_20261204T123419Z_317fd140/selection.json",
+      "bytes": 165,
+      "sha256": "7664b3e75f39c61e1717a41631da78b790c72eda83ee75a8de52af7924c529b5"
+    },
+    {
+      "path": "results/namlab_input_check_20261204T123419Z_317fd140/status.json",
+      "bytes": 172,
+      "sha256": "e51d83f1a90280ed25b5956b6445ba994654a404e2c351dd73499315f2a4eeff"
+    },
+    {
+      "path": "results/namlab_input_check_20261204T123419Z_317fd140/summary.json",
+      "bytes": 947,
+      "sha256": "5ccedc366c09f3ac27ce4408a2a338bc1c0f0685837015513efda123bacf1fec"
+    },
+    {
+      "path": "results/namlab_input_check_20261204T123419Z_317fd140/visuals/0032.png",
+      "bytes": 941273,
+      "sha256": "fc494a38419de305055465e174770f2beb9eb95da41e476f6f343be9df56532a"
+    },
+    {
+      "path": "results/namlab_input_check_20261204T123419Z_317fd140/visuals/0225.png",
+      "bytes": 744798,
+      "sha256": "0d38f5fc7f9b806409e3cd2599f6ca17b769a5c42829c1a9926cd029a2435862"
+    },
+    {
+      "path": "results/namlab_input_check_20261204T123419Z_317fd140/visuals/0467.png",
+      "bytes": 724170,
+      "sha256": "c7a763b38cd7a8adcb42a30c151b0b7b6f65def3959d33ac84b6d6466d623128"
+    },
+    {
+      "path": "results/namlab_input_check_20261204T123419Z_317fd140/visuals/0534.png",
+      "bytes": 831205,
+      "sha256": "238a2a51499ba5afe03cb5d1ff642083c8e9734569bd182b9391f515026b36c3"
+    },
+    {
+      "path": "results/namlab_input_check_20261204T123419Z_317fd140/visuals/0978.png",
+      "bytes": 552789,
+      "sha256": "f9a014146bde35da1d8a2a9fdb88992803e1595d5f89703bb209e166e563621e"
+    },
+    {
+      "path": "results/namlab_input_check_20261204T123419Z_317fd140/visuals/1337.png",
+      "bytes": 825476,
+      "sha256": "0c78501d95e7b51df7c0a10450687e0e36a82783fd693d29865615c2ff356d25"
+    },
+    {
+      "path": "results/namlab_input_check_20261204T123419Z_317fd140/visuals/index.json",
+      "bytes": 1827,
+      "sha256": "3ec0d1e95b8f3043cc32d145b943862b8daf330ac9b2221e103a2936e2818a9d"
+    },
+    {
+      "path": "results/server_preflight_20261204.json",
+      "bytes": 46472,
+      "sha256": "2a2287027d4d40bef7d9a72b1e358fa98ebfad4b7670dfee83bfeb44ab0a9dae"
+    }
+  ],
+  "terminal_attachment_sha256": "03591469195d4bb842be7066c3f2b4a92c91ccdc10b494a74d3b6545098523c9",
+  "source_run_code_commit": "fa8d93e36f1eef02ffd83ccf2225c21c5c10e40e"
+}

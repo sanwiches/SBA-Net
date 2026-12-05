@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "all_1400_ID_sets_verified_six_native_samples_passed_visual_review_pending",
+  "status": "six_sample_geometry_passed_semantic_quality_requires_cam_origin_trace",
   "baseline_directory": "/home/data2/XintongHu/SBA-Net",
   "baseline_commit": "ef0a10717683a2781c04c575b3ef1fd894b10829",
   "baseline_source_sha256": {
@@ -73,5 +73,6 @@
   "training_started": false,
   "native_samples_checked": 6,
   "remaining_native_samples_unchecked": 1394,
-  "visual_review_completed": false
+  "visual_review_completed": true,
+  "semantic_quality_accepted": false
 }
