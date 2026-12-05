@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "patch_id": "80e5c6601551a63c8b9418822151f72c688c87c7434c8e13924c959957e41cf5",
+  "base_commit": "64c5d11fbd00ecd03dbd698672c60932fbe141ee",
+  "accepted_batch_report_sha256": "d2789fcb9c03ef856d4ea15f2f4632ff92d076d09d3d5e975cc1553aaba74938",
+  "stage": "formal_training_after_reviewed_B4_check"
+}

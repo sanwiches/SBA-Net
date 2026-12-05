@@ -1,0 +1,25 @@
+{
+  "numerical_tests": 5,
+  "guard_tests": 6,
+  "device": "cpu",
+  "torch_version": "2.8.0+cu129",
+  "real_server_accepted_batch": {
+    "batch_size": 4,
+    "torch": "2.1.2+cu118",
+    "state": "passed",
+    "source_commit": "64c5d11fbd00ecd03dbd698672c60932fbe141ee"
+  },
+  "new_training_loop_server_state": "not_run_until_user_executes_package",
+  "verified": [
+    "real_Adam_update_counter",
+    "duplicate_ID_failure_before_extra_update",
+    "nonfinite_loss_no_update",
+    "checkpoint_before_scheduler_epoch20_to80",
+    "initial_fingerprint_and_protocol_guards",
+    "no_duplicate_start",
+    "no_start_on_busy_GPU",
+    "dead_worker_not_reported_as_training",
+    "publication_scope_and_no_force_push",
+    "tested_core_files_unchanged_by_patch"
+  ]
+}

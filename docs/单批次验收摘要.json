@@ -1,0 +1,14 @@
+{
+  "state": "server_B4_forward_backward_passed",
+  "accepted_source_commit": "64c5d11fbd00ecd03dbd698672c60932fbe141ee",
+  "checked_at": "2026-12-05T21:55:23.915097+08:00",
+  "physical_gpu_at_check": 5,
+  "peak_gpu_allocated_mib": 22007.21142578125,
+  "baseline_loss": 4.276196479797363,
+  "auxiliary_weighted": 0.3241587281227112,
+  "total_loss": 4.60035514831543,
+  "optimizer_updates": 0,
+  "initialization_fresh_hash": "b6ee7d6cd2ab5375fb9d30b4d0fede1ff4f231c5eb6aeab8b9dea8da742d508b",
+  "formal_training_before_this_package": false,
+  "github_before_this_package": false
+}

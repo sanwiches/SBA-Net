@@ -1,0 +1,37 @@
+Swin-S2 NAMLab：正式80轮训练启动包
+
+已确认：独立环境、Git分支、真实B4前向/反向、零区域权重原损失和梯度对照均通过；优化器更新为0次。原项目未变。
+
+将 S2_train_20261205.pyz 上传至 /home/data2/XintongHu/，无需解压。
+下面命令将同步源码并正式启动训练：
+
+cd /home/data2/XintongHu
+./SBA-Net-Swin-S1/envs/swin_tiny_s1/bin/python -I -S -B ./S2_train_20261205.pyz
+
+运行逻辑
+- 只在 /home/data2/XintongHu/SBA-Net-Swin-S2-NAMLab 内加入训练入口和协议，已通过的模型、数据处理与损失源码保持指纹不变。
+- 从新模型和新Adam开始；模型与参数初始指纹必须匹配已接受B4检查的初始指纹，不能使用S1第80轮或一次性检查进程的状态。
+- 固定80轮，1400训练图像，batch4，每轮350步，共28000次Adam更新。区域权重0.10/0.15/0.25，原损失权重1。
+- 保留S1全局Torch洗牌和原NumPy翻转策略；不使用检查时专门覆盖正边界的样本排序。历史S1未记录批序和完整初始哈希，不宣称已证明历史轨迹逐字节一致。
+- epoch20至80每轮保存检查点，先保存再按gamma0.9调整学习率。需要至少40GiB空闲磁盘；不删除任何旧权重腾空间。
+- 先检查personal与精确源代码分支exp/swin-s2-namlab-20261205，再同步源码、配置、依赖和验收说明。只允许非强制推送；网络失败会记录待重试，但不改用其他仓库。
+- 训练启动前重新查询GPU2—5，需两次查询均空闲、无计算进程、至少23000MiB空闲。worker初始化CUDA前再核实。GPU1禁止，不停止其他任务。没有合适GPU时退出并保存准备结果。
+- 训练在后台执行，终端关闭后可继续；已有本S2训练时不会重复启动。程序等待至首次真实更新或最多45秒后生成启动回执。
+- epoch20/40/60/80及完成状态的摘要同步至独立results/swin-s2-namlab-<run>分支，不切换正在训练的源码分支。数据、环境、NPZ、区域矩阵、预测图和大权重均不上传。
+- 本包不自动评价，不读取稠密GT训练，不生成测试MAE等指标。正式600张评价与评价JSON在训练完成后单独处理。
+
+结束后终端会打印 S2_TRAIN_RESULT_ZIP=...，请把该ZIP发回本聊天，以核实真实训练是否已启动及GitHub同步状态。它不是模型权重包。
+
+查询后续进度（不重新启动）
+cd /home/data2/XintongHu
+./SBA-Net-Swin-S1/envs/swin_tiny_s1/bin/python -I -S -B ./S2_train_20261205.pyz --status
+
+如果只是准备源码，明确不启动训练，可在首次命令加 --prepare-only；如明确暂不同步GitHub，可加 --no-github。默认命令执行已授权的源码同步和正式训练启动。
+
+无空闲GPU后可原命令重试，不会重装环境；如果上一次训练已有更新但异常结束，默认会停止并要求先审查已有结果，不自动从零重跑或续训。当前不提供resume入口。
+
+手动重试同步（在独立S2目录内）
+./envs/swin_s2_namlab/bin/python -I -S -B control_s2_training.py source-sync
+./envs/swin_s2_namlab/bin/python -I -S -B control_s2_training.py results-sync
+
+本地验证为CPU小模型与保护逻辑测试，不能代替服务器上的真实训练启动回执。

@@ -40,5 +40,5 @@
   "grad_scaler": true,
   "checkpoint_selection": "fixed_epoch_80",
   "initialization": "same_ImageNet_backbone_and_VGG_stem_as_S1_fresh_decoder_seed10_not_S1_epoch80",
-  "formal_training_entry_included": false
+  "formal_training_entry_included": true
 }

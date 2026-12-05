@@ -17,3 +17,5 @@ __pycache__/
 *.zip
 *.pyz
 provenance/install_owner.json
+
+*.jsonl
