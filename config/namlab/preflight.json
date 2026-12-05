@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "stage": "candidate_preview_implementation_ready_runtime_pending",
+  "stage": "candidate_preview_reviewed_cam_spatial_provenance_required",
   "baseline_commit": "ef0a10717683a2781c04c575b3ef1fd894b10829",
   "experiment_branch": "experiment/namlab-pseudolabel-20261204",
   "server": {
@@ -20,7 +20,7 @@
     "source_byte_identity_verified": true,
     "evidence_record": "docs/experiments/namlab/server_checks/20261204-checkout-report.json",
     "checkout_verified_by_user_report": true,
-    "sibling_commit_reported": "fa8d93e36f1eef02ffd83ccf2225c21c5c10e40e",
+    "sibling_commit_reported": "a9bcb7cad7a6a836f861a9bef502c0227e50ec29",
     "runtime_source_matches": 14,
     "historical_artifacts_sha256_match": true
   },
@@ -61,7 +61,7 @@
       "per_image_statistics_reviewed": true
     },
     "visual_review_passed": false,
-    "semantic_quality_gate": "requires_candidate_preview_and_input_conflict_review",
+    "semantic_quality_gate": "requires_cam_spatial_provenance_and_annotation_conflict_audit",
     "visual_review_record": "docs/experiments/namlab/visual_review_20261205/quality_summary.json",
     "cam_origin_trace_received": true,
     "cam_origin_trace_record": "docs/experiments/namlab/cam_trace_20261205/REPORT.md",
@@ -70,10 +70,14 @@
       "design": "docs/experiments/namlab/CANDIDATE_DESIGN.md",
       "region_selection": "last_native_cell_verified_finest",
       "production_accepted": false,
-      "server_preview_run_completed": false,
+      "server_preview_run_completed": true,
       "additional_case_review_required": [
         "0881"
-      ]
+      ],
+      "visual_review_completed": true,
+      "implementation_contract_passed": true,
+      "review_record": "docs/experiments/namlab/candidate_review_20261205/REPORT.md",
+      "decision": "hold_training_for_upstream_CAM_spatial_provenance"
     }
   },
   "frozen_baseline_preprocessing": {

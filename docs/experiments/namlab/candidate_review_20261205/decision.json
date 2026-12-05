@@ -1,0 +1,17 @@
+{
+  "preview_runtime_accepted": true,
+  "all_24_cpu_boundary_comparisons_passed": true,
+  "original_state_and_six_inputs_unchanged": true,
+  "all_16420_fg_scribbles_preserved_by_C2_N1": true,
+  "region_created_new_hard_labels_outside_scribbles": false,
+  "N1_changed_confidence_pixels_vs_C2": 129066,
+  "C2_unannotated_fg": 2058,
+  "N1_unannotated_fg": 1154,
+  "C2_boundary_150": 4596,
+  "N1_boundary_150": 154,
+  "production_fusion_accepted": false,
+  "training_started": false,
+  "next_stage": "cam_spatial_and_checkpoint_provenance",
+  "new_sod_performance_metrics": null,
+  "decision_note": "Less pseudo-boundary is not automatically better or worse; target response remains unproven."
+}

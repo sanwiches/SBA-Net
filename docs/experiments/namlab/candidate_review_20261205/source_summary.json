@@ -1,0 +1,110 @@
+{
+  "preview_only": true,
+  "training_started": false,
+  "cam_values_modified": false,
+  "individual_supervision_files_written": false,
+  "dense_gt_used": false,
+  "production_acceptance": false,
+  "state": "completed",
+  "sample_ids": [
+    "1337",
+    "0032",
+    "0978",
+    "0225",
+    "0534",
+    "0467"
+  ],
+  "variants": {
+    "C0_frozen": {
+      "foreground_seed_as_background": 16420,
+      "foreground_seed_as_uncertain": 0,
+      "background_seed_as_foreground": 0,
+      "foreground_seed_as_foreground": 0,
+      "unannotated_foreground_pixels": 0,
+      "unannotated_background_pixels": 1261323,
+      "confidence_counts": {
+        "0": 1305575,
+        "1": 0,
+        "255": 0
+      },
+      "boundary_counts": {
+        "0": 1305575,
+        "50": 0,
+        "100": 0,
+        "150": 0,
+        "200": 0
+      }
+    },
+    "C1_no_crf": {
+      "foreground_seed_as_background": 16420,
+      "foreground_seed_as_uncertain": 0,
+      "background_seed_as_foreground": 0,
+      "foreground_seed_as_foreground": 0,
+      "unannotated_foreground_pixels": 2058,
+      "unannotated_background_pixels": 1257634,
+      "confidence_counts": {
+        "0": 1301886,
+        "1": 2058,
+        "255": 1631
+      },
+      "boundary_counts": {
+        "0": 1301587,
+        "50": 1613,
+        "100": 0,
+        "150": 151,
+        "200": 2224
+      }
+    },
+    "C2_point_seeds": {
+      "foreground_seed_as_background": 0,
+      "foreground_seed_as_uncertain": 0,
+      "background_seed_as_foreground": 0,
+      "foreground_seed_as_foreground": 16420,
+      "unannotated_foreground_pixels": 2058,
+      "unannotated_background_pixels": 1257634,
+      "confidence_counts": {
+        "0": 1285466,
+        "1": 18478,
+        "255": 1631
+      },
+      "boundary_counts": {
+        "0": 1282959,
+        "50": 11215,
+        "100": 0,
+        "150": 4596,
+        "200": 6805
+      }
+    },
+    "N1_region_ignore": {
+      "foreground_seed_as_background": 0,
+      "foreground_seed_as_uncertain": 0,
+      "background_seed_as_foreground": 0,
+      "foreground_seed_as_foreground": 16420,
+      "unannotated_foreground_pixels": 1154,
+      "unannotated_background_pixels": 1129472,
+      "confidence_counts": {
+        "0": 1157304,
+        "1": 17574,
+        "255": 130697
+      },
+      "boundary_counts": {
+        "0": 1152994,
+        "50": 10355,
+        "100": 0,
+        "150": 154,
+        "200": 142072
+      }
+    }
+  },
+  "original_git_and_sources_unchanged": true,
+  "preview_inputs_sha256_unchanged": true,
+  "all_numpy_vs_frozen_torch_cpu_boundary_comparisons_passed": true,
+  "numpy_vs_cuda_bit_equivalence_verified": false,
+  "all_1400_mat_contents_validated": false,
+  "historical_training_input_binding_proven": false,
+  "additional_case_review_required": [
+    "0881"
+  ],
+  "region_level_choice": "last cell on these six locked hierarchies; provisional, not tuned",
+  "acceptance": "pending visual review; seed agreement is not a dense segmentation metric"
+}

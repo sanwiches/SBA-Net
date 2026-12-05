@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "archive": {
+    "path": "D:\\myfile\\learning\\大三上\\课题组\\12.3\\SBANet\\B2\\preview_review.zip",
+    "bytes": 7115002,
+    "sha256": "5137ec640cbe2ab4d00c0947f2f0e584f155498ead69520e1498e847a33e3067"
+  },
+  "direct_server_connection": false,
+  "runtime_code_commit": "a9bcb7cad7a6a836f861a9bef502c0227e50ec29",
+  "all_14_members_verified": true,
+  "all_six_visuals_inspected": true,
+  "source_extracted_directory": "D:\\myfile\\learning\\大三上\\课题组\\12.3\\SBANet\\B2\\preview_review_verified_5137ec640cbe",
+  "files": [
+    {
+      "path": "export_manifest.json",
+      "bytes": 2093,
+      "sha256": "d03a2b04c9a148ceabb1ae20ad394b3e268b67e544eaaf6b35d7dc80437fb431"
+    },
+    {
+      "path": "original_state.json",
+      "bytes": 7500,
+      "sha256": "a70f743eba6c585239e5998ae6261e5262ec4807253b1f6f6898d38859e8c3a4"
+    },
+    {
+      "path": "per_image.json",
+      "bytes": 29152,
+      "sha256": "ea8605ddb15716b46b288f3e9b529ae8d9077ab1b2955c48cee44b70082b9c4e"
+    },
+    {
+      "path": "resolved_preview.json",
+      "bytes": 2481,
+      "sha256": "2cd9690cc819d2eb914c12485331b2f2a0331293bfcb0644040df9aa16433208"
+    },
+    {
+      "path": "started.json",
+      "bytes": 219,
+      "sha256": "04bb716ff1198613a4727d9d9eb1c941dddaa1c930ccabc8782a1051ddff5867"
+    },
+    {
+      "path": "status.json",
+      "bytes": 221,
+      "sha256": "19705dda0356a569bc9807a43cba94be7b1419c765f4ed6309a73c301e0d5093"
+    },
+    {
+      "path": "summary.json",
+      "bytes": 2982,
+      "sha256": "4f3c4616cd5f5849ba33aae85859f2e3b85262f2490eec9f83e98a83497a9183"
+    },
+    {
+      "path": "visuals/0032.png",
+      "bytes": 1674601,
+      "sha256": "cde5fe8e1d82f57fa6b764790247dfea250cf3a4e89b24ddc139ef04268f4387"
+    },
+    {
+      "path": "visuals/0225.png",
+      "bytes": 1295849,
+      "sha256": "74a83b079a2038fc01db8fa09fa5aee47323a4f30125161b564d82c37eff29bd"
+    },
+    {
+      "path": "visuals/0467.png",
+      "bytes": 1237511,
+      "sha256": "3fe87691fc40d84d7d896eafe4ebba68a313e760026d6ee1241405b997461859"
+    },
+    {
+      "path": "visuals/0534.png",
+      "bytes": 1444701,
+      "sha256": "e29e1898777e88a58ffbb7f4234bd2e0b48e1ba59ac10ea2c023186c589e3435"
+    },
+    {
+      "path": "visuals/0978.png",
+      "bytes": 976430,
+      "sha256": "b9d1cb959e92c375f395e439441e5731c92c5651e09e85947dd08010cd88dc37"
+    },
+    {
+      "path": "visuals/1337.png",
+      "bytes": 1426777,
+      "sha256": "22884fc3c4555cb516dda1cf3b8acdcb5296d12fd646244f00fa4c88f107a91d"
+    },
+    {
+      "path": "visuals_index.json",
+      "bytes": 1773,
+      "sha256": "3ec72549a5074024006887db516fb2844279f934dbdfa59be706d5a59d1e9f27"
+    }
+  ],
+  "selected_original_visuals_in_git": [
+    "visuals/0032.png",
+    "visuals/0225.png"
+  ],
+  "raw_CAM_or_checkpoint_added": false
+}

@@ -1,0 +1,104 @@
+[
+  {
+    "id": "1337",
+    "path": "visuals/1337.png",
+    "sha256": "22884fc3c4555cb516dda1cf3b8acdcb5296d12fd646244f00fa4c88f107a91d",
+    "native_hw": [
+      378,
+      373
+    ],
+    "display_only_hw": [
+      256,
+      256
+    ],
+    "raw_cam_display_range": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "0032",
+    "path": "visuals/0032.png",
+    "sha256": "cde5fe8e1d82f57fa6b764790247dfea250cf3a4e89b24ddc139ef04268f4387",
+    "native_hw": [
+      256,
+      256
+    ],
+    "display_only_hw": [
+      256,
+      256
+    ],
+    "raw_cam_display_range": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "0978",
+    "path": "visuals/0978.png",
+    "sha256": "b9d1cb959e92c375f395e439441e5731c92c5651e09e85947dd08010cd88dc37",
+    "native_hw": [
+      317,
+      320
+    ],
+    "display_only_hw": [
+      256,
+      256
+    ],
+    "raw_cam_display_range": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "0225",
+    "path": "visuals/0225.png",
+    "sha256": "74a83b079a2038fc01db8fa09fa5aee47323a4f30125161b564d82c37eff29bd",
+    "native_hw": [
+      600,
+      600
+    ],
+    "display_only_hw": [
+      256,
+      256
+    ],
+    "raw_cam_display_range": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "0534",
+    "path": "visuals/0534.png",
+    "sha256": "e29e1898777e88a58ffbb7f4234bd2e0b48e1ba59ac10ea2c023186c589e3435",
+    "native_hw": [
+      399,
+      395
+    ],
+    "display_only_hw": [
+      256,
+      256
+    ],
+    "raw_cam_display_range": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "0467",
+    "path": "visuals/0467.png",
+    "sha256": "3fe87691fc40d84d7d896eafe4ebba68a313e760026d6ee1241405b997461859",
+    "native_hw": [
+      600,
+      800
+    ],
+    "display_only_hw": [
+      256,
+      256
+    ],
+    "raw_cam_display_range": [
+      0,
+      1
+    ]
+  }
+]

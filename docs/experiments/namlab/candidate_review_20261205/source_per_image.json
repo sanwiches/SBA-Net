@@ -1,0 +1,1001 @@
+[
+  {
+    "id": "1337",
+    "native_hw": [
+      378,
+      373
+    ],
+    "input_sha256": {
+      "image": "3064f1af3e24d4eb374879b6fb4e5dc07ff1f324d000a037adafca238df528c0",
+      "scribble": "56ffdc5f55bd2a585e68d120add414ab4763e148a12676c62906946e0822cc4d",
+      "confidence": "7b34ed13dd8c664f5bb447a0a2db77d1ffca9a27897595406bf594e9494c68ca",
+      "boundary": "7b34ed13dd8c664f5bb447a0a2db77d1ffca9a27897595406bf594e9494c68ca",
+      "cam": "f54b2e6e3d9ced510d86ae029f64df625f441afec978b95f5205c779f4ce6478",
+      "regions": "580cef88b88de7d022d26b8b36699e11121a5423eee3d3ec3a2705ad04e2784c"
+    },
+    "current_class_positive_indices": [
+      0
+    ],
+    "original_cam": {
+      "is_background": false,
+      "keys": [
+        0
+      ],
+      "high_res_shape": [
+        1,
+        378,
+        373
+      ],
+      "high_res_dtype": "float32",
+      "high_res_all_zero": false,
+      "channels": [
+        {
+          "class_key": 0,
+          "min": 0.0,
+          "max": 0.9999937415122986,
+          "mean": 0.0036761360242962837,
+          "pixels_gt_030": 704,
+          "pixels_gt_007": 1219,
+          "quantiles_0_25_50_75_95_99_100": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.015120874159038067,
+            0.9999937415122986
+          ]
+        }
+      ]
+    },
+    "foreground_scribble_pixels": 345,
+    "background_scribble_pixels": 1945,
+    "raw_gt030_at_foreground_scribble_pixels": 0,
+    "raw_gt007_at_foreground_scribble_pixels": 0,
+    "raw_gt030_at_background_scribble_pixels": 0,
+    "selected_cell_index_one_based": 60,
+    "selected_actual_region_count": 60,
+    "all_adjacent_nesting_passed": true,
+    "region_candidate": {
+      "regions": 60,
+      "foreground_only_regions": 4,
+      "background_only_regions": 22,
+      "conflict_regions": 0,
+      "seedless_regions": 34,
+      "background_to_ignore_pixels": 1457,
+      "foreground_to_ignore_pixels": 350,
+      "conflict_region_unannotated_pixels": 0,
+      "changed_pixels_vs_point_control": 1807,
+      "new_confident_pixels_outside_scribbles": 0
+    },
+    "variants": {
+      "C0_frozen": {
+        "confidence_counts": {
+          "0": 140994,
+          "1": 0,
+          "255": 0
+        },
+        "boundary_counts": {
+          "0": 140994,
+          "50": 0,
+          "100": 0,
+          "150": 0,
+          "200": 0
+        },
+        "foreground_seed_as_background": 345,
+        "foreground_seed_as_uncertain": 0,
+        "foreground_seed_as_foreground": 0,
+        "background_seed_as_foreground": 0,
+        "unannotated_foreground_pixels": 0,
+        "unannotated_background_pixels": 138704,
+        "numpy_vs_torch_cpu_boundary_difference_pixels": 0
+      },
+      "C1_no_crf": {
+        "confidence_counts": {
+          "0": 139775,
+          "1": 704,
+          "255": 515
+        },
+        "boundary_counts": {
+          "0": 139678,
+          "50": 581,
+          "100": 0,
+          "150": 47,
+          "200": 688
+        },
+        "foreground_seed_as_background": 345,
+        "foreground_seed_as_uncertain": 0,
+        "foreground_seed_as_foreground": 0,
+        "background_seed_as_foreground": 0,
+        "unannotated_foreground_pixels": 704,
+        "unannotated_background_pixels": 137485,
+        "numpy_vs_torch_cpu_boundary_difference_pixels": 0
+      },
+      "C2_point_seeds": {
+        "confidence_counts": {
+          "0": 139430,
+          "1": 1049,
+          "255": 515
+        },
+        "boundary_counts": {
+          "0": 139550,
+          "50": 581,
+          "100": 0,
+          "150": 127,
+          "200": 736
+        },
+        "foreground_seed_as_background": 0,
+        "foreground_seed_as_uncertain": 0,
+        "foreground_seed_as_foreground": 345,
+        "background_seed_as_foreground": 0,
+        "unannotated_foreground_pixels": 704,
+        "unannotated_background_pixels": 137485,
+        "numpy_vs_torch_cpu_boundary_difference_pixels": 0
+      },
+      "N1_region_ignore": {
+        "confidence_counts": {
+          "0": 137973,
+          "1": 699,
+          "255": 2322
+        },
+        "boundary_counts": {
+          "0": 137490,
+          "50": 272,
+          "100": 0,
+          "150": 94,
+          "200": 3138
+        },
+        "foreground_seed_as_background": 0,
+        "foreground_seed_as_uncertain": 0,
+        "foreground_seed_as_foreground": 345,
+        "background_seed_as_foreground": 0,
+        "unannotated_foreground_pixels": 354,
+        "unannotated_background_pixels": 136028,
+        "numpy_vs_torch_cpu_boundary_difference_pixels": 0
+      }
+    },
+    "paired_changes": {
+      "C1_no_crf_vs_C0_frozen": {
+        "confidence_pixels": 1219,
+        "boundary_pixels": 1316
+      },
+      "C2_point_seeds_vs_C1_no_crf": {
+        "confidence_pixels": 345,
+        "boundary_pixels": 128
+      },
+      "N1_region_ignore_vs_C2_point_seeds": {
+        "confidence_pixels": 1807,
+        "boundary_pixels": 2477
+      }
+    }
+  },
+  {
+    "id": "0032",
+    "native_hw": [
+      256,
+      256
+    ],
+    "input_sha256": {
+      "image": "18f27af9e6302c263424b8f2584946e1a9b5eeb47246cf1fbd32edf67d759605",
+      "scribble": "bd2ba9ab69ff523f07436f11ee774074c152ddd3cb5b4d27d17af6c534098ca4",
+      "confidence": "39962cd5bc9f4f0446341d3e6e0c6c37336ddeb2e026a17a3d06bb6cb3266daf",
+      "boundary": "39962cd5bc9f4f0446341d3e6e0c6c37336ddeb2e026a17a3d06bb6cb3266daf",
+      "cam": "0ff04e5438c2441d7ef3954ec2b3f2a1e0a9fc5dad73da9728ff686149a12851",
+      "regions": "fa265ba922d8bad788eac1f5fb9b4db8aab0692349789810d96046688095901e"
+    },
+    "current_class_positive_indices": [
+      0
+    ],
+    "original_cam": {
+      "is_background": false,
+      "keys": [
+        0
+      ],
+      "high_res_shape": [
+        1,
+        256,
+        256
+      ],
+      "high_res_dtype": "float32",
+      "high_res_all_zero": false,
+      "channels": [
+        {
+          "class_key": 0,
+          "min": 0.0,
+          "max": 0.9999985694885254,
+          "mean": 0.007227581460028887,
+          "pixels_gt_030": 650,
+          "pixels_gt_007": 1222,
+          "quantiles_0_25_50_75_95_99_100": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.29939472675323486,
+            0.9999985694885254
+          ]
+        }
+      ]
+    },
+    "foreground_scribble_pixels": 538,
+    "background_scribble_pixels": 950,
+    "raw_gt030_at_foreground_scribble_pixels": 0,
+    "raw_gt007_at_foreground_scribble_pixels": 0,
+    "raw_gt030_at_background_scribble_pixels": 0,
+    "selected_cell_index_one_based": 60,
+    "selected_actual_region_count": 60,
+    "all_adjacent_nesting_passed": true,
+    "region_candidate": {
+      "regions": 60,
+      "foreground_only_regions": 8,
+      "background_only_regions": 15,
+      "conflict_regions": 1,
+      "seedless_regions": 36,
+      "background_to_ignore_pixels": 2134,
+      "foreground_to_ignore_pixels": 21,
+      "conflict_region_unannotated_pixels": 2775,
+      "changed_pixels_vs_point_control": 4930,
+      "new_confident_pixels_outside_scribbles": 0
+    },
+    "variants": {
+      "C0_frozen": {
+        "confidence_counts": {
+          "0": 65536,
+          "1": 0,
+          "255": 0
+        },
+        "boundary_counts": {
+          "0": 65536,
+          "50": 0,
+          "100": 0,
+          "150": 0,
+          "200": 0
+        },
+        "foreground_seed_as_background": 538,
+        "foreground_seed_as_uncertain": 0,
+        "foreground_seed_as_foreground": 0,
+        "background_seed_as_foreground": 0,
+        "unannotated_foreground_pixels": 0,
+        "unannotated_background_pixels": 64048,
+        "numpy_vs_torch_cpu_boundary_difference_pixels": 0
+      },
+      "C1_no_crf": {
+        "confidence_counts": {
+          "0": 64314,
+          "1": 650,
+          "255": 572
+        },
+        "boundary_counts": {
+          "0": 64216,
+          "50": 490,
+          "100": 0,
+          "150": 42,
+          "200": 788
+        },
+        "foreground_seed_as_background": 538,
+        "foreground_seed_as_uncertain": 0,
+        "foreground_seed_as_foreground": 0,
+        "background_seed_as_foreground": 0,
+        "unannotated_foreground_pixels": 650,
+        "unannotated_background_pixels": 62826,
+        "numpy_vs_torch_cpu_boundary_difference_pixels": 0
+      },
+      "C2_point_seeds": {
+        "confidence_counts": {
+          "0": 63776,
+          "1": 1188,
+          "255": 572
+        },
+        "boundary_counts": {
+          "0": 64080,
+          "50": 490,
+          "100": 0,
+          "150": 113,
+          "200": 853
+        },
+        "foreground_seed_as_background": 0,
+        "foreground_seed_as_uncertain": 0,
+        "foreground_seed_as_foreground": 538,
+        "background_seed_as_foreground": 0,
+        "unannotated_foreground_pixels": 650,
+        "unannotated_background_pixels": 62826,
+        "numpy_vs_torch_cpu_boundary_difference_pixels": 0
+      },
+      "N1_region_ignore": {
+        "confidence_counts": {
+          "0": 58867,
+          "1": 1167,
+          "255": 5502
+        },
+        "boundary_counts": {
+          "0": 58083,
+          "50": 469,
+          "100": 0,
+          "150": 31,
+          "200": 6953
+        },
+        "foreground_seed_as_background": 0,
+        "foreground_seed_as_uncertain": 0,
+        "foreground_seed_as_foreground": 538,
+        "background_seed_as_foreground": 0,
+        "unannotated_foreground_pixels": 629,
+        "unannotated_background_pixels": 57917,
+        "numpy_vs_torch_cpu_boundary_difference_pixels": 0
+      }
+    },
+    "paired_changes": {
+      "C1_no_crf_vs_C0_frozen": {
+        "confidence_pixels": 1222,
+        "boundary_pixels": 1320
+      },
+      "C2_point_seeds_vs_C1_no_crf": {
+        "confidence_pixels": 538,
+        "boundary_pixels": 136
+      },
+      "N1_region_ignore_vs_C2_point_seeds": {
+        "confidence_pixels": 4930,
+        "boundary_pixels": 6100
+      }
+    }
+  },
+  {
+    "id": "0978",
+    "native_hw": [
+      317,
+      320
+    ],
+    "input_sha256": {
+      "image": "2bcda0a17ee9629a62fb88f3e2c17ab8e374095c00634c23d0d982216a7f6cbf",
+      "scribble": "ff299e994669f6517835bb01f6b0afd320ce31abdffc499aea45db4f993568e9",
+      "confidence": "c7a6e7fbb761f85af8ec1244e31ef90b17391f0076304364377b8b57ece79121",
+      "boundary": "c7a6e7fbb761f85af8ec1244e31ef90b17391f0076304364377b8b57ece79121",
+      "cam": "4889bccf876c48a71973c16b5f0b7e1662fb89311269a941b2b49f13e575b43f",
+      "regions": "b0a651a521b78bbb2e2d62d38dadd892ede69eab0bd70593617f934bcd5a8f6b"
+    },
+    "current_class_positive_indices": [
+      0
+    ],
+    "original_cam": {
+      "is_background": false,
+      "keys": [
+        0
+      ],
+      "high_res_shape": [
+        1,
+        317,
+        320
+      ],
+      "high_res_dtype": "float32",
+      "high_res_all_zero": false,
+      "channels": [
+        {
+          "class_key": 0,
+          "min": 0.0,
+          "max": 0.9999985694885254,
+          "mean": 0.005167841445654631,
+          "pixels_gt_030": 704,
+          "pixels_gt_007": 1248,
+          "quantiles_0_25_50_75_95_99_100": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.15867196023464203,
+            0.9999985694885254
+          ]
+        }
+      ]
+    },
+    "foreground_scribble_pixels": 332,
+    "background_scribble_pixels": 2706,
+    "raw_gt030_at_foreground_scribble_pixels": 0,
+    "raw_gt007_at_foreground_scribble_pixels": 0,
+    "raw_gt030_at_background_scribble_pixels": 0,
+    "selected_cell_index_one_based": 60,
+    "selected_actual_region_count": 60,
+    "all_adjacent_nesting_passed": true,
+    "region_candidate": {
+      "regions": 60,
+      "foreground_only_regions": 11,
+      "background_only_regions": 11,
+      "conflict_regions": 0,
+      "seedless_regions": 38,
+      "background_to_ignore_pixels": 496,
+      "foreground_to_ignore_pixels": 533,
+      "conflict_region_unannotated_pixels": 0,
+      "changed_pixels_vs_point_control": 1029,
+      "new_confident_pixels_outside_scribbles": 0
+    },
+    "variants": {
+      "C0_frozen": {
+        "confidence_counts": {
+          "0": 101440,
+          "1": 0,
+          "255": 0
+        },
+        "boundary_counts": {
+          "0": 101440,
+          "50": 0,
+          "100": 0,
+          "150": 0,
+          "200": 0
+        },
+        "foreground_seed_as_background": 332,
+        "foreground_seed_as_uncertain": 0,
+        "foreground_seed_as_foreground": 0,
+        "background_seed_as_foreground": 0,
+        "unannotated_foreground_pixels": 0,
+        "unannotated_background_pixels": 98402,
+        "numpy_vs_torch_cpu_boundary_difference_pixels": 0
+      },
+      "C1_no_crf": {
+        "confidence_counts": {
+          "0": 100192,
+          "1": 704,
+          "255": 544
+        },
+        "boundary_counts": {
+          "0": 100088,
+          "50": 542,
+          "100": 0,
+          "150": 62,
+          "200": 748
+        },
+        "foreground_seed_as_background": 332,
+        "foreground_seed_as_uncertain": 0,
+        "foreground_seed_as_foreground": 0,
+        "background_seed_as_foreground": 0,
+        "unannotated_foreground_pixels": 704,
+        "unannotated_background_pixels": 97154,
+        "numpy_vs_torch_cpu_boundary_difference_pixels": 0
+      },
+      "C2_point_seeds": {
+        "confidence_counts": {
+          "0": 99860,
+          "1": 1036,
+          "255": 544
+        },
+        "boundary_counts": {
+          "0": 99950,
+          "50": 542,
+          "100": 0,
+          "150": 152,
+          "200": 796
+        },
+        "foreground_seed_as_background": 0,
+        "foreground_seed_as_uncertain": 0,
+        "foreground_seed_as_foreground": 332,
+        "background_seed_as_foreground": 0,
+        "unannotated_foreground_pixels": 704,
+        "unannotated_background_pixels": 97154,
+        "numpy_vs_torch_cpu_boundary_difference_pixels": 0
+      },
+      "N1_region_ignore": {
+        "confidence_counts": {
+          "0": 99364,
+          "1": 503,
+          "255": 1573
+        },
+        "boundary_counts": {
+          "0": 99194,
+          "50": 12,
+          "100": 0,
+          "150": 29,
+          "200": 2205
+        },
+        "foreground_seed_as_background": 0,
+        "foreground_seed_as_uncertain": 0,
+        "foreground_seed_as_foreground": 332,
+        "background_seed_as_foreground": 0,
+        "unannotated_foreground_pixels": 171,
+        "unannotated_background_pixels": 96658,
+        "numpy_vs_torch_cpu_boundary_difference_pixels": 0
+      }
+    },
+    "paired_changes": {
+      "C1_no_crf_vs_C0_frozen": {
+        "confidence_pixels": 1248,
+        "boundary_pixels": 1352
+      },
+      "C2_point_seeds_vs_C1_no_crf": {
+        "confidence_pixels": 332,
+        "boundary_pixels": 138
+      },
+      "N1_region_ignore_vs_C2_point_seeds": {
+        "confidence_pixels": 1029,
+        "boundary_pixels": 1439
+      }
+    }
+  },
+  {
+    "id": "0225",
+    "native_hw": [
+      600,
+      600
+    ],
+    "input_sha256": {
+      "image": "c40923951a3705aac568170222e2641010f49f2fee3561b474c8d48dec3a20b3",
+      "scribble": "a616a5b9203e070418436fec1e795a24218e682b6b558b8f6f87c8fc212c3770",
+      "confidence": "de48a2fdff99efae9e92368c37508b9971677ae07d7add9e8faf3dbc7f0a727b",
+      "boundary": "de48a2fdff99efae9e92368c37508b9971677ae07d7add9e8faf3dbc7f0a727b",
+      "cam": "98c546f1554b7ece353e1885fa615e81103e9e1d6ed6e03b5029f7c6dd4a0381",
+      "regions": "74afd33d19e504e67fd6e2018120ac0e8e5ced968a81c02b840ad17b995b4506"
+    },
+    "current_class_positive_indices": [
+      11
+    ],
+    "original_cam": {
+      "is_background": false,
+      "keys": [
+        11
+      ],
+      "high_res_shape": [
+        1,
+        600,
+        600
+      ],
+      "high_res_dtype": "float32",
+      "high_res_all_zero": true,
+      "channels": [
+        {
+          "class_key": 11,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "pixels_gt_030": 0,
+          "pixels_gt_007": 0,
+          "quantiles_0_25_50_75_95_99_100": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    "foreground_scribble_pixels": 12090,
+    "background_scribble_pixels": 17511,
+    "raw_gt030_at_foreground_scribble_pixels": 0,
+    "raw_gt007_at_foreground_scribble_pixels": 0,
+    "raw_gt030_at_background_scribble_pixels": 0,
+    "selected_cell_index_one_based": 60,
+    "selected_actual_region_count": 60,
+    "all_adjacent_nesting_passed": true,
+    "region_candidate": {
+      "regions": 60,
+      "foreground_only_regions": 1,
+      "background_only_regions": 35,
+      "conflict_regions": 0,
+      "seedless_regions": 24,
+      "background_to_ignore_pixels": 101872,
+      "foreground_to_ignore_pixels": 0,
+      "conflict_region_unannotated_pixels": 0,
+      "changed_pixels_vs_point_control": 101872,
+      "new_confident_pixels_outside_scribbles": 0
+    },
+    "variants": {
+      "C0_frozen": {
+        "confidence_counts": {
+          "0": 360000,
+          "1": 0,
+          "255": 0
+        },
+        "boundary_counts": {
+          "0": 360000,
+          "50": 0,
+          "100": 0,
+          "150": 0,
+          "200": 0
+        },
+        "foreground_seed_as_background": 12090,
+        "foreground_seed_as_uncertain": 0,
+        "foreground_seed_as_foreground": 0,
+        "background_seed_as_foreground": 0,
+        "unannotated_foreground_pixels": 0,
+        "unannotated_background_pixels": 330399,
+        "numpy_vs_torch_cpu_boundary_difference_pixels": 0
+      },
+      "C1_no_crf": {
+        "confidence_counts": {
+          "0": 360000,
+          "1": 0,
+          "255": 0
+        },
+        "boundary_counts": {
+          "0": 360000,
+          "50": 0,
+          "100": 0,
+          "150": 0,
+          "200": 0
+        },
+        "foreground_seed_as_background": 12090,
+        "foreground_seed_as_uncertain": 0,
+        "foreground_seed_as_foreground": 0,
+        "background_seed_as_foreground": 0,
+        "unannotated_foreground_pixels": 0,
+        "unannotated_background_pixels": 330399,
+        "numpy_vs_torch_cpu_boundary_difference_pixels": 0
+      },
+      "C2_point_seeds": {
+        "confidence_counts": {
+          "0": 347910,
+          "1": 12090,
+          "255": 0
+        },
+        "boundary_counts": {
+          "0": 345491,
+          "50": 9576,
+          "100": 0,
+          "150": 2303,
+          "200": 2630
+        },
+        "foreground_seed_as_background": 0,
+        "foreground_seed_as_uncertain": 0,
+        "foreground_seed_as_foreground": 12090,
+        "background_seed_as_foreground": 0,
+        "unannotated_foreground_pixels": 0,
+        "unannotated_background_pixels": 330399,
+        "numpy_vs_torch_cpu_boundary_difference_pixels": 0
+      },
+      "N1_region_ignore": {
+        "confidence_counts": {
+          "0": 246038,
+          "1": 12090,
+          "255": 101872
+        },
+        "boundary_counts": {
+          "0": 244258,
+          "50": 9576,
+          "100": 0,
+          "150": 0,
+          "200": 106166
+        },
+        "foreground_seed_as_background": 0,
+        "foreground_seed_as_uncertain": 0,
+        "foreground_seed_as_foreground": 12090,
+        "background_seed_as_foreground": 0,
+        "unannotated_foreground_pixels": 0,
+        "unannotated_background_pixels": 228527,
+        "numpy_vs_torch_cpu_boundary_difference_pixels": 0
+      }
+    },
+    "paired_changes": {
+      "C1_no_crf_vs_C0_frozen": {
+        "confidence_pixels": 0,
+        "boundary_pixels": 0
+      },
+      "C2_point_seeds_vs_C1_no_crf": {
+        "confidence_pixels": 12090,
+        "boundary_pixels": 14509
+      },
+      "N1_region_ignore_vs_C2_point_seeds": {
+        "confidence_pixels": 101872,
+        "boundary_pixels": 103536
+      }
+    }
+  },
+  {
+    "id": "0534",
+    "native_hw": [
+      399,
+      395
+    ],
+    "input_sha256": {
+      "image": "6c9be26f585c92d5c7bce54b79104372ed1dff79d5f9e3419a257bf74ed66024",
+      "scribble": "ef233da03845bb3b491761af06a382ef40d9213161743360a988f2df0b626fb0",
+      "confidence": "eb5a588382ddea2c01fae8581979e84e2c1a58f027a61666c9c8d119327a15e8",
+      "boundary": "eb5a588382ddea2c01fae8581979e84e2c1a58f027a61666c9c8d119327a15e8",
+      "cam": "fc7c8eef5f52daec8bc9c48f22d174cb407d9bcabd7c10f7c97882437a505eb2",
+      "regions": "269ea10dcccfac443b61dc35071e9f9351eeabc87bdc81cd1001b53fa19745a4"
+    },
+    "current_class_positive_indices": [
+      15
+    ],
+    "original_cam": {
+      "is_background": false,
+      "keys": [
+        15
+      ],
+      "high_res_shape": [
+        1,
+        399,
+        395
+      ],
+      "high_res_dtype": "float32",
+      "high_res_all_zero": true,
+      "channels": [
+        {
+          "class_key": 15,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "pixels_gt_030": 0,
+          "pixels_gt_007": 0,
+          "quantiles_0_25_50_75_95_99_100": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    "foreground_scribble_pixels": 3115,
+    "background_scribble_pixels": 4720,
+    "raw_gt030_at_foreground_scribble_pixels": 0,
+    "raw_gt007_at_foreground_scribble_pixels": 0,
+    "raw_gt030_at_background_scribble_pixels": 0,
+    "selected_cell_index_one_based": 60,
+    "selected_actual_region_count": 60,
+    "all_adjacent_nesting_passed": true,
+    "region_candidate": {
+      "regions": 60,
+      "foreground_only_regions": 15,
+      "background_only_regions": 17,
+      "conflict_regions": 0,
+      "seedless_regions": 28,
+      "background_to_ignore_pixels": 19428,
+      "foreground_to_ignore_pixels": 0,
+      "conflict_region_unannotated_pixels": 0,
+      "changed_pixels_vs_point_control": 19428,
+      "new_confident_pixels_outside_scribbles": 0
+    },
+    "variants": {
+      "C0_frozen": {
+        "confidence_counts": {
+          "0": 157605,
+          "1": 0,
+          "255": 0
+        },
+        "boundary_counts": {
+          "0": 157605,
+          "50": 0,
+          "100": 0,
+          "150": 0,
+          "200": 0
+        },
+        "foreground_seed_as_background": 3115,
+        "foreground_seed_as_uncertain": 0,
+        "foreground_seed_as_foreground": 0,
+        "background_seed_as_foreground": 0,
+        "unannotated_foreground_pixels": 0,
+        "unannotated_background_pixels": 149770,
+        "numpy_vs_torch_cpu_boundary_difference_pixels": 0
+      },
+      "C1_no_crf": {
+        "confidence_counts": {
+          "0": 157605,
+          "1": 0,
+          "255": 0
+        },
+        "boundary_counts": {
+          "0": 157605,
+          "50": 0,
+          "100": 0,
+          "150": 0,
+          "200": 0
+        },
+        "foreground_seed_as_background": 3115,
+        "foreground_seed_as_uncertain": 0,
+        "foreground_seed_as_foreground": 0,
+        "background_seed_as_foreground": 0,
+        "unannotated_foreground_pixels": 0,
+        "unannotated_background_pixels": 149770,
+        "numpy_vs_torch_cpu_boundary_difference_pixels": 0
+      },
+      "C2_point_seeds": {
+        "confidence_counts": {
+          "0": 154490,
+          "1": 3115,
+          "255": 0
+        },
+        "boundary_counts": {
+          "0": 153888,
+          "50": 26,
+          "100": 0,
+          "150": 1901,
+          "200": 1790
+        },
+        "foreground_seed_as_background": 0,
+        "foreground_seed_as_uncertain": 0,
+        "foreground_seed_as_foreground": 3115,
+        "background_seed_as_foreground": 0,
+        "unannotated_foreground_pixels": 0,
+        "unannotated_background_pixels": 149770,
+        "numpy_vs_torch_cpu_boundary_difference_pixels": 0
+      },
+      "N1_region_ignore": {
+        "confidence_counts": {
+          "0": 135062,
+          "1": 3115,
+          "255": 19428
+        },
+        "boundary_counts": {
+          "0": 133969,
+          "50": 26,
+          "100": 0,
+          "150": 0,
+          "200": 23610
+        },
+        "foreground_seed_as_background": 0,
+        "foreground_seed_as_uncertain": 0,
+        "foreground_seed_as_foreground": 3115,
+        "background_seed_as_foreground": 0,
+        "unannotated_foreground_pixels": 0,
+        "unannotated_background_pixels": 130342,
+        "numpy_vs_torch_cpu_boundary_difference_pixels": 0
+      }
+    },
+    "paired_changes": {
+      "C1_no_crf_vs_C0_frozen": {
+        "confidence_pixels": 0,
+        "boundary_pixels": 0
+      },
+      "C2_point_seeds_vs_C1_no_crf": {
+        "confidence_pixels": 3115,
+        "boundary_pixels": 3717
+      },
+      "N1_region_ignore_vs_C2_point_seeds": {
+        "confidence_pixels": 19428,
+        "boundary_pixels": 21820
+      }
+    }
+  },
+  {
+    "id": "0467",
+    "native_hw": [
+      600,
+      800
+    ],
+    "input_sha256": {
+      "image": "e3d70a8e5a93879a805773c6c81a78197824db3c718efe843cf7b3a4b77d0780",
+      "scribble": "5b08c63f002f1ac7abcfeb651b8cc9de2adacaae671bd470ac43cb881ad01970",
+      "confidence": "de609df64b90b6ec185d0856a10318e54ceefeff31ae3033f259c43fa5e48a6d",
+      "boundary": "de609df64b90b6ec185d0856a10318e54ceefeff31ae3033f259c43fa5e48a6d",
+      "cam": "3d2df1c2620bbe69de790166315173766606e053b5761d7f00ef9c7f6c886ce7",
+      "regions": "b64afcb2d4eb4d6c00542b3cbb75f8e7c9a7f2890b3478d4f509eb87d93a7041"
+    },
+    "current_class_positive_indices": [],
+    "original_cam": {
+      "is_background": true,
+      "keys": [],
+      "high_res_shape": [
+        0,
+        0,
+        0
+      ],
+      "high_res_dtype": "float32",
+      "high_res_all_zero": true,
+      "channels": [],
+      "background_payload_empty": true
+    },
+    "foreground_scribble_pixels": 0,
+    "background_scribble_pixels": 0,
+    "raw_gt030_at_foreground_scribble_pixels": 0,
+    "raw_gt007_at_foreground_scribble_pixels": 0,
+    "raw_gt030_at_background_scribble_pixels": 0,
+    "selected_cell_index_one_based": 60,
+    "selected_actual_region_count": 60,
+    "all_adjacent_nesting_passed": true,
+    "region_candidate": {
+      "regions": 60,
+      "foreground_only_regions": 0,
+      "background_only_regions": 0,
+      "conflict_regions": 0,
+      "seedless_regions": 60,
+      "background_to_ignore_pixels": 0,
+      "foreground_to_ignore_pixels": 0,
+      "conflict_region_unannotated_pixels": 0,
+      "changed_pixels_vs_point_control": 0,
+      "new_confident_pixels_outside_scribbles": 0
+    },
+    "variants": {
+      "C0_frozen": {
+        "confidence_counts": {
+          "0": 480000,
+          "1": 0,
+          "255": 0
+        },
+        "boundary_counts": {
+          "0": 480000,
+          "50": 0,
+          "100": 0,
+          "150": 0,
+          "200": 0
+        },
+        "foreground_seed_as_background": 0,
+        "foreground_seed_as_uncertain": 0,
+        "foreground_seed_as_foreground": 0,
+        "background_seed_as_foreground": 0,
+        "unannotated_foreground_pixels": 0,
+        "unannotated_background_pixels": 480000,
+        "numpy_vs_torch_cpu_boundary_difference_pixels": 0
+      },
+      "C1_no_crf": {
+        "confidence_counts": {
+          "0": 480000,
+          "1": 0,
+          "255": 0
+        },
+        "boundary_counts": {
+          "0": 480000,
+          "50": 0,
+          "100": 0,
+          "150": 0,
+          "200": 0
+        },
+        "foreground_seed_as_background": 0,
+        "foreground_seed_as_uncertain": 0,
+        "foreground_seed_as_foreground": 0,
+        "background_seed_as_foreground": 0,
+        "unannotated_foreground_pixels": 0,
+        "unannotated_background_pixels": 480000,
+        "numpy_vs_torch_cpu_boundary_difference_pixels": 0
+      },
+      "C2_point_seeds": {
+        "confidence_counts": {
+          "0": 480000,
+          "1": 0,
+          "255": 0
+        },
+        "boundary_counts": {
+          "0": 480000,
+          "50": 0,
+          "100": 0,
+          "150": 0,
+          "200": 0
+        },
+        "foreground_seed_as_background": 0,
+        "foreground_seed_as_uncertain": 0,
+        "foreground_seed_as_foreground": 0,
+        "background_seed_as_foreground": 0,
+        "unannotated_foreground_pixels": 0,
+        "unannotated_background_pixels": 480000,
+        "numpy_vs_torch_cpu_boundary_difference_pixels": 0
+      },
+      "N1_region_ignore": {
+        "confidence_counts": {
+          "0": 480000,
+          "1": 0,
+          "255": 0
+        },
+        "boundary_counts": {
+          "0": 480000,
+          "50": 0,
+          "100": 0,
+          "150": 0,
+          "200": 0
+        },
+        "foreground_seed_as_background": 0,
+        "foreground_seed_as_uncertain": 0,
+        "foreground_seed_as_foreground": 0,
+        "background_seed_as_foreground": 0,
+        "unannotated_foreground_pixels": 0,
+        "unannotated_background_pixels": 480000,
+        "numpy_vs_torch_cpu_boundary_difference_pixels": 0
+      }
+    },
+    "paired_changes": {
+      "C1_no_crf_vs_C0_frozen": {
+        "confidence_pixels": 0,
+        "boundary_pixels": 0
+      },
+      "C2_point_seeds_vs_C1_no_crf": {
+        "confidence_pixels": 0,
+        "boundary_pixels": 0
+      },
+      "N1_region_ignore_vs_C2_point_seeds": {
+        "confidence_pixels": 0,
+        "boundary_pixels": 0
+      }
+    }
+  }
+]

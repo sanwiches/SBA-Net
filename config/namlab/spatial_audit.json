@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "diagnostic_only": true,
+  "source_preview_commit": "a9bcb7cad7a6a836f861a9bef502c0227e50ec29",
+  "source_preview_record": "docs/experiments/namlab/candidate_review_20261205/source_per_image.json",
+  "source_per_image_sha256": "ea8605ddb15716b46b288f3e9b529ae8d9077ab1b2955c48cee44b70082b9c4e",
+  "sample_ids": [
+    "1337",
+    "0032",
+    "0978",
+    "0225",
+    "0534",
+    "0467"
+  ],
+  "additional_png_review_ids": [
+    "0881",
+    "0736"
+  ],
+  "checkpoint_discovery_roots": [
+    "/home/data2/XintongHu/SBA-Net/results",
+    "/home/data2/XintongHu/GeleNet/experiments"
+  ],
+  "checkpoint_relative_pattern": "*/checkpoints/res50_cam_attention.pth",
+  "max_checkpoint_candidates_hashed": 8,
+  "checkpoint_weights_loaded": false,
+  "network_forward_run": false,
+  "training_allowed": false
+}

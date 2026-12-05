@@ -1,0 +1,65 @@
+{
+  "preview_only": true,
+  "training_started": false,
+  "cam_values_modified": false,
+  "individual_supervision_files_written": false,
+  "dense_gt_used": false,
+  "production_acceptance": false,
+  "code_commit": "a9bcb7cad7a6a836f861a9bef502c0227e50ec29",
+  "baseline_commit": "ef0a10717683a2781c04c575b3ef1fd894b10829",
+  "source_review_run": "/home/data2/XintongHu/SBA-Net-NAMLab-CAM/results/namlab_input_check_20261204T123419Z_317fd140",
+  "source_summary_sha256": "5ccedc366c09f3ac27ce4408a2a338bc1c0f0685837015513efda123bacf1fec",
+  "source_per_image_sha256": "2fb0539ad3275ce8e1f90c30bfc05f93d062628096254e6cf3d5e21388ff6436",
+  "candidate_config": {
+    "schema_version": 1,
+    "preview_only": true,
+    "variants": [
+      "C0_frozen",
+      "C1_no_crf",
+      "C2_point_seeds",
+      "N1_region_ignore"
+    ],
+    "sample_ids": [
+      "1337",
+      "0032",
+      "0978",
+      "0225",
+      "0534",
+      "0467"
+    ],
+    "source_summary_sha256": "5ccedc366c09f3ac27ce4408a2a338bc1c0f0685837015513efda123bacf1fec",
+    "source_per_image_sha256": "2fb0539ad3275ce8e1f90c30bfc05f93d062628096254e6cf3d5e21388ff6436",
+    "class_labels_sha256": "460f024e7ddae77553de404cea3550bc2686db1114cadea7c8411011019d67e6",
+    "foreground_threshold": 0.3,
+    "background_threshold": 0.07,
+    "region_selection": "last_native_cell_verified_finest",
+    "boundary_rule": {
+      "window_size": 13,
+      "theta_scale": 0.3,
+      "theta_diff": 0.1
+    },
+    "training_allowed": false,
+    "additional_case_review_required": [
+      "0881"
+    ],
+    "production_fusion_rule": null
+  },
+  "candidate_config_sha256": "912f4d3feef4ed0efd30d47322fa9914fdfbc0c8b14df24de62593e6b293f684",
+  "input_config_sha256": "306a03c31fb9e5b416379c12446e8d193afbffc4aa23cb044ad9512e93802c74",
+  "peer_input_source": {
+    "repository": "/home/data2/XintongHu/SBA-Net-NAMLab",
+    "commit": "2e7232043bcf40d78bb54e51d504191a75a3a0e6",
+    "path": "provenance/namlab/server_inputs_20261204.lock.json",
+    "blob_sha": "467fa2c556a4d68eae81f6192d8cb01ecb440b18",
+    "evidence_kind": "pinned_peer_record; not a new direct server connection"
+  },
+  "class_labels_sha256": "460f024e7ddae77553de404cea3550bc2686db1114cadea7c8411011019d67e6",
+  "python": "/home/data2/XintongHu/GeleNet/envs/sbanet_repro/bin/python",
+  "numpy": "1.23.5",
+  "opencv": "4.12.0",
+  "scipy": "1.10.1",
+  "torch": "1.9.0+cu111",
+  "network_forward_run": false,
+  "trained_weights_loaded": false,
+  "cuda_visible_devices": ""
+}

@@ -1,0 +1,9 @@
+{
+  "preview_only": true,
+  "training_started": false,
+  "cam_values_modified": false,
+  "individual_supervision_files_written": false,
+  "dense_gt_used": false,
+  "production_acceptance": false,
+  "state": "completed"
+}
