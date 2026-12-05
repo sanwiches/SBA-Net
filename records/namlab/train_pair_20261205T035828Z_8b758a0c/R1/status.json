@@ -1,5 +1,5 @@
 {
-  "state": "training",
+  "state": "completed",
   "mode": "train",
   "group": "R1",
   "run_directory": "/home/data2/XintongHu/SBA-Net-NAMLab/runs/train_pair_20261205T035828Z_8b758a0c/R1",
