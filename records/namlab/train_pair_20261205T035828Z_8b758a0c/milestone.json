@@ -1,5 +1,5 @@
 {
-  "event": "B1 epoch 80",
+  "event": "B1 completed",
   "run_directory": "/home/data2/XintongHu/SBA-Net-NAMLab/runs/train_pair_20261205T035828Z_8b758a0c",
   "source_code_commit": "1ed3ec131d0e88716d1bd2e8585c40e433bd7a10",
   "included": [
@@ -8,7 +8,9 @@
     "B1/config.json",
     "B1/status.json",
     "B1/epochs.jsonl",
-    "B1/checkpoints.json"
+    "B1/checkpoints.json",
+    "B1/summary.json",
+    "B1/git_states.json"
   ],
   "skipped": [],
   "policy": "No checkpoints, full step traces, datasets, predictions or credentials"

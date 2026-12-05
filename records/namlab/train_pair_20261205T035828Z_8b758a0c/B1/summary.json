@@ -1,0 +1,32 @@
+{
+  "state": "completed",
+  "mode": "train",
+  "group": "B1",
+  "run_directory": "/home/data2/XintongHu/SBA-Net-NAMLab/runs/train_pair_20261205T035828Z_8b758a0c/B1",
+  "epochs_completed": 80,
+  "optimizer_updates": 28000,
+  "initial_model_state_sha256": "7a6aef7d54a52dd21e5ae57bc5b973e33531125d1c2f1b9c4535e97a9f0dac33",
+  "initial_parameter_sha256": "75fe4852847b4c8ebd52a6a5ced4c03e7f4b3ca6d56f2de713ea8dd2f28cefc3",
+  "final_parameter_sha256": "f2d47418ff3240800cd4785e7ddd1d33bb63d2acb5aafe88a33074083c57cd4b",
+  "all_epochs_cover_1400_unique_images": true,
+  "all_losses_and_gradients_finite": true,
+  "final_checkpoint": {
+    "path": "/home/data2/XintongHu/SBA-Net-NAMLab/runs/train_pair_20261205T035828Z_8b758a0c/B1/checkpoints/80-ckpt.pth",
+    "bytes": 259016940,
+    "sha256": "c7e8c6f836634e542e6b9f97736834d398a193180f5af365929ab893df40070d",
+    "epoch": 80,
+    "optimizer_updates": 28000
+  },
+  "saved_epochs": [
+    20,
+    40,
+    60,
+    80
+  ],
+  "original_git_state_unchanged": true,
+  "running_source_head_index_unchanged": true,
+  "result_branch_refs_may_advance": true,
+  "evaluation_performed": false,
+  "pretrained_sha256": "6c64b3138f2f4fcb3bcc4cafde11619c4f440eb1631787e93a682fd88305888a",
+  "elapsed_seconds": 26131.14403225301
+}
