@@ -1,0 +1,18 @@
+{
+  "state": "train_pair_completed",
+  "epochs_by_group": {
+    "B1": 80,
+    "R1": 80
+  },
+  "updates_by_group": {
+    "B1": 28000,
+    "R1": 28000
+  },
+  "all_80_epoch_data_streams_equal": true,
+  "initialization_equal_and_matches_accepted_checks": true,
+  "original_lr_order_preserved": true,
+  "final_evaluation_epoch": 80,
+  "evaluation_performed": false,
+  "meaning": "Training/protocol completion only; no claim of SOD metric improvement before fixed-epoch evaluation",
+  "run_directory": "/home/data2/XintongHu/SBA-Net-NAMLab/runs/train_pair_20261205T035828Z_8b758a0c"
+}

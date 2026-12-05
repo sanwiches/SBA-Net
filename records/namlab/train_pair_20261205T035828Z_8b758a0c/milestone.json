@@ -1,10 +1,11 @@
 {
-  "event": "R1 completed",
+  "event": "paired 80 epoch training completed",
   "run_directory": "/home/data2/XintongHu/SBA-Net-NAMLab/runs/train_pair_20261205T035828Z_8b758a0c",
   "source_code_commit": "1ed3ec131d0e88716d1bd2e8585c40e433bd7a10",
   "included": [
     "protocol.json",
     "gpu_selection.json",
+    "pair_summary.json",
     "B1/config.json",
     "B1/status.json",
     "B1/epochs.jsonl",
