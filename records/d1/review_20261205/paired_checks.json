@@ -1,0 +1,15 @@
+{
+  "state": "passed",
+  "same_initialization": true,
+  "same_frozen_inputs": true,
+  "same_implementation_and_environment": true,
+  "same_batch_IDs": [
+    "0996",
+    "0486",
+    "0871",
+    "1574"
+  ],
+  "optimizer_updates_B1": 0,
+  "optimizer_updates_R1": 0,
+  "training_started": false
+}

@@ -1,0 +1,27 @@
+{
+  "source_project": "/home/data2/XintongHu/SBA-Net_backbone_exp",
+  "entry": "model/networks/SSBANet_MiT_B1.py",
+  "class": "SSBANet_MiT_B1",
+  "constructor_argument": "pretrained_path",
+  "sources": {
+    "model/backbone/MiT_B1.py": "fa9e2dd10b2a816abc21061d0cdbd55c2fab5d6da6e05ce4fa8d4afdb7915133",
+    "model/backbone/ResNet50.py": "afe9a1d5f0d379a3decf80fd99c5a0228aa074391ba20c9aa9401d14654bd3b5",
+    "model/backbone/SBAFeatureAdapter.py": "f1c34cf1842e3e97deb34061528ef947690312f2f90d8efdbd0146f55ed606e6",
+    "model/backbone/SpatialPath.py": "b1704ee9e6d7481640dccc10f830822293945ab817fa0d2ee45acd4f10679807",
+    "model/backbone/VGG.py": "d1f93a4c8e89d90327a0aa29d4ccd92f40fae3569e73a3ea86c6ce8c9f9e1888",
+    "model/loss_function/bce_loss.py": "13c1177d410c649afc18816fb9d833845c9b1cfbcabfd8f59e2aa7fc7d2c5ced",
+    "model/loss_function/train_loss.py": "ba7f855877c2d4a97f1e209b09fbf582349cb031fa5f9fbda17e6dda1a8dca80",
+    "model/modules/model_libs.py": "5fbf19bc51e0ebfaa7fd092008a3bceb4d76897fc7834133767e514837c69d57",
+    "model/networks/SSBANet.py": "cfd281a7d3a14a509a9e5c9256659bf8cbe955dc8a9eeac3cfc237b719c3a760",
+    "model/networks/SSBANet_MiT_B1.py": "33efda8802ecfa63f95874c4a245f23b451816cfa7b2585febf3b8cd1db18040",
+    "model/networks/resnet50_cam.py": "e311ec507c06c1cce0a699b27987715315e7ddb73216eddddbbf34d80a1331bb"
+  },
+  "entry_imports": [
+    "model.backbone.SBAFeatureAdapter",
+    "model.modules.model_libs",
+    "torch",
+    "torch.nn",
+    "torch.nn.functional"
+  ],
+  "review_status": "captured_existing_source_not_yet_real_batch_validated"
+}

@@ -1,0 +1,47 @@
+{
+  "mode": "check",
+  "code": {
+    "commit": "dd7a7e7709c586fabe45951103718b4f34df4613",
+    "status": "M config/ORSSD.yaml\n M config/S-EOR.yaml\n M config/config.py\n M core/data/data_loader_fetch3.py\n M core/data/transform.py\n M core/inference/infer.py\n M core/inference/infer_SSBANet_vgg16.py\n M core/inference/infer_libs.py\n M core/libs/__init__.py\n M core/libs/flops_counter.py\n M core/libs/logger.py\n M core/libs/metric.py\n M core/libs/tools.py\n M core/train/train_libs.py\n M main.py\n M model/backbone/ResNet50.py\n M model/loss_function/bce_loss.py\n M model/loss_function/train_loss.py\n M model/modules/model_libs.py\n M model/networks/SSBANet.py\n M records/namlab/design_validation.json\n M run_sample.py\n?? provenance/d1/mit_sources.lock.json\n?? vendor/",
+    "branch": "exp/mitb1-namlab-region-20261205"
+  },
+  "config": {
+    "schema_version": 1,
+    "model": "SSBANet_MiT_B1",
+    "backbone": "mit_b1_spatialpath",
+    "source_project": "/home/data2/XintongHu/SBA-Net_backbone_exp",
+    "namlab_project": "/home/data2/XintongHu/SBA-Net-NAMLab",
+    "preparation_run": "/home/data2/XintongHu/SBA-Net-NAMLab/runs/preflight_20261204T115718Z_cb898baf",
+    "pretrained": "/home/data2/XintongHu/SBA-Net_backbone_exp/pretrained/mit_b1_imagenet1k_from_hf.pth",
+    "pretrained_sha256": "b78b1406dc196a2df23b6b21405503c459bf0a2759853209bddd80792c30afe4",
+    "group": "B1",
+    "region_weights": [
+      0,
+      0,
+      0
+    ],
+    "seed": 10,
+    "input_size": 352,
+    "batch_size": 4,
+    "epochs": 80,
+    "checkpoint_epoch": 80,
+    "save_from_epoch": 20,
+    "optimizer": {
+      "name": "adam",
+      "lr": 0.0001,
+      "weight_decay": 0.0005
+    },
+    "scheduler": {
+      "name": "exponential",
+      "gamma": 0.9,
+      "step_after_saved_epoch": true
+    },
+    "cudnn": {
+      "benchmark": true,
+      "deterministic": false
+    },
+    "num_workers": 0,
+    "train_count": 1400,
+    "test_count": 600
+  }
+}

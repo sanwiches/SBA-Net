@@ -1,0 +1,20 @@
+INPUT_HASH_CHECK: 500 / 7002
+INPUT_HASH_CHECK: 1000 / 7002
+INPUT_HASH_CHECK: 1500 / 7002
+INPUT_HASH_CHECK: 2000 / 7002
+INPUT_HASH_CHECK: 2500 / 7002
+INPUT_HASH_CHECK: 3000 / 7002
+INPUT_HASH_CHECK: 3500 / 7002
+INPUT_HASH_CHECK: 4000 / 7002
+INPUT_HASH_CHECK: 4500 / 7002
+INPUT_HASH_CHECK: 5000 / 7002
+INPUT_HASH_CHECK: 5500 / 7002
+INPUT_HASH_CHECK: 6000 / 7002
+INPUT_HASH_CHECK: 6500 / 7002
+INPUT_HASH_CHECK: 7000 / 7002
+INPUT_HASH_CHECK: 7002 / 7002
+/home/data2/XintongHu/SBA-Net-MiTB1-NAMLab-D1/environments/d1_mitb1_py38/lib/python3.8/site-packages/_snapshot_layers/01/torch/_utils.py:831: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  return self.fget.__get__(instance, owner)()
+[37m# Training epochs:1/80, steps:1/1, Loss=4.3543, Pre=0.0033, Rec=0.9218, F1_score=0.0066, Acc=0.1498, Iou=0.0033[0m
+ORIGINAL_LOSS_AND_GRADIENTS: PASS | OPTIMIZER_UPDATES: 0 | TRAINING_STARTED: NO
+RESULT_DIRECTORY: /home/data2/XintongHu/SBA-Net-MiTB1-NAMLab-D1/runs/d1/check_R1_20261204T165706Z_3af6c9be

@@ -77,3 +77,8 @@ set -o pipefail
 ```
 
 脚本重新三次采样选择空闲GPU，沿用物理2及既定UUID排除规则、22GiB和无进程门槛，只执行R1零更新check；仅当再次在模型初始化前遇到同一GPU忙错误时有限换卡重试。其他失败保留并停止。不会重建环境、重跑B1、启动训练或改原源码。输出ZIP含B1与新R1记录、模型Python源码和来源锁；完成后回传最后RETURN_REVIEW_ZIP文件。
+
+## 两组真实检查通过后的源码归档
+
+当前回传包两组均通过，见 REAL_BATCH_VERIFIED.md。下载单文件 finalize_D1_preflight_20261205.py 上传到 /home/data2/XintongHu/ 后，用 /usr/bin/python3 -B finalize_D1_preflight_20261205.py --apply 执行离线归档同步。
+脚本先逐文件核对原HEAD字节、真实模型和两个check报告，拒绝覆盖真实本地改动及未知文件；只快进本独立D1仓库、修正精确保留字节的Git规则，保留私有环境和历史runs。不会训练。成功输出 D1_SOURCE_ARCHIVE_READY: PASS 和 RETURN_STATUS_JSON。

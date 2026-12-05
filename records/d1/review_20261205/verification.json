@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-05",
+  "review_zip_sha256": "228855ffa1e9e5458551fe9d5fb6f89cb65b37b30aa9a58e10a6c35ddc9a5a3f",
+  "state": "real_B1_R1_batch4_verified",
+  "raw_source_files_verified": 11,
+  "paired_keys_equal": {
+    "implementation_sha256": true,
+    "initial_model_state_sha256": true,
+    "model_sources_lock_sha256": true,
+    "inputs_lock_sha256": true,
+    "preparation_lock_sha256": true,
+    "pretrained_sha256": true,
+    "environment_snapshot_sha256": true
+  },
+  "batch_IDs": [
+    "0996",
+    "0486",
+    "0871",
+    "1574"
+  ],
+  "server_runs": {
+    "B1": {
+      "directory": "check_B1_20261204T164525Z_ec82a8a8",
+      "server_path": "/home/data2/XintongHu/SBA-Net-MiTB1-NAMLab-D1/runs/d1/check_B1_20261204T164525Z_ec82a8a8",
+      "report_sha256": {
+        "check.json": "714e273d8ccc1793fcaed110c8dd28b9ed4587dcdbfb802003929a57e486f45b",
+        "resolved.json": "623bfd2a039ad1afa8e351b90a4a58636349ac9b6475e7519c2d1c726d137b98",
+        "request.json": "56dd1e6d76e8a9fb4e3320fa799878740cd274a3524b953ba4b0bf6be180bd35"
+      },
+      "base_loss": 4.354288101196289,
+      "auxiliary_weighted": 0.0,
+      "total_loss": 4.354288101196289,
+      "active_gradient_groups": 15,
+      "changed_BN_buffers": 357
+    },
+    "R1": {
+      "directory": "check_R1_20261204T165706Z_3af6c9be",
+      "server_path": "/home/data2/XintongHu/SBA-Net-MiTB1-NAMLab-D1/runs/d1/check_R1_20261204T165706Z_3af6c9be",
+      "report_sha256": {
+        "check.json": "8096e259eee6ac5e8797617b69cd87193bdb9d11111d542cec50cb6ebc297824",
+        "resolved.json": "87e8b06ab3dfeeebccd28d0b1612b42f019d3d67a84031df9b94ab425e992d21",
+        "request.json": "c7d85ca2a7fff77afe92f4f5c51c5769c538ec36da24a4eb4a56d96c1627f33a"
+      },
+      "base_loss": 4.354291915893555,
+      "auxiliary_weighted": 0.4820973873138428,
+      "total_loss": 4.836389541625977,
+      "active_gradient_groups": 15,
+      "changed_BN_buffers": 357
+    }
+  },
+  "implementation_sha256": "e5d25e2b7ee825190aedf872f0b7d047f6fda58cebcfc33dc7b841ea5f4c1b51",
+  "original_loss_value_and_output_gradients_equal": true,
+  "empty_scribble_and_flip_cases_passed": true,
+  "region_auxiliary_weight_sum_verified": true,
+  "code_source_commit_in_checks": "dd7a7e7709c586fabe45951103718b4f34df4613",
+  "formal_training_started": false,
+  "new_evaluation_metrics": null,
+  "remaining_before_formal_training": [
+    "fast-forward server source archive and exact-byte attribute policy; ensure clean Git status",
+    "user authorization of long training and GPU"
+  ]
+}

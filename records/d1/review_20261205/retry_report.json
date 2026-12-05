@@ -1,0 +1,21 @@
+{
+  "state": "passed",
+  "reused_B1": "/home/data2/XintongHu/SBA-Net-MiTB1-NAMLab-D1/runs/d1/check_B1_20261204T164525Z_ec82a8a8",
+  "training_started": false,
+  "attempts": [
+    {
+      "attempt": 1,
+      "gpu": {
+        "index": 3,
+        "uuid": "GPU-09cc4a50-643c-a107-e998-a71a3e860435",
+        "free_mib": 24246
+      },
+      "returncode": 0,
+      "runs": [
+        "/home/data2/XintongHu/SBA-Net-MiTB1-NAMLab-D1/runs/d1/check_R1_20261204T165706Z_3af6c9be"
+      ]
+    }
+  ],
+  "R1": "/home/data2/XintongHu/SBA-Net-MiTB1-NAMLab-D1/runs/d1/check_R1_20261204T165706Z_3af6c9be",
+  "optimizer_updates_R1": 0
+}
