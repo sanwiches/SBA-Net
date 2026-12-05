@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "audit_zip_sha256": "7598d1410b60d1e1acac6cb7dac3d9dcf0592064f1e6789ee6d30f2ec58c7c67",
+  "cpu_result_zip_sha256": "c240aba69ac2eaf8dda3e18a2d41ac66846dfdc4d80104dcd5e6b84922a20dce",
+  "cpu_report_sha256": "509d6dcb7a11f5526952bff376a07fa5dc1f852c1c601f910094c22b3360688e",
+  "cpu_report_relative": "S2-readonly-audits/data_check_20261205T131848Z_9be59033/report.json",
+  "cpu_finished_at": "2026-12-05T21:23:10.148065+08:00",
+  "images_checked": 1400,
+  "identical_sample_pairs": 5600,
+  "caches_verified": 1400,
+  "selected_hierarchy_pairs_checked": 2800,
+  "full_hierarchy_nesting_checked": false,
+  "s1_boundary_sha256": "95256d785e435d1915e250506a8038c9351818d55559c583c1277854091de7eb"
+}

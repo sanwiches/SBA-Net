@@ -1,0 +1,10 @@
+{
+  "weights": {
+    "assets/weights/swin_tiny_patch4_window7_224.pth": "9f71c168d837d1b99dd1dc29e14990a7a9e8bdc5f673d46b04fe36fe15590ad3",
+    "assets/weights/vgg16_bn-6c64b313.pth": "6c64b3138f2f4fcb3bcc4cafde11619c4f440eb1631787e93a682fd88305888a"
+  },
+  "boundary_sha256": "95256d785e435d1915e250506a8038c9351818d55559c583c1277854091de7eb",
+  "boundary_count": 1400,
+  "region_cache_count": 1400,
+  "supervision_policy": "Physical S2 copies; shared images/scribbles/gray are read only. No dense GT."
+}

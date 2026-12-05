@@ -1,0 +1,8 @@
+{
+  "train_set": "/home/data2/XintongHu/SBA-Net_backbone_exp/datasets/SBA-Net_S-EOR/inspection_extracted_v1/S-EOR/train",
+  "mean_std": "/home/data2/XintongHu/SBA-Net_backbone_exp/datasets/SBA-Net_S-EOR/inspection_extracted_v1/S-EOR/S-EOR-mean-std.mat",
+  "boundary_dir": "/home/data2/XintongHu/SBA-Net-Swin-S2-NAMLab/frozen_supervision/boundary",
+  "region_cache": "/home/data2/XintongHu/SBA-Net-Swin-S2-NAMLab/cache/region_targets",
+  "manifest_sha256": "c99db38c992fd62bdcc465dc6150d06917fbb06adb62cfce9d060d1789382518",
+  "mean_std_sha256": "40541d369a8730f477e9b5e62b3e0fbe5484e474e683bb03047d868397dee435"
+}

@@ -1,0 +1,27 @@
+{
+  "run_id": "preflight_20261204T115718Z_cb898baf",
+  "code_commit": "2e7232043bcf40d78bb54e51d504191a75a3a0e6",
+  "server_run": "/home/data2/XintongHu/SBA-Net-NAMLab/runs/preflight_20261204T115718Z_cb898baf",
+  "review_zip_sha256": "4ff5be66df81d063a192c24490f1bde30141b5f9d5dfacccdd94d7e23f698675",
+  "metadata": {
+    "summary.json": {
+      "path": "records/namlab/preflight_20261204T115718Z_cb898baf/summary.json",
+      "sha256": "196ea0c791faf7c0973b3cc4b14c5208f37b6fc23e58cb32690a155fbcafc298"
+    },
+    "config.json": {
+      "path": "records/namlab/preflight_20261204T115718Z_cb898baf/config.json",
+      "sha256": "48122f20a11b356c463560f764d99bc342ea511391eb73dd0bd9de13983606e8"
+    },
+    "per_image.json": {
+      "path": "records/namlab/preflight_20261204T115718Z_cb898baf/per_image.json",
+      "sha256": "826f4fd102cda610738641b8a6e773d1f6260937f85b71182d19a7798153d0d5"
+    },
+    "git_states.json": {
+      "path": "records/namlab/preflight_20261204T115718Z_cb898baf/git_states.json",
+      "sha256": "279beddb3474b34d9675dda19a03551e9d310603ad573b492fdbd114d9977fe9"
+    }
+  },
+  "review_status": "metadata_and_six_training_panels_reviewed",
+  "target_npz_source": "Existing server targets/*.npz; verify each against the per-image cache_sha256 before use",
+  "dense_GT_used": false
+}

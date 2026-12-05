@@ -1,0 +1,13 @@
+{
+  "parameter_tensor_count": 42,
+  "roots": [
+    "edge_lager",
+    "rcab_feat",
+    "sal_conv",
+    "edge_conv",
+    "rcab_sal_edge",
+    "fuse_semantic_boundary",
+    "fused_edge_sal"
+  ],
+  "source": "Audited S1 real_batch_check.json reports 42 unused parameter tensors; roots follow the unchanged decoder."
+}

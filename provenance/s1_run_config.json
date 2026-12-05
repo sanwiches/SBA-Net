@@ -1,0 +1,127 @@
+{
+  "real_batch_check": "/home/data2/XintongHu/SBA-Net-Swin-S1/server_runs/realdata_20261204_195006_0eca49b8/real_batch_check.json",
+  "resolved_config": {
+    "CUDNN": {
+      "SEED": 10,
+      "BENCHMARK": true,
+      "DETERMINISTIC": false,
+      "ENABLED": true
+    },
+    "MODEL": {
+      "NAME": "SSBANet_SwinTiny",
+      "BACKBONE": "swin_tiny",
+      "PRETRAINED": true,
+      "BACKBONE_OS": 16,
+      "NUM_CLASSES": 1
+    },
+    "DATASET": {
+      "NAME": "S-EOR",
+      "ROOT": "Path\\Weakly-SOD",
+      "TRAIN_SET": "/home/data2/XintongHu/SBA-Net_backbone_exp/datasets/SBA-Net_S-EOR/inspection_extracted_v1/S-EOR/train",
+      "MEAN_STD": "/home/data2/XintongHu/SBA-Net_backbone_exp/datasets/SBA-Net_S-EOR/inspection_extracted_v1/S-EOR/S-EOR-mean-std.mat",
+      "VAL_SET": "Path\\Weakly-SOD/S-EOR/test",
+      "TEST_SET": "Path\\Weakly-SOD/S-EOR/test",
+      "FORMAT_TRAIN_SET": ".jpg",
+      "FORMAT_TEST_SET": ".jpg",
+      "FORMAT_MASK": ".png"
+    },
+    "DATALOADER": {
+      "NUM_WORKERS": 0,
+      "PIP_MEMORY": true,
+      "AUG_P": 0.7
+    },
+    "TRAIN": {
+      "DEVICE": "NVIDIA GeForce RTX 3090",
+      "TRAIN_IMG_SIZE": 352,
+      "BASE_LR": 0.0001,
+      "OPTIMIZER": "adam",
+      "WEIGHT_DECAY": 0.0005,
+      "LR_SCHEDULE": "exponential",
+      "LR_POWER": 0.9,
+      "EPOCHS": 80,
+      "BATCH_SIZE": 4,
+      "DEFAULT_AUG_P": 0.5,
+      "AUG_STRATEGY": [
+        "gaussian_blur",
+        "random_flip",
+        "random_resize",
+        "adjust_brightness"
+      ],
+      "AUG_P": [
+        0.05,
+        0.6,
+        0.3,
+        0.05
+      ]
+    },
+    "CKPT": {
+      "NUM": 20,
+      "SAVE_DIR": "/home/data2/XintongHu/SBA-Net-Swin-S1/training_runs/swin_s1_20261204_201640_ded782cf/checkpoints",
+      "SELECTED_INFER_CKPT": "20-ckpt.pth"
+    },
+    "LOG": {
+      "SAVE_DIR": "/home/data2/XintongHu/SBA-Net-Swin-S1/training_runs/swin_s1_20261204_201640_ded782cf/logs"
+    }
+  },
+  "paths": {
+    "repo": "/home/data2/XintongHu/SBA-Net",
+    "train_set": "/home/data2/XintongHu/SBA-Net_backbone_exp/datasets/SBA-Net_S-EOR/inspection_extracted_v1/S-EOR/train",
+    "mean_std": "/home/data2/XintongHu/SBA-Net_backbone_exp/datasets/SBA-Net_S-EOR/inspection_extracted_v1/S-EOR/S-EOR-mean-std.mat",
+    "boundary_dir": "/home/data2/XintongHu/SBA-Net-Swin-S1/frozen_supervision/s0_boundary_95256d785e43"
+  },
+  "source_boundary_bank": "/home/data2/XintongHu/SBA-Net/results/sbanet_s_eor_normfix_tf030_20261203_061450/boundary_label",
+  "boundary_sha256": "95256d785e435d1915e250506a8038c9351818d55559c583c1277854091de7eb",
+  "boundary_distribution": {
+    "histogram": {
+      "0": 377743040,
+      "50": 93829,
+      "100": 0,
+      "150": 8701,
+      "200": 895451
+    },
+    "positive_boundary_pixels": 8701,
+    "images_with_positive_boundary": 98
+  },
+  "pretrained_weights_sha256": {
+    "swin_tiny_patch4_window7_224.pth": "9f71c168d837d1b99dd1dc29e14990a7a9e8bdc5f673d46b04fe36fe15590ad3",
+    "vgg16_bn-6c64b313.pth": "6c64b3138f2f4fcb3bcc4cafde11619c4f440eb1631787e93a682fd88305888a"
+  },
+  "initialization": {
+    "pretrained": true,
+    "swin_model": "swin_tiny_patch4_window7_224.ms_in1k",
+    "timm": "0.9.16",
+    "image_size": 352,
+    "drop_path_rate": 0.1,
+    "input_normalization": "unchanged S-EOR dataset mean/std",
+    "swin_source": "/home/data2/XintongHu/SBA-Net-Swin-S1/cache/weights/swin_tiny_patch4_window7_224.pth",
+    "stem_source": "/home/data2/XintongHu/SBA-Net-Swin-S1/cache/weights/vgg16_bn-6c64b313.pth",
+    "stem_loaded_keys": [
+      "0.bias",
+      "0.weight",
+      "1.bias",
+      "1.running_mean",
+      "1.running_var",
+      "1.weight",
+      "3.bias",
+      "3.weight",
+      "4.bias",
+      "4.running_mean",
+      "4.running_var",
+      "4.weight"
+    ]
+  },
+  "environment": {
+    "python": "3.10.22 (main, Oct 29 2026, 20:33:25) [GCC 14.3.0]",
+    "torch": "2.1.2+cu118",
+    "torchvision": "0.16.2+cu118",
+    "timm": "0.9.16",
+    "numpy": "1.23.5",
+    "opencv": "4.10.0",
+    "gpu": "NVIDIA GeForce RTX 3090"
+  },
+  "parameter_count": 35655469,
+  "scheduler": "Original exponential gamma=0.9; first step after epoch 20",
+  "checkpoint_policy": "Original Trainer: every epoch 20..80",
+  "autocast": false,
+  "optimizer_updates_enabled": true
+}

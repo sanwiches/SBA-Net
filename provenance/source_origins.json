@@ -1,0 +1,222 @@
+[
+  {
+    "destination": "src/config/ORSSD.yaml",
+    "source_archive_path": "sources/SBA-Net-NAMLab/config/ORSSD.yaml",
+    "sha256": "d430cd8e6d4f5e0668aba51cb55d2176fd0df1d0da3c08c4dd0952de46981f5d"
+  },
+  {
+    "destination": "src/core/data/data_loader_fetch2.py",
+    "source_archive_path": "sources/SBA-Net-NAMLab/core/data/data_loader_fetch2.py",
+    "sha256": "afc4c44d0b1c584aeef1dd5eb51c0265536153fe31da4f1a71525d9dae8ad424"
+  },
+  {
+    "destination": "src/core/data/data_loader_fetch3.py",
+    "source_archive_path": "sources/SBA-Net-NAMLab/core/data/data_loader_fetch3.py",
+    "sha256": "c11d95f8562a2f668bef3fa8500289bdbe074b084bb15a813448649d4e06d270"
+  },
+  {
+    "destination": "src/core/data/transform.py",
+    "source_archive_path": "sources/SBA-Net-NAMLab/core/data/transform.py",
+    "sha256": "53fdc607a197cdd714e627627ee439aa69f969451fadecf33c3b0ea8ee12cb9b"
+  },
+  {
+    "destination": "src/core/data/transform4cv2_fetch1.py",
+    "source_archive_path": "sources/SBA-Net-NAMLab/core/data/transform4cv2_fetch1.py",
+    "sha256": "37400bf1fec00c66e63cd927ed5403ca6670e7c64bc20193cc5acef9fef1af1a"
+  },
+  {
+    "destination": "src/core/data/transform4cv2_fetch2.py",
+    "source_archive_path": "sources/SBA-Net-NAMLab/core/data/transform4cv2_fetch2.py",
+    "sha256": "e2f4c9396f489e93d840fb4b2682128e7fa0ed18db747e284800876453507795"
+  },
+  {
+    "destination": "src/core/data/transform4cv2_fetch3.py",
+    "source_archive_path": "sources/SBA-Net-NAMLab/core/data/transform4cv2_fetch3.py",
+    "sha256": "be90781103dc32d8f6a29490cf96a579f53cd3a0cee2c575db497f957cedbf72"
+  },
+  {
+    "destination": "src/core/inference/infer.py",
+    "source_archive_path": "sources/SBA-Net-NAMLab/core/inference/infer.py",
+    "sha256": "91f3fb18d44110a150d9fa842d182b54c3dcdeb0dc2d364829ceb9627949705c"
+  },
+  {
+    "destination": "src/core/inference/infer_SSBANet_vgg16.py",
+    "source_archive_path": "sources/SBA-Net-NAMLab/core/inference/infer_SSBANet_vgg16.py",
+    "sha256": "afc4f9769ce7895fc4c1155de70ee9868cfee320cb2b7d1000090b6373e061f5"
+  },
+  {
+    "destination": "src/core/inference/infer_libs.py",
+    "source_archive_path": "sources/SBA-Net-NAMLab/core/inference/infer_libs.py",
+    "sha256": "980a8140ed65c7877b83d1e865a8933b01f7447738257030a1ffca2801b517db"
+  },
+  {
+    "destination": "src/core/libs/__init__.py",
+    "source_archive_path": "sources/SBA-Net-NAMLab/core/libs/__init__.py",
+    "sha256": "5679e0be868b9aaf2e32d4b521a6cafc2ea2b277ae8e9a72051bb8eac8b066eb"
+  },
+  {
+    "destination": "src/core/libs/flops_counter.py",
+    "source_archive_path": "sources/SBA-Net-NAMLab/core/libs/flops_counter.py",
+    "sha256": "eb7535ab801f3ad05b6f5ff1ccd5282485caea2b35ae5fc8f8f7a1d7697b5638"
+  },
+  {
+    "destination": "src/core/libs/imutils.py",
+    "source_archive_path": "sources/SBA-Net-NAMLab/core/libs/imutils.py",
+    "sha256": "75a67870a82146f4af85ec450f7532a2b92a28b06fa630b3740ac22e7b1c7a4e"
+  },
+  {
+    "destination": "src/core/libs/indexing.py",
+    "source_archive_path": "sources/SBA-Net-NAMLab/core/libs/indexing.py",
+    "sha256": "5bbcabf798c5c7c42c570781da9b70de72b08a8724cf29909a9b508f0a79d19f"
+  },
+  {
+    "destination": "src/core/libs/logger.py",
+    "source_archive_path": "sources/SBA-Net-NAMLab/core/libs/logger.py",
+    "sha256": "07b347a37a07c657171a0e64246ccf560ff103e3fb63b4092963874124e0a9aa"
+  },
+  {
+    "destination": "src/core/libs/metric.py",
+    "source_archive_path": "sources/SBA-Net-NAMLab/core/libs/metric.py",
+    "sha256": "094b8c1e3195d552522f039bebad3f05ed74910c5f4c0d504bd867d488c7ce86"
+  },
+  {
+    "destination": "src/core/libs/pyutils.py",
+    "source_archive_path": "sources/SBA-Net-NAMLab/core/libs/pyutils.py",
+    "sha256": "cd2a74a7016a2a88bdbb539a98e5a28d93fe0be1cf5db3160b51240cc2b5ee94"
+  },
+  {
+    "destination": "src/core/libs/tools.py",
+    "source_archive_path": "sources/SBA-Net-NAMLab/core/libs/tools.py",
+    "sha256": "48bf93559d7f16523e8f771f0b22b20bd1cb030cf0e5630654ce9b5898dea645"
+  },
+  {
+    "destination": "src/core/libs/torchutils.py",
+    "source_archive_path": "sources/SBA-Net-NAMLab/core/libs/torchutils.py",
+    "sha256": "f1c392a9775e18e2ce27b0366d7e45124f4eb2e2fb7d976857dd9793a1fcf0bc"
+  },
+  {
+    "destination": "src/core/train/make_boundary_label.py",
+    "source_archive_path": "sources/SBA-Net-NAMLab/core/train/make_boundary_label.py",
+    "sha256": "54807ad773c9ba8aa11658ce8a0ee349bd1445f840fc32fc5c17e0c0baceaf18"
+  },
+  {
+    "destination": "src/core/train/make_cam.py",
+    "source_archive_path": "sources/SBA-Net-NAMLab/core/train/make_cam.py",
+    "sha256": "937285e0c691d2143dd2446a233d31f5c4fa9514c614c17e3d965db5f622f674"
+  },
+  {
+    "destination": "src/core/train/train_cam.py",
+    "source_archive_path": "sources/SBA-Net-NAMLab/core/train/train_cam.py",
+    "sha256": "53e965ad03a0785db47fada0fa9909256d44f873dd0b9a500bbe33b07683de61"
+  },
+  {
+    "destination": "src/model/backbone/ResNet50.py",
+    "source_archive_path": "sources/SBA-Net-NAMLab/model/backbone/ResNet50.py",
+    "sha256": "afe9a1d5f0d379a3decf80fd99c5a0228aa074391ba20c9aa9401d14654bd3b5"
+  },
+  {
+    "destination": "src/model/backbone/VGG.py",
+    "source_archive_path": "sources/SBA-Net-NAMLab/model/backbone/VGG.py",
+    "sha256": "d1f93a4c8e89d90327a0aa29d4ccd92f40fae3569e73a3ea86c6ce8c9f9e1888"
+  },
+  {
+    "destination": "src/model/loss_function/bce_loss.py",
+    "source_archive_path": "sources/SBA-Net-NAMLab/model/loss_function/bce_loss.py",
+    "sha256": "13c1177d410c649afc18816fb9d833845c9b1cfbcabfd8f59e2aa7fc7d2c5ced"
+  },
+  {
+    "destination": "src/model/modules/model_libs.py",
+    "source_archive_path": "sources/SBA-Net-NAMLab/model/modules/model_libs.py",
+    "sha256": "5fbf19bc51e0ebfaa7fd092008a3bceb4d76897fc7834133767e514837c69d57"
+  },
+  {
+    "destination": "src/model/networks/SSBANet.py",
+    "source_archive_path": "sources/SBA-Net-NAMLab/model/networks/SSBANet.py",
+    "sha256": "cfd281a7d3a14a509a9e5c9256659bf8cbe955dc8a9eeac3cfc237b719c3a760"
+  },
+  {
+    "destination": "src/model/networks/resnet50_cam.py",
+    "source_archive_path": "sources/SBA-Net-NAMLab/model/networks/resnet50_cam.py",
+    "sha256": "e311ec507c06c1cce0a699b27987715315e7ddb73216eddddbbf34d80a1331bb"
+  },
+  {
+    "destination": "src/sbanet_swin/__init__.py",
+    "source_archive_path": "sources/SBA-Net-Swin-S1/payload/sbanet_swin/__init__.py",
+    "sha256": "0fbb63fac837625e10caf53d105a282a92b4a3464b9df2c4edcb3ba13594ec84"
+  },
+  {
+    "destination": "src/sbanet_swin/backbone.py",
+    "source_archive_path": "sources/SBA-Net-Swin-S1/payload/sbanet_swin/backbone.py",
+    "sha256": "79bff082264c38c72393ed09678f2b5731944504df28f7d2b2406701e58a7d96"
+  },
+  {
+    "destination": "src/sbanet_swin/legacy_losses.py",
+    "source_archive_path": "sources/SBA-Net-Swin-S1/payload/sbanet_swin/legacy_losses.py",
+    "sha256": "37f996fc083bd02588d70d9df801107b95850cfb0080ff2a970f211c2870ba29"
+  },
+  {
+    "destination": "src/sbanet_swin/legacy_modules.py",
+    "source_archive_path": "sources/SBA-Net-Swin-S1/payload/sbanet_swin/legacy_modules.py",
+    "sha256": "2d565bdb5f642e2dc0595007d20e708fe3be053a68df40093962b00b95d3a3c3"
+  },
+  {
+    "destination": "src/sbanet_swin/network.py",
+    "source_archive_path": "sources/SBA-Net-Swin-S1/payload/sbanet_swin/network.py",
+    "sha256": "7c0283780e2dbb7ac2f0a99ae5771b3f1b068b33fa22a68eb157bc06048d01f8"
+  },
+  {
+    "destination": "src/namlab/__init__.py",
+    "source_archive_path": "sources/SBA-Net-NAMLab/namlab/__init__.py",
+    "sha256": "710700a1c3e2b19365ef1dc93d33b912569245696695793fe9dcc0db872d200c"
+  },
+  {
+    "destination": "src/namlab/region_targets.py",
+    "source_archive_path": "sources/SBA-Net-NAMLab/namlab/region_targets.py",
+    "sha256": "18475bedd4d63e8114c240df8e17c06c628859c89d9a922a75a2139ff3bb3cc8"
+  },
+  {
+    "destination": "src/namlab/data.py",
+    "source_archive_path": "sources/SBA-Net-NAMLab/namlab/data.py",
+    "sha256": "315c15fee7c3faa1624bdedef9610fad00d14b08e31699f1b9776831671df576"
+  },
+  {
+    "destination": "src/namlab/losses.py",
+    "source_archive_path": "sources/SBA-Net-NAMLab/namlab/losses.py",
+    "sha256": "033d155b5db5f1fceb29289d137ad72c886ff9cbd1ea08fe9202cc6efd155683"
+  },
+  {
+    "destination": "src/config/S-EOR.yaml",
+    "source_archive_path": "sources/S1_dependency_0/config/S-EOR.yaml",
+    "sha256": "d430cd8e6d4f5e0668aba51cb55d2176fd0df1d0da3c08c4dd0952de46981f5d"
+  },
+  {
+    "destination": "src/config/config.py",
+    "source_archive_path": "sources/S1_dependency_0/config/config.py",
+    "sha256": "ebe2cdcdc6ef63db31f42e9ef638f3458438265c674af0fdd2a575a24ff84fa5"
+  },
+  {
+    "destination": "src/core/data/data_loader_fetch4.py",
+    "source_archive_path": "sources/S1_dependency_0/core/data/data_loader_fetch4.py",
+    "sha256": "ce4897e0e977abab1fb4bf6587c05666088e37270558b367d7e87ac931c768ba"
+  },
+  {
+    "destination": "src/core/data/transform4cv2_fetch4.py",
+    "source_archive_path": "sources/S1_dependency_0/core/data/transform4cv2_fetch4.py",
+    "sha256": "0256448579082e057434126f29370b44260a322a5d7ebc6dc7f1da50c775090a"
+  },
+  {
+    "destination": "src/core/train/train_libs.py",
+    "source_archive_path": "sources/S1_dependency_0/core/train/train_libs.py",
+    "sha256": "e5686e0069c60a17f785631890a7e495739ff340e8d721ee12b06be64627623e"
+  },
+  {
+    "destination": "src/core/train/trainer_SSBANet.py",
+    "source_archive_path": "sources/S1_dependency_0/core/train/trainer_SSBANet.py",
+    "sha256": "61ceb352e089d20a47786686b4eb63f172b6a1a8707b927749b74e0ca808d5e1"
+  },
+  {
+    "destination": "src/model/loss_function/train_loss.py",
+    "source_archive_path": "sources/S1_dependency_0/model/loss_function/train_loss.py",
+    "sha256": "ba7f855877c2d4a97f1e209b09fbf582349cb031fa5f9fbda17e6dda1a8dca80"
+  }
+]

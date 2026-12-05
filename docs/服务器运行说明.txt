@@ -1,0 +1,30 @@
+Swin-S2 + NAMLab：独立安装与真实单批次检查
+
+上传 S2_install_check_20261205.pyz 到 /home/data2/XintongHu/，无需解压。
+服务器逐行执行：
+
+cd /home/data2/XintongHu
+./SBA-Net-Swin-S1/envs/swin_tiny_s1/bin/python -I -S -B ./S2_install_check_20261205.pyz
+
+此包将：
+1. 核对已收到的1400张CPU复核报告和审计源码指纹。
+2. 仅在 /home/data2/XintongHu/SBA-Net-Swin-S2-NAMLab/ 建立独立副本及 exp/swin-s2-namlab-20261205 分支。
+3. 复制已有的ImageNet初始化权重、冻结边界和区域缓存；图像、涂鸦及gray仍为原路径只读访问。不会拿S1第80轮权重续训。
+4. 使用Conda离线--copy克隆S1环境至独立 envs/swin_s2_namlab，不安装新版本或改动S1环境。需要原服务器Conda可用；首次复制需要时间和至少20GiB空闲。
+5. 准备完成后重新采样GPU2—5。仅使用两次查询都空闲、无计算进程且至少23000MiB空闲的GPU；GPU1禁止。worker在初始化CUDA前再次核实。
+6. 执行真实B4前向/反向，对比零区域权重时原损失及其梯度，检查区域梯度、分支梯度和数据翻转。optimizer更新次数为0，不保存训练权重。
+
+不停止任何已有进程，不修改SBA-Net、Swin-S1、NESSBoundary、MiT-B1或现有NAMLab任务；不会自动启动80轮正式训练，也不会自动推送GitHub。所有新文件在独立S2目录和 /home/data2/XintongHu/S2-install-reports/ 内。
+
+结束时会打印 S2_INSTALL_RESULT_ZIP=...；请将该路径的ZIP下载并发回本聊天。无论通过、失败或暂无空闲GPU，都回传这个ZIP。
+若没有空闲GPU，独立目录和环境会保留，检查不启动。随后可在已建S2目录重试：
+
+cd /home/data2/XintongHu/SBA-Net-Swin-S2-NAMLab
+./envs/swin_s2_namlab/bin/python -I -B ./run_s2_check.py
+
+重试检查输出 S2_CHECK_RESULT_ZIP=...。无需重新安装环境。
+若当前Conda仅以shell函数可见但CONDA_EXE不可用，错误报告会指出；可用 --conda /绝对路径/conda 重新执行同一安装包。不要发送密码或私钥。
+
+包内本地验证：3项CPU损失/梯度数值测试、8项路径/复制/GPU门控测试，以及实际网络B1 CPU前向形状检查。本地PyTorch为2.8，目标S1环境为2.1.2+cu118；本地验证不能替代服务器真实B4 CUDA检查。
+
+源码同步入口 sync_s2_source.py 已准备。仅在真实检查通过并审阅本轮结果后再执行；它会核对personal地址、精确目标分支、源代码提交与通过的检查，并拒绝数据、环境、缓存或权重入Git。当前尚无S2正式评价JSON。

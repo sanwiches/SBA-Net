@@ -1,0 +1,12 @@
+{
+  "state": "passed",
+  "finished_at": "2026-12-05T21:23:10.148065+08:00",
+  "images_checked": 1400,
+  "identical_sample_pairs": 5600,
+  "caches_verified": 1400,
+  "selected_hierarchy_pairs_checked": 2800,
+  "s1_frozen_boundary_digest": "95256d785e435d1915e250506a8038c9351818d55559c583c1277854091de7eb",
+  "full_hierarchy_nesting_checked": false,
+  "training_started": false,
+  "optimizer_updates": 0
+}

@@ -1,0 +1,72 @@
+{
+  "scope": "Local checks only; server S2 environment clone and real B4 CUDA batch are not yet executed.",
+  "guard_tests": 8,
+  "numeric_tests": 3,
+  "numerical_runtime": {
+    "torch": "2.8.0+cu129",
+    "device": "cpu",
+    "matches_server_S1_torch": false
+  },
+  "full_network_local_check": {
+    "device": "cpu",
+    "pretrained": false,
+    "batch_size": 1,
+    "size": 352,
+    "feature_shapes": [
+      [
+        1,
+        64,
+        352,
+        352
+      ],
+      [
+        1,
+        128,
+        176,
+        176
+      ],
+      [
+        1,
+        256,
+        88,
+        88
+      ],
+      [
+        1,
+        512,
+        44,
+        44
+      ],
+      [
+        1,
+        512,
+        22,
+        22
+      ]
+    ],
+    "output_shapes": [
+      [
+        1,
+        1,
+        352,
+        352
+      ],
+      [
+        1,
+        1,
+        352,
+        352
+      ]
+    ],
+    "parameter_count": 35655469,
+    "unused_parameter_tensors": 42,
+    "status": "passed"
+  },
+  "remote_required": {
+    "python": "3.10",
+    "torch": "2.1.2+cu118",
+    "batch_size": 4,
+    "forward_backward": "not_run",
+    "optimizer_updates": 0
+  }
+}
