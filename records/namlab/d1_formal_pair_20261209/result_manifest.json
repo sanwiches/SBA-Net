@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "archive_date": "2026-12-09",
+  "experiment": "SBA-Net MiT-B1 + NAMLab D1 paired experiment",
+  "archive_status": "partial_metadata_archive",
+  "archive_source": "Values transcribed from the user's server terminal output in this conversation; raw server files have not been independently downloaded in this session.",
+  "repository": "sanwiches/SBA-Net",
+  "branch": "exp/namlab-region-20261204",
+  "server_project_root": "/home/data2/XintongHu/SBA-Net-MiTB1-NAMLab-D1",
+  "training": {
+    "B1": {
+      "state": "complete",
+      "run_id": "train_B1_20261205T112951Z_3376c1c5",
+      "run_path": "/home/data2/XintongHu/SBA-Net-MiTB1-NAMLab-D1/runs/d1/train_B1_20261205T112951Z_3376c1c5",
+      "config": {
+        "group": "B1",
+        "region_weights": [
+          0,
+          0,
+          0
+        ],
+        "seed": 10,
+        "epochs": 80,
+        "batch_size": 4,
+        "input_size": 352,
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.0001,
+          "weight_decay": 0.0005
+        },
+        "scheduler": {
+          "name": "exponential",
+          "gamma": 0.9,
+          "step_after_saved_epoch": true
+        }
+      },
+      "checkpoint_sha256": "d1501cb6c3dbe898db645ba439a572cbf1db0722cb37c9b0e534967737384ef2"
+    },
+    "R1": {
+      "state": "complete",
+      "run_id": "train_R1_20261205T174213Z_d33c3689",
+      "run_path": "/home/data2/XintongHu/SBA-Net-MiTB1-NAMLab-D1/runs/d1/train_R1_20261205T174213Z_d33c3689",
+      "config": {
+        "group": "R1",
+        "region_weights": [
+          0.1,
+          0.15,
+          0.25
+        ],
+        "seed": 10,
+        "epochs": 80,
+        "batch_size": 4,
+        "input_size": 352,
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.0001,
+          "weight_decay": 0.0005
+        },
+        "scheduler": {
+          "name": "exponential",
+          "gamma": 0.9,
+          "step_after_saved_epoch": true
+        }
+      },
+      "checkpoint_sha256": "7860aa13dcd611de1d8f7cfc45dd8b25efd17a1b2743a879654d9f94b0ee2142"
+    },
+    "paired_audit": {
+      "config_differences_only": [
+        "group",
+        "region_weights"
+      ],
+      "epoch_data_trace_count": {
+        "B1": 80,
+        "R1": 80
+      },
+      "all_80_epoch_data_order_fingerprints_identical": true,
+      "gt_fingerprint_equal": true,
+      "gt_fingerprint_sha256": "85ffb2a32b3319bab624adce8788e2b1868abb9fad51a48a964858db56785b94",
+      "shared_provenance_fingerprints_equal": {
+        "implementation_sha256": true,
+        "initial_model_state_sha256": true,
+        "model_sources_lock_sha256": true,
+        "inputs_lock_sha256": true,
+        "preparation_lock_sha256": true,
+        "pretrained_sha256": true,
+        "environment_snapshot_sha256": true
+      },
+      "inference_checkpoint_hash_matches_training_report": true
+    }
+  },
+  "evaluation": {
+    "test_images": 600,
+    "B1": {
+      "run_id": "evaluation_B1_20261209T074641Z_8fb02743",
+      "run_path": "/home/data2/XintongHu/SBA-Net-MiTB1-NAMLab-D1/runs/d1/evaluation_B1_20261209T074641Z_8fb02743",
+      "state": "complete",
+      "prediction_png_count": 600
+    },
+    "R1": {
+      "run_id": "evaluation_R1_20261209T075810Z_2c660192",
+      "run_path": "/home/data2/XintongHu/SBA-Net-MiTB1-NAMLab-D1/runs/d1/evaluation_R1_20261209T075810Z_2c660192",
+      "state": "complete",
+      "prediction_png_count": 600
+    },
+    "evaluator_environment": {
+      "python": "3.10.22",
+      "pysodmetrics": "1.6.2",
+      "numpy": "1.24.4",
+      "scipy": "1.10.1",
+      "Pillow": "9.5.0",
+      "opencv": "4.8.1",
+      "source_sha256": {
+        "sod_metrics.py": "fc1dff11f35bf18036e6c96be091e54080ae4e22985a93cd3edfe733d0ea7d65",
+        "utils.py": "3832e08e013c53d602ca63924c857d36ace1cdff58e28d879fb79b19ef9eecd9"
+      }
+    }
+  },
+  "metrics": {
+    "B1": {
+      "Images": 600,
+      "S-measure": 0.8685193670586874,
+      "Weighted-F": 0.7771469508008662,
+      "Fmax": 0.81823868770141,
+      "Favg": 0.8020543120251376,
+      "F-adaptive": 0.7175995195368934,
+      "Emax": 0.9388501494089699,
+      "Eavg": 0.9287257217152123,
+      "E-adaptive": 0.8843965831071796,
+      "MAE": 0.011347448627689554
+    },
+    "R1": {
+      "Images": 600,
+      "S-measure": 0.8521325533012333,
+      "Weighted-F": 0.689061619066061,
+      "Fmax": 0.808388901622067,
+      "Favg": 0.7788445550682184,
+      "F-adaptive": 0.662481938611661,
+      "Emax": 0.9356237035975334,
+      "Eavg": 0.9171330358138918,
+      "E-adaptive": 0.8533461871472056,
+      "MAE": 0.015633471890558553
+    }
+  },
+  "comparison": {
+    "control": "B1",
+    "region": "R1",
+    "delta_region_minus_control": {
+      "S-measure": -0.0163868137574541,
+      "Weighted-F": -0.08808533173480515,
+      "Fmax": -0.009849786079342948,
+      "Favg": -0.02320975695691918,
+      "F-adaptive": -0.055117580925232335,
+      "Emax": -0.0032264458114364958,
+      "Eavg": -0.011592685901320454,
+      "E-adaptive": -0.031050395959974053,
+      "MAE": 0.004286023262868999
+    },
+    "control_checkpoint_sha256": "d1501cb6c3dbe898db645ba439a572cbf1db0722cb37c9b0e534967737384ef2",
+    "region_checkpoint_sha256": "7860aa13dcd611de1d8f7cfc45dd8b25efd17a1b2743a879654d9f94b0ee2142"
+  },
+  "check_batch_audit": {
+    "batch_ids": [
+      "0996",
+      "0486",
+      "0871",
+      "1574"
+    ],
+    "same_batch_ids": true,
+    "original_loss_value_equal_for_both_checks": true,
+    "original_logit_gradients_equal_for_both_checks": true,
+    "B1_auxiliary_weighted_loss": 0,
+    "R1_auxiliary_weighted_loss": 0.4820973873138428,
+    "B1_auxiliary_raw_BCE": [
+      0.9537824988365173,
+      0.9673733711242676,
+      0.9664533138275146
+    ],
+    "R1_auxiliary_raw_BCE": [
+      0.9537824988365173,
+      0.9673728942871094,
+      0.9664527177810669
+    ]
+  },
+  "interpretation": "On this single paired 600-image evaluation, R1 is lower than B1 on all reported higher-is-better metrics and has higher MAE. The largest absolute reported drop is Weighted-F (-0.0880853). This is an observed result for this run pair, not a multi-seed statistical conclusion.",
+  "not_yet_archived_or_verified": [
+    "The D1-specific source tree and exact run-time code commit have not been verified from the server repository metadata.",
+    "The GitHub branch tree contains NAMLab modules and pair-training tools but no d1/ directory or evaluate_d1.py.",
+    "The two checkpoint binaries are not included; only their SHA-256 values and server paths are recorded.",
+    "The 1,200 prediction PNG files are not included; they remain in the server evaluation directories.",
+    "The complete resolved.json, train_complete.json, metrics.json, comparison.json, metric_provenance.json, curves.json and training logs have not been copied byte-for-byte from the server."
+  ]
+}
