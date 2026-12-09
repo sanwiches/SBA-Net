@@ -1,0 +1,11 @@
+[
+  {
+    "epoch": 20,
+    "filename": "20-ckpt.pth",
+    "bytes": 421077072,
+    "sha256": "0cd5235e2edd3bf0cc5f1e7b8f80a2ef57a78441f0374aeb4945d4cc385b4df7",
+    "optimizer_updates": 7000,
+    "lr_saved": 0.0001,
+    "saved_before_scheduler_step": true
+  }
+]
