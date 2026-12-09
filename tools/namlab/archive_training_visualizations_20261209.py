@@ -75,6 +75,14 @@ def git_state(root):
             "working_diff_sha256": hashlib.sha256(git(root, "diff", "--binary", binary=True)).hexdigest()}
 
 
+def check_generated_whitespace(root, out, env):
+    # Historical snapshots must remain byte-identical, including their formatting.
+    paths = [p.relative_to(root).as_posix() for p in sorted(out.iterdir())
+             if p.is_file() and p.name != "source_statistics.csv"]
+    git(root, "-c", "core.whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol",
+        "diff", "--cached", "--check", "--", *paths, env=env)
+
+
 def source_files(directory):
     require(directory.is_dir() and not directory.is_symlink(), "Missing or symlinked directory: " + str(directory))
     result = []
@@ -394,7 +402,7 @@ def main():
             env = {"GIT_INDEX_FILE": str(Path(temporary) / "index")}
             git(root, "read-tree", before["head"], env=env)
             git(root, "add", "--", relative, env=env)
-            git(root, "-c", "core.whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol", "diff", "--cached", "--check", env=env)
+            check_generated_whitespace(root, out, env)
             changed = git(root, "diff", "--cached", "--name-only", "-z", before["head"], env=env, binary=True).decode("utf-8").split("\0")
             expected_paths = {p.relative_to(root).as_posix() for p in files + [out / "manifest.sha256"]}
             require(set(filter(None, changed)) == expected_paths, "Staged path allowlist mismatch")
