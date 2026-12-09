@@ -1,0 +1,16 @@
+{
+  "archive": "records/namlab/training_visualization_analysis_20261209T120530Z_9da04925",
+  "source_git_state": {
+    "head": "25dd9b1617ab215b5558a914dbbcd0c98e3288f4",
+    "branch": "exp/namlab-region-20261204",
+    "staged_sha256": "e6eba6339582de8a7d82ba62c693aba9448a089c7983bc3ee46458800645944e",
+    "working_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "archive_manifest_verified": true,
+  "source_inputs_verified": 2855,
+  "missing_temporary_runner_verified_from_archived_copy": [],
+  "historical_snapshots_preserved_byte_for_byte": true,
+  "format_check_scope": "Generated top-level analysis files and new completion script; copied historical snapshots excluded",
+  "original_failure": "prior_test600/ANALYSIS.md: new blank line at EOF",
+  "existing_analysis_regenerated": false
+}

@@ -1,0 +1,11 @@
+{
+  "training_images": 1400,
+  "selected_visualizations": 12,
+  "level_distribution": {
+    "(15, 30, 45)": 1399,
+    "(10, 20, 30)": 1
+  },
+  "all_cases_directory": "/home/data2/XintongHu/SBA-Net-NAMLab/runs/namlab_visualization_test1400_20261209/cases",
+  "selected_cases_directory": "/home/data2/XintongHu/SBA-Net-NAMLab/records/namlab/training_visualization_test1400_20261209/cases",
+  "uses_dense_gt": false
+}

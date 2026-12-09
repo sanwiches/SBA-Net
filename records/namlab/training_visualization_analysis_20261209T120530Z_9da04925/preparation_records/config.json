@@ -1,0 +1,23 @@
+{
+  "code_commit": "2e7232043bcf40d78bb54e51d504191a75a3a0e6",
+  "baseline_commit": "ef0a10717683a2781c04c575b3ef1fd894b10829",
+  "input_lock_sha256": "293e51f973fb56b5e0eea1ab6bc5f319bd411ea2884d28da26c8f622944c9d9b",
+  "input_lock_source_report_sha256": "da4afba1532b7dcb2b11b2322e95303906ebe3f86eba6294a3d79befe89fae36",
+  "dataset_root": "/home/data2/XintongHu/SBA-Net/datasets/SBA-Net_S-EOR/inspection_extracted_v1/S-EOR",
+  "region_directory": "/home/data2/XintongHu/GeleNet/experiments/namlab_eorrssd_tuned_20261119/regions",
+  "prepare_targets": true,
+  "size": 352,
+  "environment": {
+    "python": "3.8.20 (default, Oct  3 2024, 15:24:27) \n[GCC 11.2.0]",
+    "executable": "/home/data2/XintongHu/GeleNet/envs/sbanet_repro/bin/python",
+    "numpy": "1.23.5",
+    "opencv": "4.12.0",
+    "scipy": "1.10.1"
+  },
+  "model_imported": false,
+  "dense_gt_used": false,
+  "full_hierarchy_nesting_checked": false,
+  "baseline_sources_equal": 41,
+  "tool_sha256": "450a3e25071649ec9c0c335fbec62fa5737cdf78db3843cfcf1503b28fab3ffc",
+  "propagation_sha256": "18475bedd4d63e8114c240df8e17c06c628859c89d9a922a75a2139ff3bb3cc8"
+}

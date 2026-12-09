@@ -1,0 +1,121 @@
+{
+  "created_at": "2026-12-09T15:38:17.706190+08:00",
+  "experiment": "B1/R1 NAMLab loss fusion",
+  "test_images": 600,
+  "dataset": "/home/data2/XintongHu/SBA-Net/datasets/SBA-Net_S-EOR/inspection_extracted_v1/S-EOR",
+  "model": "SSBANet_Vgg16",
+  "input_size": [
+    352,
+    352
+  ],
+  "normalization": "S-EOR mean/std",
+  "output": "sigmoid(sal_map)",
+  "resize": "bilinear, align_corners=False",
+  "multi_scale": false,
+  "flip": false,
+  "prediction_export_per_image_minmax": false,
+  "metric_prediction_normalization": "PySODMetrics prepare_data: per-image Min-Max",
+  "metric_gt_normalization": "PySODMetrics prepare_data: gt > 128",
+  "metric_package": "PySODMetrics 1.6.2",
+  "Fmeasure_beta": 0.3,
+  "inference": {
+    "B1": {
+      "group": "B1",
+      "images": 600,
+      "state": "completed",
+      "checkpoint": "/home/data2/XintongHu/SBA-Net-NAMLab/runs/train_pair_20261205T035828Z_8b758a0c/B1/checkpoints/80-ckpt.pth",
+      "checkpoint_sha256": "c7e8c6f836634e542e6b9f97736834d398a193180f5af365929ab893df40070d",
+      "strict_loading": true,
+      "model": "SSBANet_Vgg16",
+      "input_size": [
+        352,
+        352
+      ],
+      "normalization_mean": [
+        0.3627201020717621,
+        0.3902510702610016,
+        0.371105432510376
+      ],
+      "normalization_std": [
+        0.10047031193971634,
+        0.09104949980974197,
+        0.08639941364526749
+      ],
+      "output": "/home/data2/XintongHu/SBA-Net-NAMLab/runs/train_pair_20261205T035828Z_8b758a0c/evaluation_test600_20261209/B1/predictions",
+      "gpu": "NVIDIA GeForce RTX 3090",
+      "inference_seconds": 39.26839733123779,
+      "mean_seconds_per_image": 0.05620192726453145,
+      "align_corners": false,
+      "sigmoid": true,
+      "per_image_minmax": false
+    },
+    "R1": {
+      "group": "R1",
+      "images": 600,
+      "state": "completed",
+      "checkpoint": "/home/data2/XintongHu/SBA-Net-NAMLab/runs/train_pair_20261205T035828Z_8b758a0c/R1/checkpoints/80-ckpt.pth",
+      "checkpoint_sha256": "92be6791472af2781a2cb55851132d356de599545248dd0c01b236879a9b746b",
+      "strict_loading": true,
+      "model": "SSBANet_Vgg16",
+      "input_size": [
+        352,
+        352
+      ],
+      "normalization_mean": [
+        0.3627201020717621,
+        0.3902510702610016,
+        0.371105432510376
+      ],
+      "normalization_std": [
+        0.10047031193971634,
+        0.09104949980974197,
+        0.08639941364526749
+      ],
+      "output": "/home/data2/XintongHu/SBA-Net-NAMLab/runs/train_pair_20261205T035828Z_8b758a0c/evaluation_test600_20261209/R1/predictions",
+      "gpu": "NVIDIA GeForce RTX 3090",
+      "inference_seconds": 39.14089584350586,
+      "mean_seconds_per_image": 0.05613163471221924,
+      "align_corners": false,
+      "sigmoid": true,
+      "per_image_minmax": false
+    }
+  },
+  "results": {
+    "Historical_recomputed": {
+      "Images": 600,
+      "S-measure": 0.8639249584168213,
+      "Weighted-F": 0.7520505327974779,
+      "Fmax": 0.8199039824540273,
+      "Favg": 0.8006551059014821,
+      "F-adaptive": 0.7277007903060728,
+      "Emax": 0.9385204689121842,
+      "Eavg": 0.9286532032296413,
+      "E-adaptive": 0.8894632243004821,
+      "MAE": 0.015138107948315853
+    },
+    "B1": {
+      "Images": 600,
+      "S-measure": 0.8650464744265342,
+      "Weighted-F": 0.7760617106831691,
+      "Fmax": 0.8196832248254856,
+      "Favg": 0.8044697136901744,
+      "F-adaptive": 0.7157218065093048,
+      "Emax": 0.9377709842004991,
+      "Eavg": 0.9242299370855656,
+      "E-adaptive": 0.8820940384133958,
+      "MAE": 0.014046821339994721
+    },
+    "R1": {
+      "Images": 600,
+      "S-measure": 0.8625930605888558,
+      "Weighted-F": 0.7344396825178117,
+      "Fmax": 0.8105703468653137,
+      "Favg": 0.7754520305785166,
+      "F-adaptive": 0.6403056663305957,
+      "Emax": 0.9331004854988072,
+      "Eavg": 0.9138271063923072,
+      "E-adaptive": 0.8298635281648611,
+      "MAE": 0.01552571808349791
+    }
+  }
+}

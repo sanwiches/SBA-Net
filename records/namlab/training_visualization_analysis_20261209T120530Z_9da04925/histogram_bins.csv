@@ -1,0 +1,81 @@
+metric,bin_left,bin_right,count
+Slot 1 coverage,0.0,0.05,61
+Slot 1 coverage,0.05,0.1,17
+Slot 1 coverage,0.1,0.15000000000000002,17
+Slot 1 coverage,0.15000000000000002,0.2,18
+Slot 1 coverage,0.2,0.25,21
+Slot 1 coverage,0.25,0.30000000000000004,19
+Slot 1 coverage,0.30000000000000004,0.35000000000000003,19
+Slot 1 coverage,0.35000000000000003,0.4,23
+Slot 1 coverage,0.4,0.45,19
+Slot 1 coverage,0.45,0.5,24
+Slot 1 coverage,0.5,0.55,23
+Slot 1 coverage,0.55,0.6000000000000001,29
+Slot 1 coverage,0.6000000000000001,0.65,32
+Slot 1 coverage,0.65,0.7000000000000001,36
+Slot 1 coverage,0.7000000000000001,0.75,56
+Slot 1 coverage,0.75,0.8,92
+Slot 1 coverage,0.8,0.8500000000000001,149
+Slot 1 coverage,0.8500000000000001,0.9,248
+Slot 1 coverage,0.9,0.9500000000000001,282
+Slot 1 coverage,0.9500000000000001,1.0,215
+Slot 2 coverage,0.0,0.05,47
+Slot 2 coverage,0.05,0.1,14
+Slot 2 coverage,0.1,0.15000000000000002,4
+Slot 2 coverage,0.15000000000000002,0.2,13
+Slot 2 coverage,0.2,0.25,7
+Slot 2 coverage,0.25,0.30000000000000004,6
+Slot 2 coverage,0.30000000000000004,0.35000000000000003,11
+Slot 2 coverage,0.35000000000000003,0.4,13
+Slot 2 coverage,0.4,0.45,12
+Slot 2 coverage,0.45,0.5,18
+Slot 2 coverage,0.5,0.55,29
+Slot 2 coverage,0.55,0.6000000000000001,34
+Slot 2 coverage,0.6000000000000001,0.65,65
+Slot 2 coverage,0.65,0.7000000000000001,106
+Slot 2 coverage,0.7000000000000001,0.75,121
+Slot 2 coverage,0.75,0.8,160
+Slot 2 coverage,0.8,0.8500000000000001,202
+Slot 2 coverage,0.8500000000000001,0.9,240
+Slot 2 coverage,0.9,0.9500000000000001,179
+Slot 2 coverage,0.9500000000000001,1.0,119
+Slot 3 coverage,0.0,0.05,42
+Slot 3 coverage,0.05,0.1,11
+Slot 3 coverage,0.1,0.15000000000000002,5
+Slot 3 coverage,0.15000000000000002,0.2,7
+Slot 3 coverage,0.2,0.25,6
+Slot 3 coverage,0.25,0.30000000000000004,8
+Slot 3 coverage,0.30000000000000004,0.35000000000000003,13
+Slot 3 coverage,0.35000000000000003,0.4,11
+Slot 3 coverage,0.4,0.45,17
+Slot 3 coverage,0.45,0.5,32
+Slot 3 coverage,0.5,0.55,59
+Slot 3 coverage,0.55,0.6000000000000001,74
+Slot 3 coverage,0.6000000000000001,0.65,94
+Slot 3 coverage,0.65,0.7000000000000001,129
+Slot 3 coverage,0.7000000000000001,0.75,139
+Slot 3 coverage,0.75,0.8,168
+Slot 3 coverage,0.8,0.8500000000000001,172
+Slot 3 coverage,0.8500000000000001,0.9,177
+Slot 3 coverage,0.9,0.9500000000000001,152
+Slot 3 coverage,0.9500000000000001,1.0,84
+Slot 3 minus slot 1 coverage,-1.0,-0.9,0
+Slot 3 minus slot 1 coverage,-0.9,-0.8,0
+Slot 3 minus slot 1 coverage,-0.8,-0.7,0
+Slot 3 minus slot 1 coverage,-0.7,-0.6,0
+Slot 3 minus slot 1 coverage,-0.6,-0.5,0
+Slot 3 minus slot 1 coverage,-0.5,-0.3999999999999999,4
+Slot 3 minus slot 1 coverage,-0.3999999999999999,-0.29999999999999993,49
+Slot 3 minus slot 1 coverage,-0.29999999999999993,-0.19999999999999996,130
+Slot 3 minus slot 1 coverage,-0.19999999999999996,-0.09999999999999998,278
+Slot 3 minus slot 1 coverage,-0.09999999999999998,0.0,649
+Slot 3 minus slot 1 coverage,0.0,0.10000000000000009,107
+Slot 3 minus slot 1 coverage,0.10000000000000009,0.20000000000000018,41
+Slot 3 minus slot 1 coverage,0.20000000000000018,0.30000000000000004,32
+Slot 3 minus slot 1 coverage,0.30000000000000004,0.40000000000000013,33
+Slot 3 minus slot 1 coverage,0.40000000000000013,0.5,24
+Slot 3 minus slot 1 coverage,0.5,0.6000000000000001,18
+Slot 3 minus slot 1 coverage,0.6000000000000001,0.7000000000000002,14
+Slot 3 minus slot 1 coverage,0.7000000000000002,0.8,11
+Slot 3 minus slot 1 coverage,0.8,0.9000000000000001,4
+Slot 3 minus slot 1 coverage,0.9000000000000001,1.0,6

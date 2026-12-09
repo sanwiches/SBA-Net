@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="850" viewBox="0 0 1200 850">
+<rect width="1200" height="850" fill="white"/>
+<g font-family="Arial,sans-serif" fill="#202b38">
+<text x="45" y="30" font-size="22">NAMLab frozen training supervision: descriptive distributions</text>
+<text x="75" y="70" font-size="18">Slot 1 coverage</text>
+<path d="M 75 90 v 250 h 460" fill="none" stroke="#677788"/>
+<text x="75" y="105" font-size="13">Count (peak=282)</text>
+<rect x="75" y="294.5744680851064" width="20" height="45.42553191489362" fill="#277da8"/>
+<rect x="98" y="327.3404255319149" width="20" height="12.659574468085106" fill="#277da8"/>
+<rect x="121" y="327.3404255319149" width="20" height="12.659574468085106" fill="#277da8"/>
+<rect x="144" y="326.59574468085106" width="20" height="13.404255319148936" fill="#277da8"/>
+<rect x="167" y="324.36170212765956" width="20" height="15.638297872340425" fill="#277da8"/>
+<rect x="190" y="325.8510638297872" width="20" height="14.148936170212766" fill="#277da8"/>
+<rect x="213" y="325.8510638297872" width="20" height="14.148936170212766" fill="#277da8"/>
+<rect x="236" y="322.8723404255319" width="20" height="17.127659574468087" fill="#277da8"/>
+<rect x="259" y="325.8510638297872" width="20" height="14.148936170212766" fill="#277da8"/>
+<rect x="282" y="322.1276595744681" width="20" height="17.872340425531913" fill="#277da8"/>
+<rect x="305" y="322.8723404255319" width="20" height="17.127659574468087" fill="#277da8"/>
+<rect x="328" y="318.40425531914894" width="20" height="21.595744680851062" fill="#277da8"/>
+<rect x="351" y="316.17021276595744" width="20" height="23.829787234042552" fill="#277da8"/>
+<rect x="374" y="313.1914893617021" width="20" height="26.80851063829787" fill="#277da8"/>
+<rect x="397" y="298.29787234042556" width="20" height="41.702127659574465" fill="#277da8"/>
+<rect x="420" y="271.48936170212767" width="20" height="68.51063829787235" fill="#277da8"/>
+<rect x="443" y="229.04255319148936" width="20" height="110.95744680851064" fill="#277da8"/>
+<rect x="466" y="155.31914893617022" width="20" height="184.68085106382978" fill="#277da8"/>
+<rect x="489" y="130.0" width="20" height="210.0" fill="#277da8"/>
+<rect x="512" y="179.89361702127658" width="20" height="160.10638297872342" fill="#277da8"/>
+<text x="65" y="363" font-size="13">0.00</text>
+<text x="180.0" y="363" font-size="13">0.25</text>
+<text x="295.0" y="363" font-size="13">0.50</text>
+<text x="410.0" y="363" font-size="13">0.75</text>
+<text x="525" y="363" font-size="13">1.00</text>
+<text x="75" y="390" font-size="13">1400 images; fraction of 352 x 352 grid</text>
+<text x="665" y="70" font-size="18">Slot 2 coverage</text>
+<path d="M 665 90 v 250 h 460" fill="none" stroke="#677788"/>
+<text x="665" y="105" font-size="13">Count (peak=240)</text>
+<rect x="665" y="298.875" width="20" height="41.125" fill="#277da8"/>
+<rect x="688" y="327.75" width="20" height="12.25" fill="#277da8"/>
+<rect x="711" y="336.5" width="20" height="3.5" fill="#277da8"/>
+<rect x="734" y="328.625" width="20" height="11.375" fill="#277da8"/>
+<rect x="757" y="333.875" width="20" height="6.125" fill="#277da8"/>
+<rect x="780" y="334.75" width="20" height="5.25" fill="#277da8"/>
+<rect x="803" y="330.375" width="20" height="9.625" fill="#277da8"/>
+<rect x="826" y="328.625" width="20" height="11.375" fill="#277da8"/>
+<rect x="849" y="329.5" width="20" height="10.5" fill="#277da8"/>
+<rect x="872" y="324.25" width="20" height="15.75" fill="#277da8"/>
+<rect x="895" y="314.625" width="20" height="25.375" fill="#277da8"/>
+<rect x="918" y="310.25" width="20" height="29.75" fill="#277da8"/>
+<rect x="941" y="283.125" width="20" height="56.875" fill="#277da8"/>
+<rect x="964" y="247.25" width="20" height="92.75" fill="#277da8"/>
+<rect x="987" y="234.125" width="20" height="105.875" fill="#277da8"/>
+<rect x="1010" y="200.0" width="20" height="140.0" fill="#277da8"/>
+<rect x="1033" y="163.25" width="20" height="176.75" fill="#277da8"/>
+<rect x="1056" y="130.0" width="20" height="210.0" fill="#277da8"/>
+<rect x="1079" y="183.375" width="20" height="156.625" fill="#277da8"/>
+<rect x="1102" y="235.875" width="20" height="104.125" fill="#277da8"/>
+<text x="655" y="363" font-size="13">0.00</text>
+<text x="770.0" y="363" font-size="13">0.25</text>
+<text x="885.0" y="363" font-size="13">0.50</text>
+<text x="1000.0" y="363" font-size="13">0.75</text>
+<text x="1115" y="363" font-size="13">1.00</text>
+<text x="665" y="390" font-size="13">1400 images; fraction of 352 x 352 grid</text>
+<text x="75" y="455" font-size="18">Slot 3 coverage</text>
+<path d="M 75 475 v 250 h 460" fill="none" stroke="#677788"/>
+<text x="75" y="490" font-size="13">Count (peak=177)</text>
+<rect x="75" y="675.1694915254237" width="20" height="49.83050847457627" fill="#277da8"/>
+<rect x="98" y="711.9491525423729" width="20" height="13.05084745762712" fill="#277da8"/>
+<rect x="121" y="719.0677966101695" width="20" height="5.932203389830509" fill="#277da8"/>
+<rect x="144" y="716.6949152542373" width="20" height="8.305084745762711" fill="#277da8"/>
+<rect x="167" y="717.8813559322034" width="20" height="7.11864406779661" fill="#277da8"/>
+<rect x="190" y="715.5084745762712" width="20" height="9.491525423728813" fill="#277da8"/>
+<rect x="213" y="709.5762711864406" width="20" height="15.423728813559322" fill="#277da8"/>
+<rect x="236" y="711.9491525423729" width="20" height="13.05084745762712" fill="#277da8"/>
+<rect x="259" y="704.8305084745763" width="20" height="20.16949152542373" fill="#277da8"/>
+<rect x="282" y="687.0338983050848" width="20" height="37.96610169491525" fill="#277da8"/>
+<rect x="305" y="655.0" width="20" height="70.0" fill="#277da8"/>
+<rect x="328" y="637.2033898305085" width="20" height="87.79661016949153" fill="#277da8"/>
+<rect x="351" y="613.4745762711864" width="20" height="111.52542372881356" fill="#277da8"/>
+<rect x="374" y="571.9491525423729" width="20" height="153.05084745762713" fill="#277da8"/>
+<rect x="397" y="560.0847457627119" width="20" height="164.91525423728814" fill="#277da8"/>
+<rect x="420" y="525.6779661016949" width="20" height="199.32203389830508" fill="#277da8"/>
+<rect x="443" y="520.9322033898305" width="20" height="204.0677966101695" fill="#277da8"/>
+<rect x="466" y="515.0" width="20" height="210.0" fill="#277da8"/>
+<rect x="489" y="544.6610169491526" width="20" height="180.33898305084745" fill="#277da8"/>
+<rect x="512" y="625.3389830508474" width="20" height="99.66101694915254" fill="#277da8"/>
+<text x="65" y="748" font-size="13">0.00</text>
+<text x="180.0" y="748" font-size="13">0.25</text>
+<text x="295.0" y="748" font-size="13">0.50</text>
+<text x="410.0" y="748" font-size="13">0.75</text>
+<text x="525" y="748" font-size="13">1.00</text>
+<text x="75" y="775" font-size="13">1400 images; fraction of 352 x 352 grid</text>
+<text x="665" y="455" font-size="18">Slot 3 minus slot 1 coverage</text>
+<path d="M 665 475 v 250 h 460" fill="none" stroke="#677788"/>
+<text x="665" y="490" font-size="13">Count (peak=649)</text>
+<rect x="665" y="725.0" width="20" height="0.0" fill="#277da8"/>
+<rect x="688" y="725.0" width="20" height="0.0" fill="#277da8"/>
+<rect x="711" y="725.0" width="20" height="0.0" fill="#277da8"/>
+<rect x="734" y="725.0" width="20" height="0.0" fill="#277da8"/>
+<rect x="757" y="725.0" width="20" height="0.0" fill="#277da8"/>
+<rect x="780" y="723.7057010785825" width="20" height="1.2942989214175655" fill="#277da8"/>
+<rect x="803" y="709.1448382126348" width="20" height="15.855161787365176" fill="#277da8"/>
+<rect x="826" y="682.9352850539291" width="20" height="42.06471494607088" fill="#277da8"/>
+<rect x="849" y="635.0462249614792" width="20" height="89.9537750385208" fill="#277da8"/>
+<rect x="872" y="515.0" width="20" height="210.0" fill="#277da8"/>
+<rect x="895" y="690.3775038520802" width="20" height="34.622496147919875" fill="#277da8"/>
+<rect x="918" y="711.73343605547" width="20" height="13.266563944530047" fill="#277da8"/>
+<rect x="941" y="714.6456086286595" width="20" height="10.354391371340524" fill="#277da8"/>
+<rect x="964" y="714.3220338983051" width="20" height="10.677966101694915" fill="#277da8"/>
+<rect x="987" y="717.2342064714946" width="20" height="7.765793528505393" fill="#277da8"/>
+<rect x="1010" y="719.1756548536209" width="20" height="5.824345146379045" fill="#277da8"/>
+<rect x="1033" y="720.4699537750386" width="20" height="4.530046224961479" fill="#277da8"/>
+<rect x="1056" y="721.4406779661017" width="20" height="3.559322033898305" fill="#277da8"/>
+<rect x="1079" y="723.7057010785825" width="20" height="1.2942989214175655" fill="#277da8"/>
+<rect x="1102" y="723.0585516178736" width="20" height="1.9414483821263482" fill="#277da8"/>
+<text x="655" y="748" font-size="13">-1.00</text>
+<text x="770.0" y="748" font-size="13">-0.50</text>
+<text x="885.0" y="748" font-size="13">0.00</text>
+<text x="1000.0" y="748" font-size="13">0.50</text>
+<text x="1115" y="748" font-size="13">1.00</text>
+<text x="665" y="775" font-size="13">1400 images; fraction of 352 x 352 grid</text>
+</g>
+</svg>

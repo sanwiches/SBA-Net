@@ -1,0 +1,92 @@
+{
+  "created_at": "2026-12-09T16:24:45.520724+08:00",
+  "experiment": "SBA-Net NAMLab B1/R1 qualitative diagnostics",
+  "test_images": 600,
+  "diagnostic_prediction_threshold": 128,
+  "gt_foreground_threshold": 128,
+  "gt_foreground_rule": "gt > 128 (matches PySODMetrics 1.6.2 prepare_data)",
+  "official_metrics_recomputed": false,
+  "diagnostic_metrics": {
+    "definition": "Per-image pixel MAE and thresholded foreground recall/background false-positive rate, precision and IoU.",
+    "warning": "Thresholded pixel statistics only rank examples for visual inspection; they are not official PySODMetrics benchmark scores.",
+    "macro_mean": {
+      "B1_mae": 0.013201815834519544,
+      "R1_mae": 0.014895320852049527,
+      "B1_fg_recall": 0.8236151379028847,
+      "R1_fg_recall": 0.8604650227434844,
+      "B1_bg_fpr": 0.004950299865539399,
+      "R1_bg_fpr": 0.00921294117485791
+    }
+  },
+  "selected_case_count": 12,
+  "selected_cases": [
+    {
+      "image_id": "0008",
+      "file": "cases/0008_four_panel.jpg",
+      "reasons": "R1_background_FP_reduced"
+    },
+    {
+      "image_id": "0054",
+      "file": "cases/0054_four_panel.jpg",
+      "reasons": "R1_MAE_improved;R1_background_FP_increased;R1_foreground_recall_increased"
+    },
+    {
+      "image_id": "0063",
+      "file": "cases/0063_four_panel.jpg",
+      "reasons": "R1_background_FP_reduced"
+    },
+    {
+      "image_id": "0143",
+      "file": "cases/0143_four_panel.jpg",
+      "reasons": "R1_MAE_regressed;R1_background_FP_increased"
+    },
+    {
+      "image_id": "0144",
+      "file": "cases/0144_four_panel.jpg",
+      "reasons": "R1_MAE_regressed;R1_foreground_recall_dropped"
+    },
+    {
+      "image_id": "0192",
+      "file": "cases/0192_four_panel.jpg",
+      "reasons": "R1_MAE_improved;R1_foreground_recall_increased"
+    },
+    {
+      "image_id": "0363",
+      "file": "cases/0363_four_panel.jpg",
+      "reasons": "R1_MAE_regressed;R1_background_FP_increased"
+    },
+    {
+      "image_id": "0903",
+      "file": "cases/0903_four_panel.jpg",
+      "reasons": "R1_foreground_recall_dropped"
+    },
+    {
+      "image_id": "1343",
+      "file": "cases/1343_four_panel.jpg",
+      "reasons": "R1_foreground_recall_increased"
+    },
+    {
+      "image_id": "1537",
+      "file": "cases/1537_four_panel.jpg",
+      "reasons": "R1_background_FP_reduced"
+    },
+    {
+      "image_id": "1753",
+      "file": "cases/1753_four_panel.jpg",
+      "reasons": "R1_foreground_recall_dropped"
+    },
+    {
+      "image_id": "1973",
+      "file": "cases/1973_four_panel.jpg",
+      "reasons": "R1_MAE_improved"
+    }
+  ],
+  "selection_categories": {
+    "R1_MAE_improved": 3,
+    "R1_MAE_regressed": 3,
+    "R1_background_FP_increased": 3,
+    "R1_background_FP_reduced": 3,
+    "R1_foreground_recall_dropped": 3,
+    "R1_foreground_recall_increased": 3
+  }
+}

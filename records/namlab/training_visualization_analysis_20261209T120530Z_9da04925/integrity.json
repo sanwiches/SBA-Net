@@ -1,0 +1,14 @@
+{
+  "state": "passed",
+  "images": 1400,
+  "csv_npz_panel_ids_equal": true,
+  "binary_arrays_valid": true,
+  "source_csv_counts_equal_npz": true,
+  "all_panels_decoded": true,
+  "copied_bytes_verified": true,
+  "all_read_inputs_unchanged": true,
+  "tracked_working_tree_and_staging_unchanged": true,
+  "dense_gt_used": false,
+  "full_hierarchy_nesting_checked": false,
+  "human_visual_review_performed": false
+}
