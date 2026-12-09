@@ -7,5 +7,185 @@
     "optimizer_updates": 7000,
     "lr_saved": 0.0001,
     "saved_before_scheduler_step": true
+  },
+  {
+    "epoch": 21,
+    "filename": "21-ckpt.pth",
+    "bytes": 421077072,
+    "sha256": "75acdd6bc4ca6499c0dabeb465f2b226fe9f13d6a61e399543454cdd57a7586d",
+    "optimizer_updates": 7350,
+    "lr_saved": 9e-05,
+    "saved_before_scheduler_step": true
+  },
+  {
+    "epoch": 22,
+    "filename": "22-ckpt.pth",
+    "bytes": 421077072,
+    "sha256": "a06fb2c8cffa1bb113c54232b1d5453bf7499ab19ec51ac1fb2d937e0a934651",
+    "optimizer_updates": 7700,
+    "lr_saved": 8.1e-05,
+    "saved_before_scheduler_step": true
+  },
+  {
+    "epoch": 23,
+    "filename": "23-ckpt.pth",
+    "bytes": 421077072,
+    "sha256": "8b25fea21c205e0a7e147240f5aed2c18f69fdddb892652120544d373451ffd6",
+    "optimizer_updates": 8050,
+    "lr_saved": 7.290000000000001e-05,
+    "saved_before_scheduler_step": true
+  },
+  {
+    "epoch": 24,
+    "filename": "24-ckpt.pth",
+    "bytes": 421077136,
+    "sha256": "f5bcc2a0b3762119d1a7080e0c64a26b376618ff38c65cf2c2468d187e592fd0",
+    "optimizer_updates": 8400,
+    "lr_saved": 6.561000000000002e-05,
+    "saved_before_scheduler_step": true
+  },
+  {
+    "epoch": 25,
+    "filename": "25-ckpt.pth",
+    "bytes": 421077072,
+    "sha256": "e27c7fc50a7517e3b594e27d505984258e148f7818f764fc71d445e3acc8c5b4",
+    "optimizer_updates": 8750,
+    "lr_saved": 5.904900000000002e-05,
+    "saved_before_scheduler_step": true
+  },
+  {
+    "epoch": 26,
+    "filename": "26-ckpt.pth",
+    "bytes": 421077136,
+    "sha256": "7c535d8ebce3b3059d676158d185dca00f91388f55ad176d0b37f154edeae555",
+    "optimizer_updates": 9100,
+    "lr_saved": 5.314410000000002e-05,
+    "saved_before_scheduler_step": true
+  },
+  {
+    "epoch": 27,
+    "filename": "27-ckpt.pth",
+    "bytes": 421077072,
+    "sha256": "d8d40ad39d273674a7d9bedd1a381fbbfb25a7fd4b9770880de861c781ca4a1e",
+    "optimizer_updates": 9450,
+    "lr_saved": 4.782969000000002e-05,
+    "saved_before_scheduler_step": true
+  },
+  {
+    "epoch": 28,
+    "filename": "28-ckpt.pth",
+    "bytes": 421077072,
+    "sha256": "7ea6293e9d9ec1622285385dc68b97b393a8f1c060aed07bd7b2026e0f337fce",
+    "optimizer_updates": 9800,
+    "lr_saved": 4.304672100000002e-05,
+    "saved_before_scheduler_step": true
+  },
+  {
+    "epoch": 29,
+    "filename": "29-ckpt.pth",
+    "bytes": 421077072,
+    "sha256": "3ed24f58dfe4bef7f3851aa88f50762b48d79c180dec08416d9ac95fb70d4a3b",
+    "optimizer_updates": 10150,
+    "lr_saved": 3.874204890000002e-05,
+    "saved_before_scheduler_step": true
+  },
+  {
+    "epoch": 30,
+    "filename": "30-ckpt.pth",
+    "bytes": 421077136,
+    "sha256": "1cb133f624dd0b5e15af1d744a5b096c0b2e6926383da9c65b77780b1542884a",
+    "optimizer_updates": 10500,
+    "lr_saved": 3.4867844010000016e-05,
+    "saved_before_scheduler_step": true
+  },
+  {
+    "epoch": 31,
+    "filename": "31-ckpt.pth",
+    "bytes": 421077072,
+    "sha256": "03839e3ccde4f7a5d41ae7b2a3dd18de034f22c8c20138fd7d7c01d44394a871",
+    "optimizer_updates": 10850,
+    "lr_saved": 3.138105960900002e-05,
+    "saved_before_scheduler_step": true
+  },
+  {
+    "epoch": 32,
+    "filename": "32-ckpt.pth",
+    "bytes": 421077072,
+    "sha256": "4c96756525235d11a10e048b69f503305b0484c70361bab317a0bb6c6f59e5ea",
+    "optimizer_updates": 11200,
+    "lr_saved": 2.8242953648100018e-05,
+    "saved_before_scheduler_step": true
+  },
+  {
+    "epoch": 33,
+    "filename": "33-ckpt.pth",
+    "bytes": 421077136,
+    "sha256": "1d6662637b798d932792eedaf49a46504b8983d46593c0ac9d4f8bfb7565468e",
+    "optimizer_updates": 11550,
+    "lr_saved": 2.5418658283290016e-05,
+    "saved_before_scheduler_step": true
+  },
+  {
+    "epoch": 34,
+    "filename": "34-ckpt.pth",
+    "bytes": 421077072,
+    "sha256": "6f8c2c107fa02a7cdd0a287f2cd0e2119b851ad28246add826844c5bab7c4386",
+    "optimizer_updates": 11900,
+    "lr_saved": 2.2876792454961016e-05,
+    "saved_before_scheduler_step": true
+  },
+  {
+    "epoch": 35,
+    "filename": "35-ckpt.pth",
+    "bytes": 421077072,
+    "sha256": "06cad2d00c3b005b34aa2ce5b44743148e07c547697bc1b4b638e0140b7a1ba5",
+    "optimizer_updates": 12250,
+    "lr_saved": 2.0589113209464913e-05,
+    "saved_before_scheduler_step": true
+  },
+  {
+    "epoch": 36,
+    "filename": "36-ckpt.pth",
+    "bytes": 421077136,
+    "sha256": "faaa39f24d6c5b2edbe648286315f34ac031f94ab3f01b43e531ed14ce9603c2",
+    "optimizer_updates": 12600,
+    "lr_saved": 1.8530201888518422e-05,
+    "saved_before_scheduler_step": true
+  },
+  {
+    "epoch": 37,
+    "filename": "37-ckpt.pth",
+    "bytes": 421077072,
+    "sha256": "d24f9e3421d5eea08a838be9cc1541aeaa08e0d555d28d745764ef4a9894c318",
+    "optimizer_updates": 12950,
+    "lr_saved": 1.667718169966658e-05,
+    "saved_before_scheduler_step": true
+  },
+  {
+    "epoch": 38,
+    "filename": "38-ckpt.pth",
+    "bytes": 421077072,
+    "sha256": "44d473cc8d9c0fbdb24261578c5917bc24fc94fd678b17e101605adf21bd9662",
+    "optimizer_updates": 13300,
+    "lr_saved": 1.5009463529699922e-05,
+    "saved_before_scheduler_step": true
+  },
+  {
+    "epoch": 39,
+    "filename": "39-ckpt.pth",
+    "bytes": 421077072,
+    "sha256": "136fc90d98d9282461312568539fdc453949f6d5d7362b9dfc73a9a16bee4769",
+    "optimizer_updates": 13650,
+    "lr_saved": 1.350851717672993e-05,
+    "saved_before_scheduler_step": true
+  },
+  {
+    "epoch": 40,
+    "filename": "40-ckpt.pth",
+    "bytes": 421077136,
+    "sha256": "18f6826591d40d0fa9b83f6a5bb732ea3c78839da1463d5f88ab0f4fd7b6ea79",
+    "optimizer_updates": 14000,
+    "lr_saved": 1.2157665459056937e-05,
+    "saved_before_scheduler_step": true
   }
 ]
