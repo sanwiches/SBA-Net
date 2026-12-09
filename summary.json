@@ -1,7 +1,7 @@
 {
   "status": {
-    "state": "training",
-    "phase": "training",
+    "state": "complete",
+    "phase": "complete",
     "pid": 3666019,
     "started_at": "2026-12-09T20:55:40.289172+08:00",
     "run_directory": "/home/data2/XintongHu/SBA-Net-Swin-S2-NAMLab/runs/train_20261209T125540Z_f1eb783a",
@@ -58,10 +58,14 @@
     "last_result_sync": {
       "state": "synced",
       "branch": "results/swin-s2-namlab-train_20261209T125540Z_f1eb783a",
-      "commit": "1d44d0eb96f6851db06339292c004743c994e1b7"
-    }
+      "commit": "2f633591ae86db14b1365fa45d52b395a8a0d07f"
+    },
+    "finished_at": "2026-12-10T02:55:25.595473+08:00",
+    "final_checkpoint": "/home/data2/XintongHu/SBA-Net-Swin-S2-NAMLab/runs/train_20261209T125540Z_f1eb783a/checkpoints/80-ckpt.pth",
+    "final_checkpoint_sha256": "6a1a77a6d1a01928e7e8343ab3d3e003e08bbe4163065ee819d9c97256979666",
+    "evaluation_metrics": null
   },
-  "updated_at": "2026-12-10T02:55:18.097492+08:00",
+  "updated_at": "2026-12-10T02:55:25.596186+08:00",
   "evaluation": "Not run; training loss is not a test SOD metric.",
   "weights_uploaded": false
 }
