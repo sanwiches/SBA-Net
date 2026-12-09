@@ -129,6 +129,7 @@ def shape_features(gt):
         "gt_largest_component_ratio": float(largest_area / foreground) if foreground else 0.0,
         "gt_largest_bbox_aspect": aspect,
         "gt_largest_compactness": compactness,
+        "thin_shape_score": float(math.log1p(aspect) * (1.0 - min(compactness, 1.0))) if foreground else 0.0,
     }
 
 
@@ -351,7 +352,7 @@ def main():
         "python": list(sys.version_info[:3]),
         "pysodmetrics": metadata.version("pysodmetrics"),
         "numpy": np.__version__,
-        "pillow": Image.__version__,
+        "pillow": metadata.version("Pillow"),
         "opencv": cv2.__version__,
     }
     expected = {"pysodmetrics": "1.6.2", "numpy": "1.24.4", "pillow": "9.5.0", "opencv": "4.8.1"}
