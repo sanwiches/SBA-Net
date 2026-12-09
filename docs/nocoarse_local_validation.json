@@ -1,0 +1,17 @@
+{
+  "local_tests": {
+    "test_nocoarse.py": {
+      "passed": 5
+    },
+    "test_training_guards.py": {
+      "passed": 6
+    }
+  },
+  "model_data_loss_hashes_preserved": 50,
+  "python_sources_parse": true,
+  "torch_available_in_development_workspace": false,
+  "gpu_available_in_development_workspace": false,
+  "cpu_numerics": "Mandatory server preflight, not run locally",
+  "real_batch": "Mandatory server preflight, not run locally",
+  "formal_training": "Not started locally"
+}

@@ -16,7 +16,7 @@ def main():
     env = ROOT / 'envs/swin_s2_namlab'
     require(within(sys.executable, env) and Path(sys.prefix).resolve() == env.resolve(), 'Interpreter does not belong to S2 environment')
     require(sys.version_info[:2] == (3, 10), 'S2 must use Python 3.10')
-    source_env = ROOT.parent / 'SBA-Net-Swin-S1/envs/swin_tiny_s1'
+    source_env = ROOT.parent / 'SBA-Net-Swin-S2-NAMLab/envs/swin_s2_namlab'
     require(not any(within(p, source_env) for p in sys.path if p), 'Cloned site paths still reference S1 environment')
     import torch
     import torchvision

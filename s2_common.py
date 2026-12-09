@@ -11,8 +11,8 @@ import time
 import uuid
 import zipfile
 
-TARGET = 'SBA-Net-Swin-S2-NAMLab'
-BRANCH = 'exp/swin-s2-namlab-20261205'
+TARGET = 'SBA-Net-Swin-S2-NAMLab-NoCoarse'
+BRANCH = 'exp/swin-s2-nocoarse-20261209'
 PUSH_URL = 'git@github-sbanet:sanwiches/SBA-Net.git'
 FETCH_URL = 'https://github.com/sanwiches/SBA-Net.git'
 EXCLUDED_ROOTS = {'envs', 'assets', 'cache', 'frozen_supervision', 'runs', 'setup_runs', 'locks', '.git'}

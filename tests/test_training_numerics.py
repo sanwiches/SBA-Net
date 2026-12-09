@@ -49,6 +49,21 @@ def batches():
 
 
 class TrainingTests(unittest.TestCase):
+    def test_no_coarse_gradient_matches_middle_plus_fine(self):
+        from namlab.losses import auxiliary_loss
+        logits = torch.tensor([[[[0., 1.], [-1., .5]]]], requires_grad=True)
+        targets = torch.tensor([[[[0., 1.], [0., 1.]], [[1., 1.], [0., 0.]], [[1., 0.], [1., 0.]]]])
+        masks = torch.ones_like(targets)
+        value, terms = auxiliary_loss(logits, targets, masks, (0., .15, .35))
+        manual = .15 * terms[1] + .35 * terms[2]
+        torch.testing.assert_close(value, manual, rtol=0, atol=0)
+        changed = targets.clone(); changed[:, 0] = 1 - changed[:, 0]
+        other, _ = auxiliary_loss(logits, changed, masks, (0., .15, .35))
+        torch.testing.assert_close(value, other, rtol=0, atol=0)
+        expected = torch.autograd.grad(manual, logits, retain_graph=True)[0]
+        actual = torch.autograd.grad(other, logits)[0]
+        torch.testing.assert_close(actual, expected, rtol=0, atol=0)
+
     def setUp(self):
         torch.manual_seed(10); torch.set_num_threads(2)
         with warnings.catch_warnings():

@@ -15,7 +15,7 @@ NETWORK_ENV = {'GIT_TERMINAL_PROMPT': '0',
 def validate_protocol(p):
     expected = {'epochs': 80, 'input_size': 352, 'batch_size': 4, 'train_count': 1400,
         'steps_per_epoch': 350, 'total_optimizer_updates': 28000, 'seed': 10,
-        'region_weights': [0.1, 0.15, 0.25], 'original_loss_weight': 1,
+        'region_weights': [0, 0.15, 0.35], 'original_loss_weight': 1,
         'autocast': False, 'grad_scaler': True, 'num_workers': 0, 'shuffle': True,
         'drop_last': True, 'loader_generator': 'global_torch_rng_as_S1',
         'checkpoint_before_scheduler_step': True, 'primary_evaluation_epoch': 80,
@@ -30,20 +30,28 @@ def validate_protocol(p):
 
 def accepted_check(root):
     proof = json.loads((root / 'provenance/accepted_batch_check.json').read_text('utf-8'))
-    run = relative_path(root, proof['check_run_relative'])
+    # The inherited acceptance describes the unchanged parent model and inputs.
+    # The changed loss weights need a NEW disposable check in this experiment.
+    fresh = json.loads((root / 'runs/accepted_nocoarse_check.json').read_text('utf-8'))
+    run = relative_path(root, fresh['check_run_relative'])
     require(run.parent == root / 'runs', 'Unexpected accepted check path')
     result = run / 'batch_check.json'
-    require(result.is_file() and file_hash(result) == proof['batch_check_sha256'], 'Accepted B4 report changed or is missing')
+    require(result.is_file() and file_hash(result) == fresh['batch_check_sha256'], 'Accepted B4 report changed or is missing')
     batch = json.loads(result.read_text('utf-8'))
     require(batch['state'] == 'passed' and batch['optimizer_updates'] == 0 and batch['batch_size'] == 4 and
-            batch['code_commit'] == proof['source_commit'], 'B4 acceptance does not match the reviewed source')
+            batch['code_commit'] == git(root, 'rev-parse', 'HEAD') == fresh['source_commit'],
+            'B4 acceptance does not match the current source')
+    require(batch.get('region_weights') == [0, 0.15, 0.35] and
+            batch.get('coarse_zero_and_weight_transfer_verified') is True,
+            'The no-coarse loss recipe has not passed its own real batch check')
+    validate_initial_state(proof, batch['initial_model_state_sha256'], batch['initial_parameter_sha256'])
     for key in proof['passed_checks']:
         require(batch.get(key) is True, 'Missing acceptance check: ' + key)
     for name, expected in proof['core_source_sha256'].items():
         require(file_hash(relative_path(root, name)) == expected, 'The tested model/data/loss source changed: ' + name)
     config = json.loads((root / 'configs/s2.json').read_text('utf-8'))
-    require(config['original_loss_weight'] == 1 and config['region_weights'] == [0.1, 0.15, 0.25], 'Loss recipe changed')
-    return proof
+    require(config['original_loss_weight'] == 1 and config['region_weights'] == [0, 0.15, 0.35], 'Loss recipe changed')
+    return dict(proof, **fresh)
 
 
 def validate_initial_state(proof, state_hash, parameter_hash):
@@ -129,7 +137,7 @@ def sync_results(root, run):
     snap = json.loads((run / 'milestone_snapshot.json').read_text('utf-8'))
     repo = run / 'results_git'
     require(not repo.is_symlink() and within(repo, run), 'Invalid results repository path')
-    branch = 'results/swin-s2-namlab-' + run.name
+    branch = 'results/swin-s2-nocoarse-' + run.name
     import fcntl
     with (run / 'results_sync.lock').open('a+') as lock:
         fcntl.flock(lock.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
@@ -146,6 +154,8 @@ def sync_results(root, run):
                     'evaluation': snap['evaluation'], 'weights_uploaded': False},
                  'protocol.json': snap['protocol'], 'epochs.json': snap['epochs'], 'checkpoints.json': snap['checkpoints'],
                  'environment.json': json.loads((root / 'environment/runtime.json').read_text('utf-8'))}
+        if (run / 'pairing.json').is_file():
+            files['pairing.json'] = json.loads((run / 'pairing.json').read_text('utf-8'))
         for name, obj in files.items():
             write_json(repo / name, obj)
             require((repo / name).stat().st_size < 2 * 1024 ** 2, 'Result JSON exceeds the summary-only scope')

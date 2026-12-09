@@ -30,7 +30,7 @@ def main():
         manifest = source_guard(root)
         start_commit = git(root, 'rev-parse', 'HEAD')
         config = json.loads((root / 'configs/s2.json').read_text('utf-8'))
-        require(config['region_weights'] == [0.1, 0.15, 0.25] and config['original_loss_weight'] == 1 and
+        require(config['region_weights'] == [0, 0.15, 0.35] and config['original_loss_weight'] == 1 and
                 config['batch_size'] == 4 and config['input_size'] == 352, 'Unexpected S2 recipe')
         records = {r['image_id']: r for r in json.loads((root / 'cache/preparation/per_image.json').read_text('utf-8'))}
         require(len(records) == 1400, 'Expected all 1400 cache records')
@@ -86,6 +86,9 @@ def main():
             stem_checkpoint=str(root / 'assets/weights/vgg16_bn-6c64b313.pth'))
         initial_state = tensor_fingerprint(model.state_dict().items())
         parameters_before = tensor_fingerprint(model.named_parameters())
+        from s2_training_support import validate_initial_state
+        parent_proof = json.loads((root / 'provenance/accepted_batch_check.json').read_text('utf-8'))
+        validate_initial_state(parent_proof, initial_state, parameters_before)
         buffers_before = {k: v.detach().cpu().clone() for k, v in model.named_buffers()}
         model = model.cuda()
         dataset = region_dataset(loader.MyDataSet, cfg.DATASET.TRAIN_SET,
@@ -144,6 +147,17 @@ def main():
             torch.testing.assert_close(actual, expected, rtol=1e-5, atol=1e-7)
         del reference, zero_aux, zero_terms, expected_grads, actual_grads
         auxiliary, terms = auxiliary_loss(sal_logits, targets, masks, config['region_weights'])
+        manual = 0.15 * terms[1] + 0.35 * terms[2]
+        torch.testing.assert_close(auxiliary, manual, rtol=0, atol=0)
+        # Altering the ignored coarse channel must not change loss or gradients.
+        altered = targets.clone()
+        altered[:, 0] = 1 - altered[:, 0]
+        alternative, _ = auxiliary_loss(sal_logits, altered, masks, config['region_weights'])
+        torch.testing.assert_close(auxiliary, alternative, rtol=0, atol=0)
+        first_grad = torch.autograd.grad(auxiliary, sal_logits, retain_graph=True)[0]
+        second_grad = torch.autograd.grad(alternative, sal_logits, retain_graph=True)[0]
+        torch.testing.assert_close(first_grad, second_grad, rtol=0, atol=0)
+        del altered, alternative, first_grad, second_grad, manual
         aux_gradient = torch.autograd.grad(auxiliary, sal_logits, retain_graph=True)[0]
         require(torch.isfinite(aux_gradient).all() and aux_gradient.abs().sum() > 0, 'Auxiliary saliency gradient invalid')
         del aux_gradient
@@ -185,6 +199,7 @@ def main():
             'baseline_losses': {k: float(v.detach()) for k, v in parts.items()},
             'auxiliary_raw_BCE': [float(v.detach()) for v in terms], 'auxiliary_weighted': float(auxiliary.detach()),
             'total_loss': float(total.detach()), 'region_weights': config['region_weights'],
+            'coarse_zero_and_weight_transfer_verified': True,
             'aux_valid_pixels_by_slot': masks.sum(dim=(0, 2, 3)).tolist(),
             'initial_model_state_sha256': initial_state, 'initial_parameter_sha256': parameters_before,
             'initialization': model.backbone.initialization,

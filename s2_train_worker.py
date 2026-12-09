@@ -157,7 +157,7 @@ def main():
             write_json(run / 'protocol.json', run_protocol)
             progress.update(phase='training', code_commit=code_commit, physical_gpu=selection,
                 initial_model_state_sha256=initial_state, initial_state_matches_accepted_check=True,
-                lr_next=optimizer.param_groups[0]['lr'], results_branch='results/swin-s2-namlab-' + run.name)
+                lr_next=optimizer.param_groups[0]['lr'], results_branch='results/swin-s2-nocoarse-' + run.name)
             steps_file = run / 'steps.jsonl'
             def sink(row):
                 progress.update(state='training', formal_training_started=True, updated_at=now())

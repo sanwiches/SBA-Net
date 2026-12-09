@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "name": "Swin-S2 NAMLab additive",
-  "target_directory": "SBA-Net-Swin-S2-NAMLab",
+  "name": "D2 Swin NAMLab no-coarse weight transfer",
+  "target_directory": "SBA-Net-Swin-S2-NAMLab-NoCoarse",
   "environment": "envs/swin_s2_namlab",
-  "branch": "exp/swin-s2-namlab-20261205",
+  "branch": "exp/swin-s2-nocoarse-20261209",
   "personal_fetch": "https://github.com/sanwiches/SBA-Net.git",
   "personal_push": "git@github-sbanet:sanwiches/SBA-Net.git",
   "input_size": 352,
@@ -24,9 +24,9 @@
   },
   "original_loss_weight": 1,
   "region_weights": [
-    0.1,
+    0,
     0.15,
-    0.25
+    0.35
   ],
   "original_loss_terms": [
     "boundary",

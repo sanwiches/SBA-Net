@@ -116,8 +116,8 @@ def set_up_git(root, peer):
     verify_git_target(root)
 
 
-def clone_environment(base, root, out, explicit_conda):
-    source = base / 'SBA-Net-Swin-S1/envs/swin_tiny_s1'
+def clone_environment(base, root, out, explicit_conda, source_override=None):
+    source = Path(source_override) if source_override else base / 'SBA-Net-Swin-S1/envs/swin_tiny_s1'
     target = root / 'envs/swin_s2_namlab'
     require((source / 'conda-meta').is_dir(), 'Expected the audited S1 Conda prefix')
     require(not target.is_symlink() and within(target, root), 'Invalid S2 environment path')

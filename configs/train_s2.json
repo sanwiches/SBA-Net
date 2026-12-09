@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "experiment": "Swin-S2 NAMLab additive",
+  "experiment": "D2 Swin NAMLab no-coarse weight transfer",
   "epochs": 80,
   "input_size": 352,
   "batch_size": 4,
@@ -15,9 +15,9 @@
     "weight_decay": 0.0005
   },
   "region_weights": [
-    0.1,
+    0,
     0.15,
-    0.25
+    0.35
   ],
   "original_loss_weight": 1,
   "autocast": false,
@@ -100,8 +100,8 @@
   "automatic_evaluation": false,
   "minimum_free_disk_gib": 40,
   "minimum_checkpoint_free_disk_gib": 2,
-  "source_branch": "exp/swin-s2-namlab-20261205",
-  "result_branch_prefix": "results/swin-s2-namlab-",
+  "source_branch": "exp/swin-s2-nocoarse-20261209",
+  "result_branch_prefix": "results/swin-s2-nocoarse-",
   "result_milestones": [
     20,
     40,

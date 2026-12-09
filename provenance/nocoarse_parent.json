@@ -1,0 +1,20 @@
+{
+  "parent_source_commit": "22b97446c7592069e0f0350ab28c3adf36c2b512",
+  "parent_branch": "exp/swin-s2-namlab-20261205",
+  "parent_directory": "/home/data2/XintongHu/SBA-Net-Swin-S2-NAMLab",
+  "experiment_branch": "exp/swin-s2-nocoarse-20261209",
+  "region_weights_before": [
+    0.1,
+    0.15,
+    0.25
+  ],
+  "region_weights_after": [
+    0,
+    0.15,
+    0.35
+  ],
+  "original_loss_weight": 1,
+  "only_intended_method_change": "Transfer coarse coefficient to fine coefficient",
+  "training_started_in_development_workspace": false,
+  "evaluation_run": false
+}
