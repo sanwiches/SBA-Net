@@ -2,8 +2,8 @@
 """Create four-panel B1/R1 qualitative diagnostics and per-image error summaries.
 
 This is a diagnostic tool, not a replacement for the official PySODMetrics
-600-image evaluation. Binary statistics use a fixed threshold of 128 only to
-rank examples for visual inspection.
+600-image evaluation. GT binarization follows PySODMetrics (gt > 128);
+thresholded prediction statistics are only used to rank examples for inspection.
 """
 from __future__ import annotations
 
@@ -27,7 +27,9 @@ def read_gray(path: Path) -> np.ndarray:
 
 def pixel_diagnostics(pred: np.ndarray, gt: np.ndarray, threshold: int) -> dict:
     pred_fg = pred >= threshold
-    gt_fg = gt >= 128
+    # Match PySODMetrics 1.6.2 prepare_data exactly: foreground iff GT > 128.
+    gt_fg = gt > 128
+    gt_binary = gt_fg.astype(np.uint8) * 255
     tp = int(np.logical_and(pred_fg, gt_fg).sum())
     fp = int(np.logical_and(pred_fg, ~gt_fg).sum())
     fn = int(np.logical_and(~pred_fg, gt_fg).sum())
@@ -35,7 +37,8 @@ def pixel_diagnostics(pred: np.ndarray, gt: np.ndarray, threshold: int) -> dict:
     fg = int(gt_fg.sum())
     union = tp + fp + fn
     return {
-        "mae": float(np.abs(pred.astype(np.float32) - gt.astype(np.float32)).mean() / 255.0),
+        # Compare against the same binarized GT used by the official metric loader.
+        "mae": float(np.abs(pred.astype(np.float32) - gt_binary.astype(np.float32)).mean() / 255.0),
         "fg_recall": (tp / fg) if fg else None,
         "bg_fpr": (fp / bg) if bg else None,
         "precision": (tp / (tp + fp)) if (tp + fp) else None,
@@ -63,9 +66,11 @@ def render_case(row: dict, data: Path, pred_root: Path, case_dir: Path, panel_wi
     if original.shape[:2] != gt.shape or b1.shape != gt.shape or r1.shape != gt.shape:
         raise ValueError(f"Shape mismatch for {name}: image={original.shape[:2]}, gt={gt.shape}, B1={b1.shape}, R1={r1.shape}")
 
+    # Display the exact binary GT mask used by the diagnostic metrics.
+    gt_binary = (gt > 128).astype(np.uint8) * 255
     panels = [
         ("Original", original),
-        ("GT", cv2.cvtColor(gt, cv2.COLOR_GRAY2BGR)),
+        ("GT", cv2.cvtColor(gt_binary, cv2.COLOR_GRAY2BGR)),
         ("B1", cv2.cvtColor(b1, cv2.COLOR_GRAY2BGR)),
         ("R1", cv2.cvtColor(r1, cv2.COLOR_GRAY2BGR)),
     ]
@@ -136,8 +141,6 @@ def main() -> None:
         r1 = read_gray(r1_dir / f"{name}.png")
         if b1.shape != gt.shape or r1.shape != gt.shape:
             raise ValueError(f"Prediction/GT shape mismatch for {name}")
-        if not np.isin(np.unique(gt), [0, 255]).all():
-            raise ValueError(f"GT is not binary (0/255): {name}")
         m1, m2 = pixel_diagnostics(b1, gt, args.threshold), pixel_diagnostics(r1, gt, args.threshold)
         rows.append({
             "image_id": name,
@@ -212,6 +215,7 @@ def main() -> None:
         "test_images": len(rows),
         "diagnostic_prediction_threshold": args.threshold,
         "gt_foreground_threshold": 128,
+        "gt_foreground_rule": "gt > 128 (matches PySODMetrics 1.6.2 prepare_data)",
         "official_metrics_recomputed": False,
         "diagnostic_metrics": {
             "definition": "Per-image pixel MAE and thresholded foreground recall/background false-positive rate, precision and IoU.",
@@ -232,8 +236,8 @@ def main() -> None:
 - Test split: S-EOR test, 600 images.
 - Four panels per case: Original / GT / B1 / R1.
 - Prediction threshold for binary diagnostics: {args.threshold}/255.
-- GT foreground threshold: 128/255.
-- Per-image outputs: MAE, foreground recall, background false-positive rate, precision and IoU.
+- GT foreground rule: pixel value strictly greater than 128/255, matching PySODMetrics 1.6.2.
+- Per-image MAE compares predictions against this binarized GT; foreground recall, background false-positive rate, precision and IoU use the same mask.
 - Case selection: largest per-image MAE changes, background false-positive changes, and foreground-recall changes.
 - These thresholded per-image statistics are diagnostic ranking signals only. They do not replace or alter the official 600-image PySODMetrics 1.6.2 evaluation.
 - No training, checkpoint loading, checkpoint modification, or prediction generation is performed by this script.
