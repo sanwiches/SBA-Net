@@ -1,0 +1,85 @@
+{
+  "source_commit": "3960cc9264aff79b57117c6128bc5af3ab190401",
+  "sources": [
+    {
+      "path": "records/namlab/training_visualization_analysis_20261209T120530Z_9da04925/per_image_statistics.csv",
+      "local_file": "per_image_statistics.csv",
+      "git_blob_sha": "76ad8a3e63016b67a420120258974b7303617cf4",
+      "url": "https://github.com/sanwiches/SBA-Net/blob/3960cc9264aff79b57117c6128bc5af3ab190401/records/namlab/training_visualization_analysis_20261209T120530Z_9da04925/per_image_statistics.csv",
+      "sha256": "5adeb87c04836c0e40149c408b53824ed7c56522d8340016dec28f4ca8f64567"
+    },
+    {
+      "path": "records/namlab/training_visualization_analysis_20261209T120530Z_9da04925/pairwise_statistics.csv",
+      "local_file": "pairwise_statistics.csv",
+      "git_blob_sha": "ffba32eb268177078fd170a4ffb0b6d844a77db9",
+      "url": "https://github.com/sanwiches/SBA-Net/blob/3960cc9264aff79b57117c6128bc5af3ab190401/records/namlab/training_visualization_analysis_20261209T120530Z_9da04925/pairwise_statistics.csv",
+      "sha256": "dae10601e22c6df5c28690bf8973102df3a0e31b19fcf9a4e64985b1ae0b325c"
+    },
+    {
+      "path": "records/namlab/training_visualization_analysis_20261209T120530Z_9da04925/prior_test600/per_image_diagnostics.csv",
+      "local_file": "prior_test600_per_image_diagnostics.csv",
+      "git_blob_sha": "43caabea0faad14ae57c6325271d022cb5d58318",
+      "url": "https://github.com/sanwiches/SBA-Net/blob/3960cc9264aff79b57117c6128bc5af3ab190401/records/namlab/training_visualization_analysis_20261209T120530Z_9da04925/prior_test600/per_image_diagnostics.csv",
+      "sha256": "1b8f874eccfb8b2b6351d5325b19bff701fbe275960dcbbe14d6f909befd8dca"
+    },
+    {
+      "path": "records/namlab/training_visualization_analysis_20261209T120530Z_9da04925/summary.json",
+      "local_file": "summary.json",
+      "git_blob_sha": "1fe0d62720e33b48066032ae1c556332437010a6",
+      "url": "https://github.com/sanwiches/SBA-Net/blob/3960cc9264aff79b57117c6128bc5af3ab190401/records/namlab/training_visualization_analysis_20261209T120530Z_9da04925/summary.json",
+      "sha256": "691a14dd84b2c72939711d856e2f0c15a797f4047bdef1c584703bb4b7f28cc1"
+    },
+    {
+      "path": "records/namlab/training_visualization_analysis_20261209T120530Z_9da04925/prior_evaluation600/comparison.json",
+      "local_file": "prior_evaluation600_comparison.json",
+      "git_blob_sha": "75c1f0e1f2f3e999332eec9778c4d3ae4e191cca",
+      "url": "https://github.com/sanwiches/SBA-Net/blob/3960cc9264aff79b57117c6128bc5af3ab190401/records/namlab/training_visualization_analysis_20261209T120530Z_9da04925/prior_evaluation600/comparison.json",
+      "sha256": "a8cbfbeadf07c156084b5a09b270ac1fc907f0c0059bf14742d90cc15203d985"
+    },
+    {
+      "path": "records/namlab/training_visualization_analysis_20261209T120530Z_9da04925/prior_evaluation600/evaluation_manifest.json",
+      "local_file": "prior_evaluation600_evaluation_manifest.json",
+      "git_blob_sha": "e078b111dfbcf498dc7f249b5c64d0d09ebba5ab",
+      "url": "https://github.com/sanwiches/SBA-Net/blob/3960cc9264aff79b57117c6128bc5af3ab190401/records/namlab/training_visualization_analysis_20261209T120530Z_9da04925/prior_evaluation600/evaluation_manifest.json",
+      "sha256": "6e83b580ae1dd5724d5aa3c444424bfe0f50dcb07af61c792029fd505781c497"
+    },
+    {
+      "path": "records/namlab/training_visualization_analysis_20261209T120530Z_9da04925/scripts/losses.py",
+      "local_file": "scripts_losses.py",
+      "git_blob_sha": "ec2812bcc09b2900b7e763ca1f47f0c4f454befe",
+      "url": "https://github.com/sanwiches/SBA-Net/blob/3960cc9264aff79b57117c6128bc5af3ab190401/records/namlab/training_visualization_analysis_20261209T120530Z_9da04925/scripts/losses.py",
+      "sha256": "033d155b5db5f1fceb29289d137ad72c886ff9cbd1ea08fe9202cc6efd155683"
+    },
+    {
+      "path": "records/namlab/training_visualization_analysis_20261209T120530Z_9da04925/scripts/evaluate_pair_20261209.py",
+      "local_file": "scripts_evaluate_pair_20261209.py",
+      "git_blob_sha": "474d502f71c2b040b472ca9462c98f0b10e2fd92",
+      "url": "https://github.com/sanwiches/SBA-Net/blob/3960cc9264aff79b57117c6128bc5af3ab190401/records/namlab/training_visualization_analysis_20261209T120530Z_9da04925/scripts/evaluate_pair_20261209.py",
+      "sha256": "8df9198aaa38fe8a6a0bccabbff007997adbf64612bcd34a2ffd5d374720681b"
+    },
+    {
+      "path": "model/networks/SSBANet.py",
+      "commit": "25dd9b1617ab215b5558a914dbbcd0c98e3288f4",
+      "git_blob_sha": "7e7e5a1729d021bf0d008a291257587aaf260391",
+      "url": "https://github.com/sanwiches/SBA-Net/blob/25dd9b1617ab215b5558a914dbbcd0c98e3288f4/model/networks/SSBANet.py"
+    },
+    {
+      "path": "records/namlab/training_visualization_analysis_20261209T120530Z_9da04925/coverage_strata_contact_sheet.jpg",
+      "git_blob_sha": "9cf2771d083e2b895282b30a3c420a62f47372ae",
+      "url": "https://github.com/sanwiches/SBA-Net/blob/3960cc9264aff79b57117c6128bc5af3ab190401/records/namlab/training_visualization_analysis_20261209T120530Z_9da04925/coverage_strata_contact_sheet.jpg",
+      "reviewed": true
+    },
+    {
+      "path": "records/namlab/training_visualization_analysis_20261209T120530Z_9da04925/fixed_random_contact_sheet.jpg",
+      "git_blob_sha": "86f33050bfa40a190a26ab41d76bf7bef21ffb87",
+      "url": "https://github.com/sanwiches/SBA-Net/blob/3960cc9264aff79b57117c6128bc5af3ab190401/records/namlab/training_visualization_analysis_20261209T120530Z_9da04925/fixed_random_contact_sheet.jpg",
+      "reviewed": true
+    },
+    {
+      "path": "records/namlab/training_visualization_analysis_20261209T120530Z_9da04925/prior_test600/contact_sheet_12cases.jpg",
+      "git_blob_sha": "a4a46c78eed096353a9d15d64babbfb97741d906",
+      "url": "https://github.com/sanwiches/SBA-Net/blob/3960cc9264aff79b57117c6128bc5af3ab190401/records/namlab/training_visualization_analysis_20261209T120530Z_9da04925/prior_test600/contact_sheet_12cases.jpg",
+      "reviewed": true
+    }
+  ]
+}

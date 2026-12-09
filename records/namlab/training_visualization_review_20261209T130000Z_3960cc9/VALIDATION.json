@@ -1,0 +1,24 @@
+{
+  "source_commit": "3960cc9264aff79b57117c6128bc5af3ab190401",
+  "source_git_blobs_verified": 8,
+  "train_rows": 1400,
+  "pair_rows": 4200,
+  "test_rows": 600,
+  "nonempty_test_GT_rows": 582,
+  "CSV_JSON_counts_and_deltas_consistent": true,
+  "canonical_archive_layout_recomputation_equal": true,
+  "text_whitespace_check_passed": true,
+  "train_contact_sheet_cases_reviewed": 24,
+  "test_contact_sheet_cases_reviewed": 12,
+  "individual_train_images_reviewed": [
+    "0066",
+    "1157",
+    "1838"
+  ],
+  "individual_test_images_reviewed": [
+    "0054",
+    "0143"
+  ],
+  "old_records_overwritten": false,
+  "new_training_or_inference": false
+}

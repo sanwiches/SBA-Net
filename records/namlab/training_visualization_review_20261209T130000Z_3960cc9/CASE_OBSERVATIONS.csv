@@ -1,0 +1,9 @@
+split,image_id,selection,observation,interpretation_limit,source_path,review
+"train","0066","coverage_strata","桥梁上形成较连续的狭长红色监督带","可见结构扩展；未以 dense GT 评估边界正确性","records/namlab/training_visualization_analysis_20261209T120530Z_9da04925/representatives/coverage_strata/0066.jpg","individual_and_contact_sheet"
+"train","0297","coverage_strata","红色区域沿弯曲水道延伸","形状相关扩展示例；不代表全体准确率","records/namlab/training_visualization_analysis_20261209T120530Z_9da04925/representatives/coverage_strata/0297.jpg","contact_sheet"
+"train","0758","fixed_random","岛屿内部扩展为红色；边界仍有未着色带","未着色为未监督，不能直接当作背景","records/namlab/training_visualization_analysis_20261209T120530Z_9da04925/representatives/fixed_random/0758.jpg","contact_sheet"
+"train","1157","fixed_random","船体附近纹理区域出现大块红色，slot 3 范围扩大","邻近水面或尾迹被纳入前景扩展的风险；无 GT 精度结论","records/namlab/training_visualization_analysis_20261209T120530Z_9da04925/representatives/fixed_random/1157.jpg","individual_and_contact_sheet"
+"train","1838","fixed_random","细长弯曲结构得到补充，同时出现地表块状分支","细长结构补充和邻域扩张并存；未调查原因","records/namlab/training_visualization_analysis_20261209T120530Z_9da04925/representatives/fixed_random/1838.jpg","individual_and_contact_sheet"
+"test","0054","prior_diagnostic_extremes","B1 接近无响应；R1 召回增多且边界外响应增加","raw MAE 改善与 BG FPR 增加并存","records/namlab/training_visualization_analysis_20261209T120530Z_9da04925/prior_test600/cases/0054_four_panel.jpg","individual_and_contact_sheet"
+"test","0143","prior_diagnostic_extremes","R1 在岛屿之外较大水面出现强响应","可见预测误报增加；不能跨 split 归因于某训练图","records/namlab/training_visualization_analysis_20261209T120530Z_9da04925/prior_test600/cases/0143_four_panel.jpg","individual_and_contact_sheet"
+"test","1537","prior_diagnostic_extremes","R1 岸边响应减少，部分桥梁响应变淡","raw MAE 改善但 FG recall 下降，不能以单项改善代替结构评价","records/namlab/training_visualization_analysis_20261209T120530Z_9da04925/prior_test600/cases/1537_four_panel.jpg","contact_sheet"
