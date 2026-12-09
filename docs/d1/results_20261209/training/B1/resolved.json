@@ -1,0 +1,182 @@
+{
+  "config": {
+    "schema_version": 1,
+    "model": "SSBANet_MiT_B1",
+    "backbone": "mit_b1_spatialpath",
+    "source_project": "/home/data2/XintongHu/SBA-Net_backbone_exp",
+    "namlab_project": "/home/data2/XintongHu/SBA-Net-NAMLab",
+    "preparation_run": "/home/data2/XintongHu/SBA-Net-NAMLab/runs/preflight_20261204T115718Z_cb898baf",
+    "pretrained": "/home/data2/XintongHu/SBA-Net_backbone_exp/pretrained/mit_b1_imagenet1k_from_hf.pth",
+    "pretrained_sha256": "b78b1406dc196a2df23b6b21405503c459bf0a2759853209bddd80792c30afe4",
+    "group": "B1",
+    "region_weights": [
+      0,
+      0,
+      0
+    ],
+    "seed": 10,
+    "input_size": 352,
+    "batch_size": 4,
+    "epochs": 80,
+    "checkpoint_epoch": 80,
+    "save_from_epoch": 20,
+    "optimizer": {
+      "name": "adam",
+      "lr": 0.0001,
+      "weight_decay": 0.0005
+    },
+    "scheduler": {
+      "name": "exponential",
+      "gamma": 0.9,
+      "step_after_saved_epoch": true
+    },
+    "cudnn": {
+      "benchmark": true,
+      "deterministic": false
+    },
+    "num_workers": 0,
+    "train_count": 1400,
+    "test_count": 600
+  },
+  "implementation_sha256": "e5d25e2b7ee825190aedf872f0b7d047f6fda58cebcfc33dc7b841ea5f4c1b51",
+  "initial_model_state_sha256": "2a55eb961c860ddcf461d7f54b13d860de70b7a1ba68ac3fdb23e34ed4471c2d",
+  "model_sources_lock_sha256": "7ae33a72c1d7222795293e4806452bade944eaab10a8bb33e489053feab50aa7",
+  "inputs_lock_sha256": "293e51f973fb56b5e0eea1ab6bc5f319bd411ea2884d28da26c8f622944c9d9b",
+  "preparation_lock_sha256": "a8e3aa27b6ade7d3e4f34c088fa79b3a6a65b7807f62cc42cb93664b8ca98ba3",
+  "pretrained_sha256": "b78b1406dc196a2df23b6b21405503c459bf0a2759853209bddd80792c30afe4",
+  "environment": {
+    "python": "3.8.10 (default, Mar 18 2025, 20:04:55) \n[GCC 9.4.0]",
+    "executable": "/home/data2/XintongHu/SBA-Net-MiTB1-NAMLab-D1/environments/d1_mitb1_py38/bin/python",
+    "prefix": "/home/data2/XintongHu/SBA-Net-MiTB1-NAMLab-D1/environments/d1_mitb1_py38",
+    "cuda_visible_devices": "GPU-79f8c602-e0cf-9b4d-ae72-4f8526881c4f",
+    "modules": {
+      "torch": {
+        "version": "2.1.2+cu118",
+        "file": "/home/data2/XintongHu/SBA-Net-MiTB1-NAMLab-D1/environments/d1_mitb1_py38/lib/python3.8/site-packages/_snapshot_layers/01/torch/__init__.py"
+      },
+      "torchvision": {
+        "version": "0.16.2+cu118",
+        "file": "/home/data2/XintongHu/SBA-Net-MiTB1-NAMLab-D1/environments/d1_mitb1_py38/lib/python3.8/site-packages/_snapshot_layers/01/torchvision/__init__.py"
+      },
+      "numpy": {
+        "version": "1.24.1",
+        "file": "/home/data2/XintongHu/SBA-Net-MiTB1-NAMLab-D1/environments/d1_mitb1_py38/lib/python3.8/site-packages/_snapshot_layers/01/numpy/__init__.py"
+      },
+      "scipy": {
+        "version": "1.10.1",
+        "file": "/home/data2/XintongHu/SBA-Net-MiTB1-NAMLab-D1/environments/d1_mitb1_py38/lib/python3.8/site-packages/_snapshot_layers/01/scipy/__init__.py"
+      },
+      "cv2": {
+        "version": "4.12.0",
+        "file": "/home/data2/XintongHu/SBA-Net-MiTB1-NAMLab-D1/environments/d1_mitb1_py38/lib/python3.8/site-packages/_snapshot_layers/00/cv2/__init__.py"
+      },
+      "PIL": {
+        "version": "7.0.0",
+        "file": "/home/data2/XintongHu/SBA-Net-MiTB1-NAMLab-D1/environments/d1_mitb1_py38/lib/python3.8/site-packages/_snapshot_layers/02/PIL/__init__.py"
+      },
+      "yaml": {
+        "version": "5.3.1",
+        "file": "/home/data2/XintongHu/SBA-Net-MiTB1-NAMLab-D1/environments/d1_mitb1_py38/lib/python3.8/site-packages/_snapshot_layers/02/yaml/__init__.py"
+      },
+      "tensorboard": {
+        "version": "2.14.0",
+        "file": "/home/data2/XintongHu/SBA-Net-MiTB1-NAMLab-D1/environments/d1_mitb1_py38/lib/python3.8/site-packages/_snapshot_layers/00/tensorboard/__init__.py"
+      }
+    }
+  },
+  "environment_snapshot_sha256": "8dec6301eaa92389d9e577dbcc2322e60bf4ff9aa018d7edb42a0af4038663c0",
+  "gpu": {
+    "index": 4,
+    "uuid": "GPU-79f8c602-e0cf-9b4d-ae72-4f8526881c4f",
+    "free_mib": 24246
+  },
+  "edge_case_and_flip_checks": [
+    {
+      "image_id": "0046",
+      "flipped": false,
+      "aux_valid_pixels": [
+        110081,
+        100159,
+        95559
+      ],
+      "original_valid_pixels": 4160
+    },
+    {
+      "image_id": "0046",
+      "flipped": true,
+      "aux_valid_pixels": [
+        110081,
+        100159,
+        95559
+      ],
+      "original_valid_pixels": 4160
+    },
+    {
+      "image_id": "0467",
+      "flipped": false,
+      "aux_valid_pixels": [
+        0,
+        0,
+        0
+      ],
+      "original_valid_pixels": 0
+    },
+    {
+      "image_id": "0467",
+      "flipped": true,
+      "aux_valid_pixels": [
+        0,
+        0,
+        0
+      ],
+      "original_valid_pixels": 0
+    },
+    {
+      "image_id": "0736",
+      "flipped": false,
+      "aux_valid_pixels": [
+        0,
+        0,
+        0
+      ],
+      "original_valid_pixels": 0
+    },
+    {
+      "image_id": "0736",
+      "flipped": true,
+      "aux_valid_pixels": [
+        0,
+        0,
+        0
+      ],
+      "original_valid_pixels": 0
+    },
+    {
+      "image_id": "1034",
+      "flipped": false,
+      "aux_valid_pixels": [
+        114098,
+        113254,
+        112648
+      ],
+      "original_valid_pixels": 2262
+    },
+    {
+      "image_id": "1034",
+      "flipped": true,
+      "aux_valid_pixels": [
+        114098,
+        113254,
+        112648
+      ],
+      "original_valid_pixels": 2262
+    }
+  ],
+  "code": {
+    "commit": "8afec8f640f2c258b2f074d34bae4107b5deeb2b",
+    "status": "",
+    "branch": "exp/mitb1-namlab-region-20261205"
+  },
+  "config_sha256": "d1a74fc8ac8670f047e0c6db2c4b7fa13d5788a6425c8a7845e5e5db267f499c",
+  "mode": "train"
+}

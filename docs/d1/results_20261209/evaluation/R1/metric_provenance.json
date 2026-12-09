@@ -1,0 +1,88 @@
+{
+  "versions": {
+    "pysodmetrics": "1.6.2",
+    "numpy": "1.24.4",
+    "scipy": "1.10.1",
+    "Pillow": "9.5.0",
+    "opencv": "4.8.1"
+  },
+  "sources": {
+    "sod_metrics.py": "fc1dff11f35bf18036e6c96be091e54080ae4e22985a93cd3edfe733d0ea7d65",
+    "utils.py": "3832e08e013c53d602ca63924c857d36ace1cdff58e28d879fb79b19ef9eecd9"
+  },
+  "baseline_protocol_check": {
+    "status": "pass",
+    "absolute_tolerance": 1e-09,
+    "differences": {
+      "S-measure": 0.0,
+      "Weighted-F": 0.0,
+      "Fmax": 0.0,
+      "Favg": 0.0,
+      "F-adaptive": 0.0,
+      "Emax": 0.0,
+      "Eavg": 0.0,
+      "E-adaptive": 0.0,
+      "MAE": 0.0
+    }
+  },
+  "gt_policy": "Pillow L >127; PySODMetrics 1.6.2 normalize=True",
+  "inference": {
+    "state": "complete",
+    "group": "R1",
+    "training_run": "/home/data2/XintongHu/SBA-Net-MiTB1-NAMLab-D1/runs/d1/train_R1_20261205T174213Z_d33c3689",
+    "checkpoint_sha256": "7860aa13dcd611de1d8f7cfc45dd8b25efd17a1b2743a879654d9f94b0ee2142",
+    "code": {
+      "commit": "8afec8f640f2c258b2f074d34bae4107b5deeb2b",
+      "status": "",
+      "branch": "exp/mitb1-namlab-region-20261205"
+    },
+    "config": {
+      "schema_version": 1,
+      "model": "SSBANet_MiT_B1",
+      "backbone": "mit_b1_spatialpath",
+      "source_project": "/home/data2/XintongHu/SBA-Net_backbone_exp",
+      "namlab_project": "/home/data2/XintongHu/SBA-Net-NAMLab",
+      "preparation_run": "/home/data2/XintongHu/SBA-Net-NAMLab/runs/preflight_20261204T115718Z_cb898baf",
+      "pretrained": "/home/data2/XintongHu/SBA-Net_backbone_exp/pretrained/mit_b1_imagenet1k_from_hf.pth",
+      "pretrained_sha256": "b78b1406dc196a2df23b6b21405503c459bf0a2759853209bddd80792c30afe4",
+      "group": "R1",
+      "region_weights": [
+        0.1,
+        0.15,
+        0.25
+      ],
+      "seed": 10,
+      "input_size": 352,
+      "batch_size": 4,
+      "epochs": 80,
+      "checkpoint_epoch": 80,
+      "save_from_epoch": 20,
+      "optimizer": {
+        "name": "adam",
+        "lr": 0.0001,
+        "weight_decay": 0.0005
+      },
+      "scheduler": {
+        "name": "exponential",
+        "gamma": 0.9,
+        "step_after_saved_epoch": true
+      },
+      "cudnn": {
+        "benchmark": true,
+        "deterministic": false
+      },
+      "num_workers": 0,
+      "train_count": 1400,
+      "test_count": 600
+    },
+    "gpu": {
+      "index": 0,
+      "uuid": "GPU-2f07d86c-ca16-9002-f562-8b3e48e47770",
+      "free_mib": 24246
+    },
+    "prediction_fingerprint": "76608c9c799f5c5aadd4320ae1d9e80ee8029f98fd3bc8994168e19e7304f28b",
+    "image_fingerprint": "20abdde69f397d1fcedf2ca72b66ca9688bd3f782c1979965e7fa081aedea253",
+    "gt_fingerprint": "85ffb2a32b3319bab624adce8788e2b1868abb9fad51a48a964858db56785b94",
+    "protocol": "FP32 eval/no_grad batch1; resize logits then sigmoid; uint8 truncation; no TTA/minmax"
+  }
+}
