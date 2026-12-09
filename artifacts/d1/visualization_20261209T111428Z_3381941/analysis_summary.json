@@ -1,0 +1,413 @@
+{
+  "state": "complete",
+  "created_utc": "20261209T111428Z",
+  "repository_commit_at_script_creation": "fd3f46447c03593a7f3384a96c1ab30fbcf6b935",
+  "metric_environment": {
+    "python": [
+      3,
+      10,
+      22
+    ],
+    "pysodmetrics": "1.6.2",
+    "numpy": "1.24.4",
+    "pillow": "9.5.0",
+    "opencv": "4.8.1"
+  },
+  "test_count": 600,
+  "test_image_fingerprint": "20abdde69f397d1fcedf2ca72b66ca9688bd3f782c1979965e7fa081aedea253",
+  "test_gt_fingerprint": "85ffb2a32b3319bab624adce8788e2b1868abb9fad51a48a964858db56785b94",
+  "b1_prediction_fingerprint": "a10af684237ce7c4bc8fc8117e2f6f89f914e3e991b0d7ad8304e69bc3b59e6e",
+  "r1_prediction_fingerprint": "76608c9c799f5c5aadd4320ae1d9e80ee8029f98fd3bc8994168e19e7304f28b",
+  "aggregate_b1": {
+    "Images": 600,
+    "S-measure": 0.8685193670586874,
+    "Weighted-F": 0.7771469508008662,
+    "Fmax": 0.81823868770141,
+    "Favg": 0.8020543120251376,
+    "F-adaptive": 0.7175995195368934,
+    "Emax": 0.9388501494089699,
+    "Eavg": 0.9287257217152123,
+    "E-adaptive": 0.8843965831071796,
+    "MAE": 0.011347448627689554
+  },
+  "aggregate_r1": {
+    "Images": 600,
+    "S-measure": 0.8521325533012333,
+    "Weighted-F": 0.689061619066061,
+    "Fmax": 0.808388901622067,
+    "Favg": 0.7788445550682184,
+    "F-adaptive": 0.662481938611661,
+    "Emax": 0.9356237035975334,
+    "Eavg": 0.9171330358138918,
+    "E-adaptive": 0.8533461871472056,
+    "MAE": 0.015633471890558553
+  },
+  "aggregate_delta_r1_minus_b1": {
+    "S-measure": -0.0163868137574541,
+    "Weighted-F": -0.08808533173480515,
+    "Fmax": -0.009849786079342948,
+    "Favg": -0.02320975695691918,
+    "F-adaptive": -0.055117580925232335,
+    "Emax": -0.0032264458114364958,
+    "Eavg": -0.011592685901320454,
+    "E-adaptive": -0.031050395959974053,
+    "MAE": 0.004286023262868999
+  },
+  "selection_groups": {
+    "both_metrics_worse": [
+      "0250",
+      "0060",
+      "1670",
+      "0302",
+      "1771",
+      "1814",
+      "0015",
+      "0016",
+      "1818",
+      "0879",
+      "1537",
+      "0388",
+      "0339",
+      "1345",
+      "1438"
+    ],
+    "largest_mae_increase": [
+      "1891",
+      "1892",
+      "1862",
+      "1861",
+      "0250",
+      "1893",
+      "1894",
+      "0811"
+    ],
+    "largest_f_drop": [
+      "0060",
+      "1670",
+      "1364",
+      "0250",
+      "1771",
+      "1827",
+      "1909",
+      "1621"
+    ],
+    "strongest_improvement": [
+      "1852",
+      "0054",
+      "1610",
+      "1712",
+      "0257",
+      "1973",
+      "0354",
+      "0335"
+    ],
+    "near_neutral": [
+      "0755",
+      "1027",
+      "1975",
+      "1970",
+      "0770",
+      "0095",
+      "1927",
+      "0607"
+    ],
+    "small_foreground": [
+      "1000",
+      "1080",
+      "1425",
+      "1587",
+      "1346"
+    ],
+    "large_foreground": [
+      "0054",
+      "0191",
+      "0243",
+      "1973",
+      "0186"
+    ],
+    "many_components": [
+      "0004",
+      "0910",
+      "1118",
+      "0846",
+      "0947"
+    ],
+    "thin_or_elongated": [
+      "1862",
+      "1849",
+      "0820",
+      "1537",
+      "0808"
+    ]
+  },
+  "selected_test_ids": [
+    "0250",
+    "0060",
+    "1670",
+    "0302",
+    "1771",
+    "1814",
+    "0015",
+    "0016",
+    "1818",
+    "0879",
+    "1537",
+    "0388",
+    "0339",
+    "1345",
+    "1438",
+    "1827",
+    "1909",
+    "1118",
+    "1849",
+    "1364",
+    "0910",
+    "1621",
+    "1862",
+    "0947",
+    "0808",
+    "1891",
+    "1892",
+    "1893",
+    "1894",
+    "1861",
+    "0811",
+    "0846",
+    "0820",
+    "1346",
+    "0191",
+    "0243",
+    "1587",
+    "0004",
+    "0095",
+    "1927",
+    "0770",
+    "1425",
+    "0186",
+    "1970",
+    "0607",
+    "1975",
+    "0755",
+    "1027",
+    "1000",
+    "1080",
+    "0335",
+    "0354",
+    "1973",
+    "0257",
+    "1712",
+    "1610",
+    "0054",
+    "1852"
+  ],
+  "train_samples": [
+    "0001",
+    "0002",
+    "0003",
+    "0010",
+    "0017",
+    "0018"
+  ],
+  "train_layer_statistics": {
+    "0001": [
+      {
+        "regions": 15,
+        "foreground_only": 1,
+        "background_only": 11,
+        "conflict": 0,
+        "empty": 3,
+        "expanded_pixels": 660396,
+        "expanded_foreground": 983,
+        "expanded_background": 659413
+      },
+      {
+        "regions": 30,
+        "foreground_only": 1,
+        "background_only": 17,
+        "conflict": 0,
+        "empty": 12,
+        "expanded_pixels": 632267,
+        "expanded_foreground": 983,
+        "expanded_background": 631284
+      },
+      {
+        "regions": 45,
+        "foreground_only": 1,
+        "background_only": 21,
+        "conflict": 0,
+        "empty": 23,
+        "expanded_pixels": 541045,
+        "expanded_foreground": 983,
+        "expanded_background": 540062
+      }
+    ],
+    "0002": [
+      {
+        "regions": 15,
+        "foreground_only": 1,
+        "background_only": 5,
+        "conflict": 3,
+        "empty": 6,
+        "expanded_pixels": 213714,
+        "expanded_foreground": 750,
+        "expanded_background": 212964
+      },
+      {
+        "regions": 30,
+        "foreground_only": 2,
+        "background_only": 14,
+        "conflict": 3,
+        "empty": 11,
+        "expanded_pixels": 360379,
+        "expanded_foreground": 12467,
+        "expanded_background": 347912
+      },
+      {
+        "regions": 45,
+        "foreground_only": 4,
+        "background_only": 17,
+        "conflict": 2,
+        "empty": 22,
+        "expanded_pixels": 401153,
+        "expanded_foreground": 34017,
+        "expanded_background": 367136
+      }
+    ],
+    "0003": [
+      {
+        "regions": 15,
+        "foreground_only": 1,
+        "background_only": 9,
+        "conflict": 1,
+        "empty": 4,
+        "expanded_pixels": 483525,
+        "expanded_foreground": 2249,
+        "expanded_background": 481276
+      },
+      {
+        "regions": 30,
+        "foreground_only": 7,
+        "background_only": 14,
+        "conflict": 1,
+        "empty": 8,
+        "expanded_pixels": 521004,
+        "expanded_foreground": 9664,
+        "expanded_background": 511340
+      },
+      {
+        "regions": 45,
+        "foreground_only": 11,
+        "background_only": 18,
+        "conflict": 3,
+        "empty": 13,
+        "expanded_pixels": 518860,
+        "expanded_foreground": 10035,
+        "expanded_background": 508825
+      }
+    ],
+    "0010": [
+      {
+        "regions": 15,
+        "foreground_only": 5,
+        "background_only": 2,
+        "conflict": 1,
+        "empty": 7,
+        "expanded_pixels": 423339,
+        "expanded_foreground": 81645,
+        "expanded_background": 341694
+      },
+      {
+        "regions": 30,
+        "foreground_only": 10,
+        "background_only": 3,
+        "conflict": 0,
+        "empty": 17,
+        "expanded_pixels": 486020,
+        "expanded_foreground": 82888,
+        "expanded_background": 403132
+      },
+      {
+        "regions": 45,
+        "foreground_only": 10,
+        "background_only": 3,
+        "conflict": 0,
+        "empty": 32,
+        "expanded_pixels": 482774,
+        "expanded_foreground": 82737,
+        "expanded_background": 400037
+      }
+    ],
+    "0017": [
+      {
+        "regions": 15,
+        "foreground_only": 4,
+        "background_only": 6,
+        "conflict": 1,
+        "empty": 4,
+        "expanded_pixels": 61906,
+        "expanded_foreground": 2294,
+        "expanded_background": 59612
+      },
+      {
+        "regions": 30,
+        "foreground_only": 7,
+        "background_only": 12,
+        "conflict": 0,
+        "empty": 11,
+        "expanded_pixels": 60514,
+        "expanded_foreground": 2827,
+        "expanded_background": 57687
+      },
+      {
+        "regions": 45,
+        "foreground_only": 7,
+        "background_only": 16,
+        "conflict": 0,
+        "empty": 22,
+        "expanded_pixels": 56908,
+        "expanded_foreground": 2135,
+        "expanded_background": 54773
+      }
+    ],
+    "0018": [
+      {
+        "regions": 15,
+        "foreground_only": 4,
+        "background_only": 7,
+        "conflict": 3,
+        "empty": 1,
+        "expanded_pixels": 19103,
+        "expanded_foreground": 2212,
+        "expanded_background": 16891
+      },
+      {
+        "regions": 30,
+        "foreground_only": 6,
+        "background_only": 10,
+        "conflict": 4,
+        "empty": 10,
+        "expanded_pixels": 45960,
+        "expanded_foreground": 2212,
+        "expanded_background": 43748
+      },
+      {
+        "regions": 45,
+        "foreground_only": 9,
+        "background_only": 16,
+        "conflict": 2,
+        "empty": 18,
+        "expanded_pixels": 47482,
+        "expanded_foreground": 3910,
+        "expanded_background": 43572
+      }
+    ]
+  },
+  "visualization_policy": {
+    "test": "Original + same Dense GT + B1/R1 grayscale predictions + adaptive-threshold FP/FN maps",
+    "ranking": "Per-image PySODMetrics 1.6.2 F-adaptive and MAE; positive delta_MAE and negative delta_F are degradation",
+    "train": "Original + original scribble + NAMLab levels 15/30/45 with scribble overlaid; expanded valid mask only",
+    "dense_training_gt_used": false,
+    "model_or_checkpoint_loaded": false,
+    "training_or_inference_run": false
+  }
+}
