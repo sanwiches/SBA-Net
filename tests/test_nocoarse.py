@@ -15,6 +15,65 @@ from s2_common import file_hash, write_json, idle_gpus
 
 
 class NoCoarseTests(unittest.TestCase):
+    def gpu_failure_fixture(self):
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        root = Path(temp.name)
+        (root / 'locks').mkdir()
+        run = root / 'runs/train_20261209T185714Z_984ce4e7'
+        state = {'state': 'failed', 'error': pipeline.GPU_RACE_ERROR,
+                 'optimizer_updates': 0, 'formal_training_started': False, 'pid': 42}
+        write_json(run / 'status.json', state)
+        write_json(root / 'runs/latest_training.json', {'run': str(run), 'pid': 42})
+        control = root / 'setup_runs/control'
+        receipt = {'state': 'failed', 'run': str(run), 'training_status': state.copy()}
+        write_json(control / 'receipt.json', receipt)
+        info = {'state': 'failed', 'report_directory': str(control)}
+        write_json(root / 'runs/latest_training_control.json', info)
+        out = root / 'setup_runs/nocoarse_old'
+        write_json(out / 'pipeline_status.json', {'state': 'failed'})
+        return root, run, state, control, receipt, info, out
+
+    def test_failed_pipeline_retry_requires_zero_updates_and_exited_processes(self):
+        root, run, state, _, _, _, out = self.gpu_failure_fixture()
+        previous = {'pipeline': str(out), 'pid': 41}
+        with mock.patch.object(pipeline, 'process_matches', return_value=False):
+            pipeline.validate_failed_retry(root, previous)
+            for key, value in [('optimizer_updates', 1), ('formal_training_started', True),
+                               ('error', 'Unrelated failure'), ('state', 'training')]:
+                changed = dict(state, **{key: value})
+                write_json(run / 'status.json', changed)
+                with self.assertRaises(ValueError):
+                    pipeline.validate_failed_retry(root, previous)
+            write_json(run / 'status.json', state)
+        with mock.patch.object(pipeline, 'process_matches', return_value=True):
+            with self.assertRaises(ValueError):
+                pipeline.validate_failed_retry(root, previous)
+        self.assertTrue((out / 'pipeline_status.json').is_file())
+
+    def test_old_gpu_failure_cannot_hide_a_new_controller_error(self):
+        root, _, _, control, receipt, info, _ = self.gpu_failure_fixture()
+        receipt.pop('training_status')
+        write_json(control / 'receipt.json', receipt)
+        self.assertFalse(pipeline.launch_lost_gpu(root, info))
+
+    def test_worker_requeues_gpu_failure_even_when_controller_exits_nonzero(self):
+        root, _, _, _, _, _, old = self.gpu_failure_fixture()
+        out = root / 'setup_runs/nocoarse_new'
+        out.mkdir()
+        chosen = {'index': 3}
+        with mock.patch.object(pipeline, 'wait_parent', return_value=root / 'parent'), \
+             mock.patch.object(pipeline, 'prepare', return_value=(root / 'parent', Path('/python'))), \
+             mock.patch.object(pipeline, 'command', side_effect=[0, 0, 2]) as commands, \
+             mock.patch.object(pipeline, 'accept_new_check'), \
+             mock.patch.object(pipeline, 'process_matches', return_value=False), \
+             mock.patch.object(pipeline, 'wait_gpu', side_effect=[chosen, RuntimeError('test reached next GPU wait')]) as wait:
+            with self.assertRaisesRegex(RuntimeError, 'test reached next GPU wait'):
+                pipeline.worker(root, out, None)
+            self.assertEqual(wait.call_count, 2)
+            self.assertEqual(commands.call_count, 3)
+        self.assertTrue((old / 'pipeline_status.json').is_file())
+
     def test_recipe_keeps_auxiliary_budget_and_training_protocol(self):
         current = json.loads((ROOT / 'configs/train_s2.json').read_text())
         support.validate_protocol(current)

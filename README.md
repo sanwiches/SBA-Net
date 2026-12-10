@@ -30,6 +30,8 @@
 
 用 `/usr/bin/python3 -B run_nocoarse.py status` 查看排队或训练状态。重复 `start` 会显示已有任务，不启动第二次训练。日志路径由启动命令打印；异常时保留现场，不从已有部分权重静默续训。
 
+若旧管理进程已退出，且失败回执明确为启动前 GPU 不再空闲、优化器更新为零，可运行 `/usr/bin/python3 -B run_nocoarse.py start --retry-failed` 创建新的排队流程。原失败日志保留，重跑当前提交的真实批次验收；已有训练更新或其他失败不适用。排队期间再次发生同类零更新 GPU 退出时会自动重新等待。
+
 ## 沿用的协议
 
 Swin-Tiny + VGG 浅层 stem、原有 BAM/DAS/解码器和边界监督；352×352，batch=4，seed=10，1400 张训练图，80 epochs，Adam lr=1e-4、weight_decay=5e-4。第 20–80 轮先保存再执行 gamma=0.9 调度。保留父实验 cuDNN 配置；不承诺不同 GPU 的训练逐位确定性。
@@ -40,6 +42,6 @@ Swin-Tiny + VGG 浅层 stem、原有 BAM/DAS/解码器和边界监督；352×352
 
 ## 当前验证范围
 
-开发工作区通过 11 项 CPU 流程检查及全部 Python 语法检查。该工作区没有 PyTorch/GPU，CPU 数值测试和真实 GPU 检查由上述服务器脚本在训练前强制执行；当前未启动或完成本次服务器训练。
+开发工作区通过 14 项 CPU 流程检查及全部 Python 语法检查。该工作区没有 PyTorch/GPU，CPU 数值测试和真实 GPU 检查由上述服务器脚本在训练前强制执行；当前未启动或完成本次服务器训练。
 
 原始源码来源：ZhouHuang23/SBA-Net、用户的 Swin-S1/S2 与 NAMLab 实验，详见继承的 `provenance/source_origins.json`。

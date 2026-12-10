@@ -1,7 +1,7 @@
 {
   "local_tests": {
     "test_nocoarse.py": {
-      "passed": 5
+      "passed": 8
     },
     "test_training_guards.py": {
       "passed": 6
@@ -13,5 +13,6 @@
   "gpu_available_in_development_workspace": false,
   "cpu_numerics": "Mandatory server preflight, not run locally",
   "real_batch": "Mandatory server preflight, not run locally",
-  "formal_training": "Not started locally"
+  "formal_training": "Not started locally",
+  "gpu_race_regression": "Controller nonzero exit requeues only a confirmed pre-CUDA GPU-idle failure with zero updates; explicit retry preserves old logs and rejects active or partially trained runs."
 }

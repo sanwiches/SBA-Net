@@ -19,6 +19,7 @@ from s2_common import (project_root, require, file_hash, write_json, git, now,
 PARENT_NAME = 'SBA-Net-Swin-S2-NAMLab'
 PARENT_COMMIT = '22b97446c7592069e0f0350ab28c3adf36c2b512'
 WEIGHTS = [0, 0.15, 0.35]
+GPU_RACE_ERROR = 'ValueError: Selected GPU is no longer idle; CUDA work was not started'
 
 
 def read(path):
@@ -40,6 +41,41 @@ def process_matches(pid, marker):
     except OSError:
         return False
     return str(ROOT) in text and marker in text
+
+
+def gpu_race_before_training(status):
+    return (status.get('state') == 'failed' and status.get('error') == GPU_RACE_ERROR
+            and status.get('optimizer_updates') == 0
+            and status.get('formal_training_started') is False)
+
+
+def launch_lost_gpu(root, receipt_info):
+    if receipt_info.get('state') != 'failed':
+        return False
+    # Use this launch's receipt, never an unrelated older failed worker.
+    receipt = read(Path(receipt_info['report_directory']) / 'receipt.json')
+    if not gpu_race_before_training(receipt.get('training_status', {})):
+        return False
+    pointer = read(root / 'runs/latest_training.json')
+    require(receipt.get('run') == pointer['run'], 'GPU retry receipt belongs to another run')
+    from s2_training_support import run_path
+    run = run_path(root, pointer['run'])
+    status = read(run / 'status.json')
+    return (gpu_race_before_training(status)
+            and not process_matches(status.get('pid') or pointer.get('pid'), 's2_train_worker.py'))
+
+
+def validate_failed_retry(root, info):
+    pipeline = Path(info['pipeline']).resolve()
+    require(pipeline.parent == root / 'setup_runs', 'Unexpected previous pipeline path')
+    status = read(pipeline / 'pipeline_status.json')
+    require(status.get('state') == 'failed'
+            and not process_matches(info.get('pid'), 'run_nocoarse.py'),
+            'Retry requires a failed pipeline whose manager has exited')
+    with (root / 'locks/nocoarse_pipeline.lock').open('a+') as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    require(launch_lost_gpu(root, read(root / 'runs/latest_training_control.json')),
+            'Retry is limited to an exited GPU-idle rejection with zero optimizer updates')
 
 
 def command(args, log, env=None):
@@ -234,19 +270,13 @@ def worker(root, out, conda):
                 update(out, phase='launch_training')
                 code = command([python, '-I', '-B', root / 'control_s2_training.py', 'start', '--gpu', chosen['index']],
                                out / ('start_%d.log' % attempt))
-                require(code == 0, 'Training launch failed; inspect ' + str(out / ('start_%d.log' % attempt)))
                 receipt_info = read(root / 'runs/latest_training_control.json')
-                if receipt_info['state'] == 'prepared_waiting_for_idle_gpu':
+                if code == 0 and receipt_info['state'] == 'prepared_waiting_for_idle_gpu':
                     continue
-                if receipt_info['state'] == 'failed':
-                    failed_pointer = read(root / 'runs/latest_training.json')
-                    failed_run = Path(failed_pointer['run']).resolve()
-                    require(failed_run.parent == root / 'runs', 'Unexpected failed-training path')
-                    failed_status = read(failed_run / 'status.json')
-                    if (failed_status.get('error') == 'ValueError: Selected GPU is no longer idle; CUDA work was not started'
-                            and failed_status.get('optimizer_updates') == 0 and
-                            failed_status.get('formal_training_started') is False):
-                        continue
+                if launch_lost_gpu(root, receipt_info):
+                    update(out, phase='waiting_after_GPU_race', attempt=attempt)
+                    continue
+                require(code == 0, 'Training launch failed; inspect ' + str(out / ('start_%d.log' % attempt)))
                 require(receipt_info['state'] in ('training_started', 'initializing_in_background', 'complete'),
                         'Training was not started: ' + receipt_info['state'])
                 break
@@ -281,6 +311,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('action', choices=('start', 'status'), nargs='?', default='status')
     parser.add_argument('--conda', help='Absolute Conda executable if CONDA_EXE is unavailable')
+    parser.add_argument('--retry-failed', action='store_true',
+                        help='Requeue an exited GPU-idle rejection with zero updates; retain old logs')
     parser.add_argument('--worker', type=Path, help=argparse.SUPPRESS)
     args = parser.parse_args()
     root = project_root(ROOT)
@@ -304,9 +336,11 @@ def main():
         fcntl.flock(launch_lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         if pointer.exists():
             info = read(pointer)
-            print(json.dumps(read(Path(info['pipeline']) / 'pipeline_status.json'), ensure_ascii=False, indent=2))
-            print('Existing pipeline retained; no duplicate training was launched.')
-            return
+            if not args.retry_failed:
+                print(json.dumps(read(Path(info['pipeline']) / 'pipeline_status.json'), ensure_ascii=False, indent=2))
+                print('Existing pipeline retained; no duplicate training was launched.')
+                return
+            validate_failed_retry(root, info)
         source_guard(root)
         require(not git(root, 'status', '--porcelain=v1', '--untracked-files=no'), 'Uncommitted source edits exist')
         out = fresh_run(root, 'setup_runs', 'nocoarse')
