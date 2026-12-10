@@ -18,6 +18,17 @@ import d2_visual_helpers as V
 
 
 class Diagnostics(unittest.TestCase):
+    def test_explicit_gpu5_selection_has_no_fallback(self):
+        rows = '3, GPU-three, 24000, 0\n4, GPU-four, 24000, 0\n5, GPU-five, 24000, 0'
+        self.assertEqual(E.select_gpu(rows, 'GPU-three\nGPU-four', 5), 'GPU-five')
+        with self.assertRaisesRegex(RuntimeError, 'GPU5'):
+            E.select_gpu(rows, 'GPU-five', 5)
+        with self.assertRaisesRegex(RuntimeError, 'GPU5'):
+            E.select_gpu('4, GPU-four, 24000, 0', '', 5)
+        for index in (0, 1, 2, 3, 6, 7):
+            with self.assertRaisesRegex(RuntimeError, 'Only physical'):
+                E.select_gpu(rows, '', index)
+
     def test_gpu4_only_even_when_gpu3_is_free(self):
         rows = '3, GPU-three, 24000, 0\n4, GPU-four, 20000, 0'
         self.assertEqual(E.select_gpu(rows, ''), 'GPU-four')

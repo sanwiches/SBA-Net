@@ -6,7 +6,7 @@
 - `tools/evaluate_d2.py`：服务器后台推理、PySODMetrics 1.6.2评价、逐图诊断、S1/VGG配对复算、可视化与独立结果分支推送。
 - `tests/test_d2_evaluation.py`：空GT、保存灰度尺度、RGB GT、尺寸/选项歧义、训练状态和归档可重试性的合成测试。
 
-当前没有 D2 正式测试指标或预测图。云端工作区没有实验室服务器权重、测试集或 PyTorch；仅完成训练记录审计、图表生成、12项合成测试和语法检查。实际600图评价须在服务器运行。
+当前没有 D2 正式测试指标或预测图。云端工作区没有实验室服务器权重、测试集或 PyTorch；仅完成训练记录审计、图表生成、13项合成测试和语法检查。实际600图评价须在服务器运行。
 
 ## 服务器一次启动
 
@@ -22,10 +22,10 @@ git -C "$D2_EVAL" remote set-url --push origin \
 /usr/bin/python3 -B "$D2_EVAL/tools/evaluate_d2.py" start \
   --project "$D2_PROJECT" \
   --eval-python /home/data2/XintongHu/GeleNet/envs/sod_eval_162/bin/python \
-  --gpu 4 --push
+  --gpu 5 --push
 ```
 
-按最新要求仅使用物理GPU4，需无计算进程、利用率不高于5%、至少8GB空余；CUDA初始化前再次核查。GPU4繁忙时停止，不切换其他显卡。仅显式传入 `--gpu cpu` 时使用CPU。不会停止其他任务，不改变现有环境。
+2026-12-10用户已同意将本次评价从GPU4改至GPU5，上述命令显式传入 `--gpu 5`。脚本支持显式选择物理GPU4/5，默认仍为4；所选GPU需无计算进程、利用率不高于5%、至少8GB空余，CUDA初始化前再次核查。繁忙时停止，不自动切换显卡。仅显式传入 `--gpu cpu` 时使用CPU。GPU1/3不用于评价，不停止已有任务，不改变训练环境。
 
 自动发现历史预测：S1目录及指定VGG原运行目录中，ID严格匹配这600张的唯一预测目录。多份时停止并在status中说明，需要在新启动时用 `--s1-preds` / `--vgg-preds` 指定；缺失时报告该对照未完成。测试图像、GT和预测存在任何尺寸不一致都停止，不静默缩放。环境路径来自已归档的迁移记录。
 

@@ -91,20 +91,21 @@ def validate_training(project):
     return run, checkpoint, inputs
 
 
-def select_gpu(rows, processes):
-    """Only physical GPU4 is authorized for this evaluation."""
+def select_gpu(rows, processes, index=4):
+    """Check the explicitly selected GPU; never fall back to another device."""
+    require(index in (4, 5), 'Only physical GPU4 or GPU5 may be selected.')
     gpu_rows = {int(r[0].strip()): r for r in csv.reader(rows.splitlines())}
-    row = gpu_rows.get(4)
+    row = gpu_rows.get(index)
     busy = {line.strip() for line in processes.splitlines()}
     require(row is not None and int(row[2]) >= 8000 and int(row[3]) <= 5 and
-            row[1].strip() not in busy, 'Physical GPU4 is unavailable or busy; no inference was started.')
+            row[1].strip() not in busy, 'Physical GPU{} is unavailable or busy; no inference was started.'.format(index))
     return row[1].strip()
 
 
-def current_gpu4():
+def current_gpu(index):
     rows = command(['nvidia-smi', '--query-gpu=index,uuid,memory.free,utilization.gpu', '--format=csv,noheader,nounits'])
     processes = command(['nvidia-smi', '--query-compute-apps=gpu_uuid', '--format=csv,noheader'])
-    return select_gpu(rows, processes)
+    return select_gpu(rows, processes, index)
 
 
 def find_eval_python(explicit=None):
@@ -159,7 +160,8 @@ def infer(config):
     device = torch.device('cuda:0' if config['gpu_uuid'] else 'cpu')
     torch.set_num_threads(4)
     if config['gpu_uuid']:
-        require(current_gpu4() == config['gpu_uuid'], 'GPU4 changed before CUDA initialization.')
+        require(current_gpu(int(config['gpu'])) == config['gpu_uuid'],
+                'Selected GPU changed before CUDA initialization.')
     model.to(device).eval()
     mean_std = scipy.io.loadmat(config['mean_std'])
     mean = np.asarray(mean_std['mean'], dtype=np.float32).reshape(1, 1, 3)
@@ -446,10 +448,10 @@ def worker(config):
         write(out / 'config.json', config)
         command([train_python, '-B', __file__, 'pair', '--out', out])
         config = read(out / 'config.json')
-        if config.get('gpu') == '4':
-            config['gpu_uuid'] = current_gpu4()
+        if config.get('gpu') in ('4', '5'):
+            config['gpu_uuid'] = current_gpu(int(config['gpu']))
         else:
-            require(config.get('gpu') == 'cpu', 'Only physical GPU4 or explicit CPU is authorized.')
+            require(config.get('gpu') == 'cpu', 'Select physical GPU4/GPU5 or explicit CPU.')
             config['gpu_uuid'] = None
         write(out / 'config.json', config)
         for phase, python in [('infer', train_python), ('metrics', eval_python), ('plot', train_python)]:
@@ -552,7 +554,7 @@ def main():
     parser.add_argument('--vgg-preds')
     parser.add_argument('--test-list', help='Explicit existing test-ID manifest; optional when absent from dataset')
     parser.add_argument('--train-list', help='Explicit existing training-ID manifest; must match D2 training hash')
-    parser.add_argument('--gpu', choices=('cpu', '4'), default='4')
+    parser.add_argument('--gpu', choices=('cpu', '4', '5'), default='4')
     parser.add_argument('--push', action='store_true')
     args = parser.parse_args()
     pointer = REPO / 'evaluations/latest.json'
@@ -579,7 +581,7 @@ def main():
         write(pointer, {'out': str(out), 'pid': p.pid})
         print('D2_EVALUATION_PID=' + str(p.pid))
         print('D2_EVALUATION_OUT=' + str(out))
-        print('Only physical GPU4 is used unless --gpu cpu is explicit. Busy GPU4 stops this evaluation.')
+        print('Selected device: {}. A busy selected GPU stops evaluation; no automatic GPU fallback.'.format(args.gpu))
     else:
         out = args.out or Path(read(pointer)['out'])
         if args.action == 'status':
