@@ -17,6 +17,8 @@ D2_PROJECT=/home/data2/XintongHu/SBA-Net-Swin-S2-NAMLab
 D2_EVAL=/home/data2/XintongHu/SBA-Net-D2-Evaluation-20261210
 git clone --single-branch --branch analysis/swin-s2-evaluation-20261210 \
   "$(git -C "$D2_PROJECT" remote get-url personal)" "$D2_EVAL" &&
+git -C "$D2_EVAL" remote set-url --push origin \
+  "$(git -C "$D2_PROJECT" remote get-url --push personal)" &&
 /usr/bin/python3 -B "$D2_EVAL/tools/evaluate_d2.py" start \
   --project "$D2_PROJECT" \
   --eval-python /home/data2/XintongHu/GeleNet/envs/sod_eval_162/bin/python \
