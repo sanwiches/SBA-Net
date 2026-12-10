@@ -1,0 +1,357 @@
+{
+  "schema_version": 1,
+  "audit_date_asia_shanghai": "2026-12-10",
+  "repository": "sanwiches/SBA-Net",
+  "default_branch": "repro/s-eor-paper-corrected-baseline-20261203",
+  "status_policy": "Historical snapshot only; absence of a GitHub branch does not prove absence of server implementation",
+  "sources": {
+    "baseline": "https://github.com/sanwiches/SBA-Net/tree/ef0a10717683a2781c04c575b3ef1fd894b10829/docs/reproduction/20261203",
+    "mit_early": "https://github.com/sanwiches/SBA-Net/tree/fe7a3439071aae448da7068e895d2d6b32686c9d/docs/visualization/mitb1_20261205",
+    "mit_code": "https://github.com/sanwiches/SBA-Net/blob/8afec8f640f2c258b2f074d34bae4107b5deeb2b/vendor/mit_source/model/backbone/SBAFeatureAdapter.py",
+    "swin_early": "https://github.com/sanwiches/SBA-Net/tree/9ef722855df0535b0b560435ea451cda4c38f7c2/docs/visualization/swintiny_s1_20261205",
+    "swin_code": "https://github.com/sanwiches/SBA-Net/tree/22b97446c7592069e0f0350ab28c3adf36c2b512/src/sbanet_swin",
+    "region_code": "https://github.com/sanwiches/SBA-Net/tree/a6f2a0d1c861fb4c4576be534f42473f1f4d8942/namlab",
+    "region_train": "https://github.com/sanwiches/SBA-Net/tree/d02acd671c70eb41be44fa4683e44ac3a42c452f/records/namlab/train_pair_20261205T035828Z_8b758a0c",
+    "region_eval": "https://github.com/sanwiches/SBA-Net/tree/a0de0ddc63354aee8c23e5e863df4f9a9a4003cd/records/namlab/training_visualization_analysis_20261209T120530Z_9da04925/prior_evaluation600",
+    "region_review": "https://github.com/sanwiches/SBA-Net/tree/a0de0ddc63354aee8c23e5e863df4f9a9a4003cd/records/namlab/training_visualization_review_20261209T130000Z_3960cc9",
+    "region_visual": "https://github.com/sanwiches/SBA-Net/tree/a0de0ddc63354aee8c23e5e863df4f9a9a4003cd/records/namlab/training_visualization_analysis_20261209T120530Z_9da04925",
+    "cam": "https://github.com/sanwiches/SBA-Net/tree/9f73e420d465cac46d91ffe7f11e415aba1150b1/docs/experiments/namlab",
+    "cam_trace": "https://github.com/sanwiches/SBA-Net/blob/9f73e420d465cac46d91ffe7f11e415aba1150b1/docs/experiments/namlab/cam_trace_20261205/REPORT.md",
+    "mit_joint": "https://github.com/sanwiches/SBA-Net/tree/d35a53bc91e5111f4bb834b1e01c09a1feee74d9/docs/d1/results_20261209",
+    "mit_joint_code": "https://github.com/sanwiches/SBA-Net/tree/8afec8f640f2c258b2f074d34bae4107b5deeb2b/d1",
+    "mit_visual": "https://github.com/sanwiches/SBA-Net/tree/d35a53bc91e5111f4bb834b1e01c09a1feee74d9/artifacts/d1/visualization_20261209T111428Z_3381941",
+    "swin_joint": "https://github.com/sanwiches/SBA-Net/tree/ad5c1e628202b2e117152d06f110cfd621f6a2f3/docs/evaluation/d2/test600_20261210T035825Z_ffad8620",
+    "swin_joint_train": "https://github.com/sanwiches/SBA-Net/tree/6d79d1711ffc72d3e62c52299d7459c67a47579b",
+    "swin_nocoarse": "https://github.com/sanwiches/SBA-Net/blob/46a7a4477e303e1f461a987c7faed5cd34d4b9f9/provenance/nocoarse_parent.json",
+    "swin_nocoarse_status": "https://github.com/sanwiches/SBA-Net/blob/687adf06d2dec228683617d484dbb2a42e069a1a/summary.json",
+    "ness_author": "https://github.com/EricLie-c/NESS-Net/tree/7b3d6316fab568637315751ce406c41d6b75e93a"
+  },
+  "lines": [
+    {
+      "id": "backbone-mitb1",
+      "title": "更换骨干为 MiT-B1 线",
+      "file": "backbone-mitb1.md",
+      "backbone": "MiT-B1 + SpatialPath + five-stage adapter",
+      "scope": "保留SBA解码器与原损失，研究骨干组合替换",
+      "parents": [
+        "baseline"
+      ],
+      "status": "evaluated",
+      "sources": [
+        "mit_early",
+        "mit_code"
+      ],
+      "metrics": {
+        "historical_vgg": {
+          "Images": 600,
+          "S-measure": 0.8639265113805716,
+          "Weighted-F": 0.7520514408287561,
+          "Fmax": 0.8199025962508636,
+          "Favg": 0.8006565647945225,
+          "F-adaptive": 0.7277036112061857,
+          "Emax": 0.9385204198360949,
+          "Eavg": 0.9286532349752463,
+          "E-adaptive": 0.8894648530491062,
+          "MAE": 0.015138125626271638
+        },
+        "early_mit": {
+          "E-adaptive": 0.8868366633559466,
+          "Eavg": 0.9295811306174894,
+          "Emax": 0.9413050266110209,
+          "F-adaptive": 0.7229467394594337,
+          "Favg": 0.8053845463277693,
+          "Fmax": 0.8203265239480266,
+          "Images": 600,
+          "MAE": 0.012657167388388669,
+          "S-measure": 0.8697250442758521,
+          "Weighted-F": 0.7756684463174582
+        }
+      }
+    },
+    {
+      "id": "backbone-swin",
+      "title": "更换骨干为 Swin 线",
+      "file": "backbone-swin.md",
+      "backbone": "Swin-Tiny + VGG shallow stem + feature adapter",
+      "scope": "保留SBA解码器与原损失，研究Swin骨干组合",
+      "parents": [
+        "baseline"
+      ],
+      "status": "evaluated",
+      "sources": [
+        "swin_early",
+        "swin_code"
+      ],
+      "metrics": {
+        "historical_vgg": {
+          "Images": 600,
+          "S-measure": 0.8639265113805716,
+          "Weighted-F": 0.7520514408287561,
+          "Fmax": 0.8199025962508636,
+          "Favg": 0.8006565647945225,
+          "F-adaptive": 0.7277036112061857,
+          "Emax": 0.9385204198360949,
+          "Eavg": 0.9286532349752463,
+          "E-adaptive": 0.8894648530491062,
+          "MAE": 0.015138125626271638
+        },
+        "swin_s1": {
+          "Images": 600,
+          "S-measure": 0.7590727594754562,
+          "Weighted-F": 0.46808903447220235,
+          "Fmax": 0.7077855610406069,
+          "Favg": 0.6590270979988047,
+          "F-adaptive": 0.5660448620456846,
+          "Emax": 0.8661964731469698,
+          "Eavg": 0.8099658587833145,
+          "E-adaptive": 0.7808415370185425,
+          "MAE": 0.03373227503210712
+        }
+      }
+    },
+    {
+      "id": "namlab-region-loss",
+      "title": "损失函数引入 NAMLab 区域监督线",
+      "file": "namlab-region-loss.md",
+      "backbone": "VGG16",
+      "scope": "将涂鸦扩展为区域辅助目标，新增masked BCE，不改CAM生成",
+      "parents": [
+        "baseline"
+      ],
+      "status": "paired_evaluated",
+      "sources": [
+        "region_code",
+        "region_train",
+        "region_eval",
+        "region_review",
+        "region_visual"
+      ],
+      "metrics": {
+        "B1": {
+          "Images": 600,
+          "S-measure": 0.8650464744265342,
+          "Weighted-F": 0.7760617106831691,
+          "Fmax": 0.8196832248254856,
+          "Favg": 0.8044697136901744,
+          "F-adaptive": 0.7157218065093048,
+          "Emax": 0.9377709842004991,
+          "Eavg": 0.9242299370855656,
+          "E-adaptive": 0.8820940384133958,
+          "MAE": 0.014046821339994721
+        },
+        "R1": {
+          "Images": 600,
+          "S-measure": 0.8625930605888558,
+          "Weighted-F": 0.7344396825178117,
+          "Fmax": 0.8105703468653137,
+          "Favg": 0.7754520305785166,
+          "F-adaptive": 0.6403056663305957,
+          "Emax": 0.9331004854988072,
+          "Eavg": 0.9138271063923072,
+          "E-adaptive": 0.8298635281648611,
+          "MAE": 0.01552571808349791
+        }
+      }
+    },
+    {
+      "id": "ness-boundary",
+      "title": "边界用 NESS 线",
+      "file": "ness-boundary.md",
+      "backbone": "项目历史规划沿用SBA主网；GitHub实现尚待核对",
+      "scope": "NESS风格NAMLab边界先验与边界监督迁移",
+      "parents": [
+        "baseline"
+      ],
+      "status": "github_location_unverified",
+      "sources": [
+        "ness_author"
+      ],
+      "metrics": null
+    },
+    {
+      "id": "namlab-cam",
+      "title": "CAM 引入 NAMLab 线",
+      "file": "namlab-cam.md",
+      "backbone": "SBA预处理与CAM/BLG路径",
+      "scope": "CAM、CRF与区域候选的标签生成诊断，不是区域辅助损失",
+      "parents": [
+        "baseline"
+      ],
+      "status": "diagnostics_and_candidate_preview",
+      "sources": [
+        "cam",
+        "cam_trace"
+      ],
+      "metrics": null
+    },
+    {
+      "id": "mitb1-namlab-region-loss",
+      "title": "MiT-B1 线加入 NAMLab 区域损失线",
+      "file": "mitb1-namlab-region-loss.md",
+      "backbone": "MiT-B1 + SpatialPath + five-stage adapter",
+      "scope": "在MiT组合内建立B1/R1严格配对，新增区域辅助损失",
+      "parents": [
+        "backbone-mitb1",
+        "namlab-region-loss"
+      ],
+      "status": "paired_evaluated",
+      "sources": [
+        "mit_joint_code",
+        "mit_joint",
+        "mit_visual"
+      ],
+      "metrics": {
+        "B1": {
+          "Images": 600,
+          "S-measure": 0.8685193670586874,
+          "Weighted-F": 0.7771469508008662,
+          "Fmax": 0.81823868770141,
+          "Favg": 0.8020543120251376,
+          "F-adaptive": 0.7175995195368934,
+          "Emax": 0.9388501494089699,
+          "Eavg": 0.9287257217152123,
+          "E-adaptive": 0.8843965831071796,
+          "MAE": 0.011347448627689554
+        },
+        "R1": {
+          "Images": 600,
+          "S-measure": 0.8521325533012333,
+          "Weighted-F": 0.689061619066061,
+          "Fmax": 0.808388901622067,
+          "Favg": 0.7788445550682184,
+          "F-adaptive": 0.662481938611661,
+          "Emax": 0.9356237035975334,
+          "Eavg": 0.9171330358138918,
+          "E-adaptive": 0.8533461871472056,
+          "MAE": 0.015633471890558553
+        }
+      }
+    },
+    {
+      "id": "swin-namlab-region-loss",
+      "title": "Swin 线加入 NAMLab 区域损失线",
+      "file": "swin-namlab-region-loss.md",
+      "backbone": "Swin-Tiny + VGG shallow stem + feature adapter",
+      "scope": "Swin组合加入区域损失，NoCoarse是本线下的权重消融",
+      "parents": [
+        "backbone-swin",
+        "namlab-region-loss"
+      ],
+      "status": "evaluated_with_running_ablation_snapshot",
+      "sources": [
+        "swin_joint_train",
+        "swin_joint",
+        "swin_nocoarse",
+        "swin_nocoarse_status"
+      ],
+      "metrics": {
+        "S1": {
+          "Images": 600,
+          "S-measure": 0.7590727594754562,
+          "Weighted-F": 0.46808903447220235,
+          "Fmax": 0.7077855610406069,
+          "Favg": 0.6590270979988047,
+          "F-adaptive": 0.5660448620456846,
+          "Emax": 0.8661964731469698,
+          "Eavg": 0.8099658587833145,
+          "E-adaptive": 0.7808415370185425,
+          "MAE": 0.03373227503210712
+        },
+        "S2": {
+          "Images": 600,
+          "S-measure": 0.8055527205888444,
+          "Weighted-F": 0.5753028728694279,
+          "Fmax": 0.7853404304037186,
+          "Favg": 0.7595448863557089,
+          "F-adaptive": 0.6773790168287174,
+          "Emax": 0.9173468818994983,
+          "Eavg": 0.8901093665898767,
+          "E-adaptive": 0.8598481724563084,
+          "MAE": 0.03454555956276661
+        }
+      }
+    }
+  ],
+  "branches": [
+    {
+      "name": "analysis/mitb1-baseline-visualization-20261205",
+      "snapshot_sha": "fe7a3439071aae448da7068e895d2d6b32686c9d",
+      "line_or_role": "backbone-mitb1"
+    },
+    {
+      "name": "analysis/s-eor-baseline-visualization-20261204",
+      "snapshot_sha": "0a92946fb02a0bbe47c0accf4d246899da6cb96a",
+      "line_or_role": "公共基线诊断"
+    },
+    {
+      "name": "analysis/swin-s2-evaluation-20261210",
+      "snapshot_sha": "ec22ecd2e03fcdf31c71a76520c9a7e00b2a74d4",
+      "line_or_role": "swin-namlab-region-loss；评价工具"
+    },
+    {
+      "name": "analysis/swintiny-s1-visualization-20261205",
+      "snapshot_sha": "9ef722855df0535b0b560435ea451cda4c38f7c2",
+      "line_or_role": "backbone-swin"
+    },
+    {
+      "name": "exp/mitb1-namlab-region-20261205",
+      "snapshot_sha": "d35a53bc91e5111f4bb834b1e01c09a1feee74d9",
+      "line_or_role": "mitb1-namlab-region-loss"
+    },
+    {
+      "name": "exp/namlab-region-20261204",
+      "snapshot_sha": "a6f2a0d1c861fb4c4576be534f42473f1f4d8942",
+      "line_or_role": "namlab-region-loss"
+    },
+    {
+      "name": "exp/swin-s2-namlab-20261205",
+      "snapshot_sha": "22b97446c7592069e0f0350ab28c3adf36c2b512",
+      "line_or_role": "swin-namlab-region-loss"
+    },
+    {
+      "name": "exp/swin-s2-nocoarse-20261209",
+      "snapshot_sha": "46a7a4477e303e1f461a987c7faed5cd34d4b9f9",
+      "line_or_role": "swin-namlab-region-loss／NoCoarse"
+    },
+    {
+      "name": "experiment/namlab-pseudolabel-20261204",
+      "snapshot_sha": "9f73e420d465cac46d91ffe7f11e415aba1150b1",
+      "line_or_role": "namlab-cam"
+    },
+    {
+      "name": "repro/s-eor-paper-corrected-baseline-20261203",
+      "snapshot_sha": "ef0a10717683a2781c04c575b3ef1fd894b10829",
+      "line_or_role": "公共复现基线"
+    },
+    {
+      "name": "results/d2-evaluation-test600_20261210T035825Z_ffad8620",
+      "snapshot_sha": "ad5c1e628202b2e117152d06f110cfd621f6a2f3",
+      "line_or_role": "swin-namlab-region-loss"
+    },
+    {
+      "name": "results/namlab_train_pair_20261205T035828Z_8b758a0c",
+      "snapshot_sha": "d02acd671c70eb41be44fa4683e44ac3a42c452f",
+      "line_or_role": "namlab-region-loss"
+    },
+    {
+      "name": "results/namlab_training_visualization_20261209T121411Z_fd22c2f0",
+      "snapshot_sha": "a0de0ddc63354aee8c23e5e863df4f9a9a4003cd",
+      "line_or_role": "namlab-region-loss；共享监督诊断"
+    },
+    {
+      "name": "results/swin-s2-namlab-train_20261209T125540Z_f1eb783a",
+      "snapshot_sha": "6d79d1711ffc72d3e62c52299d7459c67a47579b",
+      "line_or_role": "swin-namlab-region-loss"
+    },
+    {
+      "name": "results/swin-s2-nocoarse-train_20261210T030131Z_a18afbf9",
+      "snapshot_sha": "687adf06d2dec228683617d484dbb2a42e069a1a",
+      "line_or_role": "swin-namlab-region-loss／NoCoarse"
+    },
+    {
+      "name": "tools/namlab-visualization-20261209T195342",
+      "snapshot_sha": "5bb9fd559a110c96fd6f3a1511d10998dd01a3fa",
+      "line_or_role": "共享归档工具"
+    }
+  ]
+}
