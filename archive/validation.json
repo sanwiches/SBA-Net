@@ -1,6 +1,6 @@
 {
   "event_date_asia_shanghai": "2026-12-10",
-  "synthetic_guard_tests": 7,
+  "synthetic_guard_tests": 12,
   "synthetic_guard_tests_passed": true,
   "python_syntax_checked": true,
   "training_epochs_audited": 80,
@@ -11,5 +11,6 @@
   "test600_visuals_generated": false,
   "note": "Local validation is limited to synthetic diagnostics, protocol guards and isolated bare-Git archive round-trip. It does not validate real inference or claim test performance.",
   "gpu_policy": "physical_GPU4_only_or_explicit_CPU",
-  "ssh_server_access": "network_unreachable_in_current_workspace"
+  "ssh_server_access": "network_unreachable_in_current_workspace",
+  "split_manifest_fix": "Nested manifests supported; missing test manifest explicitly recorded as directory inventory; pinned train hash, strict600/1400 and no overlap enforced"
 }

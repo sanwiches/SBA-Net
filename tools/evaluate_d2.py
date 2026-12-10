@@ -321,6 +321,13 @@ def metrics(config):
         '| --- | ' + ' | '.join(['---:'] * len(all_metrics)) + ' |']
     for key in KEYS:
         lines.append('| ' + key + ' | ' + ' | '.join('{:.8f}'.format(m[key]) for m in all_metrics.values()) + ' |')
+    pairing = read(out / 'pairing.json')
+    lines += ['', '测试划分来源：' + pairing['test_split_evidence']['source'] + '。']
+    if not pairing['test_manifest_verified']:
+        lines += ['**未找到已有 test 清单。** 本次评价覆盖现有 test/image 与 test/gt 严格配对的600张；'
+                  '与原始官方测试清单的身份一致性尚未验证。完整ID及来源已记入 pairing.json；未创建或伪造官方清单。']
+    else:
+        lines += ['已有test清单与本次600张图像ID一致；尚无独立固定的官方测试清单指纹，官方划分身份未独立确认。']
     if 'S1' in all_metrics:
         better = [k for k in KEYS if (all_metrics['D2'][k] - all_metrics['S1'][k]) * (-1 if k == 'MAE' else 1) > 0]
         lines += ['', 'D2 相对 S1 改善的指标：' + ('、'.join(better) or '无') + '。',
@@ -433,6 +440,7 @@ def worker(config):
         dataset = Path(inputs['train_set']).parent
         config.update(checkpoint=str(checkpoint), mean_std=inputs['mean_std'],
                       images=str(dataset / 'test/image'), gt=str(dataset / 'test/gt'),
+                      train_manifest_sha256=inputs['manifest_sha256'],
                       train_python=str(train_python), eval_python=str(eval_python))
         # Dataset pairing and optional baseline discovery run in the training environment.
         write(out / 'config.json', config)
@@ -477,21 +485,47 @@ def worker(config):
         raise
 
 
+def split_inventory(dataset, split, image_ids, explicit=None, required=False):
+    """Validate existing split lists; never invent a missing official manifest."""
+    dataset = Path(dataset)
+    if explicit:
+        paths = [Path(explicit).expanduser().resolve()]
+        require(paths[0].is_file(), 'Explicit ' + split + ' list does not exist: ' + str(paths[0]))
+    else:
+        candidates = [dataset / (split + '.txt'), dataset / split / (split + '.txt'),
+                      dataset / 'ImageSets' / (split + '.txt'),
+                      dataset / 'ImageSets/Main' / (split + '.txt'),
+                      dataset / 'splits' / (split + '.txt')]
+        paths = [p for p in candidates if p.is_file()]
+    require(paths or not required, 'Missing ' + split + ' manifest; pass --' + split + '-list /absolute/path.')
+    records = []
+    for path in paths:
+        rows = [Path(line.strip().replace('\\', '/')).stem
+                for line in path.read_text('utf-8-sig').splitlines() if line.strip()]
+        require(len(rows) == len(set(rows)) == len(image_ids) and set(rows) == set(image_ids),
+                split + ' manifest has duplicate, missing or extra IDs: ' + str(path))
+        records.append({'path': str(path.resolve()), 'sha256': digest(path)})
+    return {'source': 'existing_manifest' if records else 'existing_split_directory_inventory',
+            'manifest_verified': bool(records), 'manifests': records,
+            'count': len(image_ids),
+            'ids_sha256': hashlib.sha256(('\n'.join(sorted(image_ids)) + '\n').encode('utf-8')).hexdigest()}
+
+
 def pair(config):
     from d2_visual_helpers import file_map
     images, gts = file_map(Path(config['images'])), file_map(Path(config['gt']))
     ids = sorted(images)
     require(len(ids) == 600 and set(gts) == set(ids), 'Expected exactly 600 image/GT pairs.')
     dataset = Path(config['images']).parent.parent
-    test_list = dataset / 'test.txt'
-    require(test_list.is_file(), 'Missing official test.txt.')
-    listed = [Path(line.strip()).stem for line in test_list.read_text().splitlines() if line.strip()]
-    require(len(listed) == len(set(listed)) == 600 and set(listed) == set(ids), 'test.txt mismatch.')
-    train_list = dataset / 'train.txt'
-    train_rows = [Path(line.strip()).stem for line in train_list.read_text().splitlines() if line.strip()]
-    train_ids = set(train_rows)
-    require(not set(ids) & train_ids and len(train_ids) == len(train_rows) == 1400,
-            'Train/test overlap, duplicate IDs or train count mismatch.')
+    test_evidence = split_inventory(dataset, 'test', ids, config.get('test_list'))
+    train_ids = sorted(file_map(dataset / 'train/image'))
+    require(len(train_ids) == 1400 and not set(ids) & set(train_ids), 'Train/test overlap or train count mismatch.')
+    train_evidence = split_inventory(dataset, 'train', train_ids, config.get('train_list'), required=True)
+    require(config['train_manifest_sha256'] in [r['sha256'] for r in train_evidence['manifests']],
+            'Training manifest differs from the pinned D2 training input.')
+    if not test_evidence['manifest_verified']:
+        print('No test list found: evaluating the existing 600 paired test/image and test/gt IDs; '
+              'official test-manifest identity remains unverified. No dataset file was created.', flush=True)
     config['ids'] = ids
     # Discover only under known historical evaluation directories, not train/image or dataset roots.
     for name, root in [('s1_preds', PROJECT.parent / 'SBA-Net-Swin-S1'),
@@ -500,7 +534,9 @@ def pair(config):
             config[name] = discover_predictions(root, ids)
     write(Path(config['out']) / 'config.json', config)
     write(Path(config['out']) / 'pairing.json', {'count': 600, 'train_count': 1400, 'overlap': 0,
-        'test_list_sha256': digest(test_list), 'train_list_sha256': digest(train_list),
+        'test_split_evidence': test_evidence, 'train_split_evidence': train_evidence,
+        'test_manifest_verified': test_evidence['manifest_verified'],
+        'official_test_manifest_identity_verified': False,
         'test_ids': ids, 's1_predictions': config.get('s1_preds'), 'vgg_predictions': config.get('vgg_preds'),
         'gt_policy': 'Pillow L then >127', 'prediction_policy': 'uint8 PNG, original resolution, no saving min-max',
         'official_policy': 'PySODMetrics 1.6.2 normalize=True', 'diagnostic_policy': 'saved /255, fixed threshold .5'})
@@ -514,6 +550,8 @@ def main():
     parser.add_argument('--eval-python')
     parser.add_argument('--s1-preds')
     parser.add_argument('--vgg-preds')
+    parser.add_argument('--test-list', help='Explicit existing test-ID manifest; optional when absent from dataset')
+    parser.add_argument('--train-list', help='Explicit existing training-ID manifest; must match D2 training hash')
     parser.add_argument('--gpu', choices=('cpu', '4'), default='4')
     parser.add_argument('--push', action='store_true')
     args = parser.parse_args()
@@ -529,6 +567,7 @@ def main():
         require(not out.exists(), 'Output exists; use status/sync instead of overwriting.')
         out.mkdir(parents=True)
         config = dict(project=str(args.project.resolve()), out=str(out), eval_python=args.eval_python,
+                      test_list=args.test_list, train_list=args.train_list,
                       s1_preds=args.s1_preds, vgg_preds=args.vgg_preds, gpu=args.gpu, push=args.push)
         write(out / 'config.json', config)
         write(out / 'status.json', {'state': 'queued', 'started_at': now()})

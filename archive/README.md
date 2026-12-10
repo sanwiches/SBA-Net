@@ -38,7 +38,7 @@
 ## 正式评价与可视化协议
 
 1. 固定第 80 轮，不通过测试分数挑 checkpoint。核验完整训练状态、源码指纹和 checkpoint SHA256。
-2. test.txt 与 image/GT 必须严格配对 600 张；与 train.txt 的 1,400 张无交集。
+2. 测试 image/GT 必须严格配对600张，与训练1400张无交集；查找已有test清单并校验。没有test清单时记录现有目录完整ID，并明确标记官方清单身份未验证。训练清单仍必须匹配D2记录的SHA256。
 3. 输入遵循已保存预处理：OpenCV RGB、/255、S-EOR mean/std、352×352；原分辨率 logits 双线性恢复后 sigmoid，保存 uint8 PNG，不做逐图 min-max、TTA 或后处理。
 4. 正式九指标使用已有 PySODMetrics 1.6.2、normalize=True，与历史 S1 报告一致；GT 为 Pillow L 后 >127。库内部归一化与保存前未拉伸是不同阶段。
 5. 单独用保存概率/255、阈值0.5统计逐图 IoU、Recall、FP/FN、前景/背景条件误差和空 GT 误报；不把原尺度 MAE 混为正式 MAE。

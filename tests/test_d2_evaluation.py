@@ -79,6 +79,75 @@ class Diagnostics(unittest.TestCase):
                 E.validate_training(root)
 
 
+class SplitManifests(unittest.TestCase):
+    def test_nested_bom_windows_paths(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / 'test').mkdir()
+            manifest = root / 'test/test.txt'
+            manifest.write_text('test\\image\\0001.jpg\n0002\n', encoding='utf-8-sig')
+            evidence = E.split_inventory(root, 'test', ['0001', '0002'])
+            self.assertTrue(evidence['manifest_verified'])
+            self.assertEqual(evidence['manifests'][0]['sha256'], E.digest(manifest))
+
+    def test_absent_test_list_records_inventory_without_creating_manifest(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            evidence = E.split_inventory(root, 'test', ['0001', '0002'])
+            self.assertFalse(evidence['manifest_verified'])
+            self.assertEqual(evidence['source'], 'existing_split_directory_inventory')
+            self.assertEqual(list(root.iterdir()), [])
+
+    def test_existing_wrong_or_duplicate_list_is_never_ignored(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / 'test').mkdir()
+            (root / 'test/test.txt').write_text('0001\n0002\n')
+            for content in ('0001\n0001\n', '0001\n0003\n'):
+                (root / 'test.txt').write_text(content)
+                with self.assertRaisesRegex(RuntimeError, 'duplicate, missing or extra'):
+                    E.split_inventory(root, 'test', ['0001', '0002'])
+
+    def test_required_train_or_explicit_missing_list_is_rejected(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            with self.assertRaisesRegex(RuntimeError, 'Missing train manifest'):
+                E.split_inventory(root, 'train', ['0001'], required=True)
+            with self.assertRaisesRegex(RuntimeError, 'Explicit test list'):
+                E.split_inventory(root, 'test', ['0001'], explicit=root / 'missing.txt')
+
+    def test_pair_preserves_600_1400_and_training_fingerprint(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            for d in ('train/image', 'test/image', 'test/gt', 'out'):
+                (root / d).mkdir(parents=True)
+            train = ['{:04d}'.format(i) for i in range(1400)]
+            test = ['{:04d}'.format(i) for i in range(1400, 2000)]
+            for sid in train:
+                (root / 'train/image' / (sid + '.jpg')).touch()
+            for sid in test:
+                (root / 'test/image' / (sid + '.jpg')).touch()
+                (root / 'test/gt' / (sid + '.png')).touch()
+            manifest = root / 'train.txt'
+            manifest.write_text('\n'.join(train) + '\n')
+            config = dict(images=str(root / 'test/image'), gt=str(root / 'test/gt'),
+                out=str(root / 'out'), train_manifest_sha256=E.digest(manifest),
+                s1_preds='explicit_synthetic_s1', vgg_preds='explicit_synthetic_vgg')
+            E.pair(config)
+            result = E.read(root / 'out/pairing.json')
+            self.assertEqual((result['count'], result['train_count'], result['overlap']), (600, 1400, 0))
+            self.assertFalse(result['test_manifest_verified'])
+            self.assertFalse(result['official_test_manifest_identity_verified'])
+            self.assertFalse((root / 'test.txt').exists())
+            manifest.write_text('\n'.join(train) + '\n\n')
+            with self.assertRaisesRegex(RuntimeError, 'pinned D2 training input'):
+                E.pair(config)
+            (root / 'test/image/1400.jpg').rename(root / 'test/image/0000.jpg')
+            (root / 'test/gt/1400.png').rename(root / 'test/gt/0000.png')
+            with self.assertRaisesRegex(RuntimeError, 'Train/test overlap'):
+                E.pair(config)
+
+
 class Archive(unittest.TestCase):
     def test_archive_retry_preserves_active_index_and_head(self):
         with tempfile.TemporaryDirectory() as temp:
