@@ -1,0 +1,62 @@
+{
+  "status": {
+    "state": "training",
+    "phase": "training",
+    "pid": 4144923,
+    "started_at": "2026-12-10T11:01:31.391629+08:00",
+    "run_directory": "/home/data2/XintongHu/SBA-Net-Swin-S2-NAMLab-NoCoarse/runs/train_20261210T030131Z_a18afbf9",
+    "epoch_completed": 20,
+    "epoch": 20,
+    "step": 350,
+    "epochs": 80,
+    "steps_per_epoch": 350,
+    "optimizer_updates": 7000,
+    "formal_training_started": true,
+    "evaluation_run": false,
+    "verified_input_cache_files": 7000,
+    "code_commit": "46a7a4477e303e1f461a987c7faed5cd34d4b9f9",
+    "physical_gpu": {
+      "index": 3,
+      "uuid": "GPU-09cc4a50-643c-a107-e998-a71a3e860435",
+      "name": "NVIDIA GeForce RTX 3090",
+      "free_mib": 24246.0
+    },
+    "initial_model_state_sha256": "b6ee7d6cd2ab5375fb9d30b4d0fede1ff4f231c5eb6aeab8b9dea8da742d508b",
+    "initial_state_matches_accepted_check": true,
+    "lr_next": 9e-05,
+    "results_branch": "results/swin-s2-nocoarse-train_20261210T030131Z_a18afbf9",
+    "lr_used": 0.0001,
+    "last_total_loss": 0.15984337031841278,
+    "updated_at": "2026-12-10T12:29:58.666860+08:00",
+    "last_epoch": {
+      "epoch": 20,
+      "batches": 350,
+      "unique_train_images": 1400,
+      "optimizer_updates_total": 7000,
+      "data_stream_sha256": "bdaef47a1169d485c7d9e25164f9bdd15a4bfcfe37fdbafd1ae8cde63ca307c9",
+      "losses_mean": {
+        "edge_loss": 0.11142859352752567,
+        "loss_ref": 0.08576786949698414,
+        "loss_ref_lsc": 0.020931023389899304,
+        "smoothLoss_sal_ref": 0.027479642443358897,
+        "loss_ground": 0.05716723504077111,
+        "loss_boundary": 0.054261357994982974,
+        "valid_pixel_count": 15026.737142857142,
+        "ratio": 37.19651432309832,
+        "loss": 0.2181274871953896,
+        "auxiliary_weighted": 0.03474698256568185,
+        "total_loss": 0.2528744702466897
+      },
+      "lr_used": 0.0001,
+      "all_losses_gradients_finite": true,
+      "lr_next_epoch": 9e-05,
+      "scheduler_stepped": true,
+      "elapsed_seconds": 266.4264675200684,
+      "peak_gpu_allocated_mib": 21152.95263671875,
+      "checkpoint_sha256": "dafc520387f04d94a08552f167f399b0821360f4dbca04e923f4fccfb4274d8a"
+    }
+  },
+  "updated_at": "2026-12-10T12:29:58.668132+08:00",
+  "evaluation": "Not run; training loss is not a test SOD metric.",
+  "weights_uploaded": false
+}
