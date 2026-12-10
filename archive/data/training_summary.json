@@ -1,0 +1,72 @@
+{
+  "status": {
+    "state": "complete",
+    "phase": "complete",
+    "pid": 3666019,
+    "started_at": "2026-12-09T20:55:40.289172+08:00",
+    "run_directory": "/home/data2/XintongHu/SBA-Net-Swin-S2-NAMLab/runs/train_20261209T125540Z_f1eb783a",
+    "epoch_completed": 80,
+    "epoch": 80,
+    "step": 350,
+    "epochs": 80,
+    "steps_per_epoch": 350,
+    "optimizer_updates": 28000,
+    "formal_training_started": true,
+    "evaluation_run": false,
+    "verified_input_cache_files": 7000,
+    "code_commit": "22b97446c7592069e0f0350ab28c3adf36c2b512",
+    "physical_gpu": {
+      "index": 3,
+      "uuid": "GPU-09cc4a50-643c-a107-e998-a71a3e860435",
+      "name": "NVIDIA GeForce RTX 3090",
+      "free_mib": 24246.0
+    },
+    "initial_model_state_sha256": "b6ee7d6cd2ab5375fb9d30b4d0fede1ff4f231c5eb6aeab8b9dea8da742d508b",
+    "initial_state_matches_accepted_check": true,
+    "lr_next": 1.6173092699229905e-07,
+    "results_branch": "results/swin-s2-namlab-train_20261209T125540Z_f1eb783a",
+    "lr_used": 1.7970102999144338e-07,
+    "last_total_loss": 0.04321018233895302,
+    "updated_at": "2026-12-10T02:55:18.096240+08:00",
+    "last_epoch": {
+      "epoch": 80,
+      "batches": 350,
+      "unique_train_images": 1400,
+      "optimizer_updates_total": 28000,
+      "data_stream_sha256": "a9fd68059c83867796c36c3aa811b4fe999ec0f7bbeef28e7d594cd7444ec474",
+      "losses_mean": {
+        "edge_loss": 0.023097305349739534,
+        "loss_ref": 0.02988875534651535,
+        "loss_ref_lsc": 0.0079371539263853,
+        "smoothLoss_sal_ref": 0.019769100341945886,
+        "loss_ground": 0.015330483906769327,
+        "loss_boundary": 0.007766821477894805,
+        "valid_pixel_count": 15026.737142857142,
+        "ratio": 37.56904875891549,
+        "loss": 0.060923214517533776,
+        "auxiliary_weighted": 0.024259471818139512,
+        "total_loss": 0.08518268621393613
+      },
+      "lr_used": 1.7970102999144338e-07,
+      "all_losses_gradients_finite": true,
+      "lr_next_epoch": 1.6173092699229905e-07,
+      "scheduler_stepped": true,
+      "elapsed_seconds": 266.63851061998866,
+      "peak_gpu_allocated_mib": 21150.55859375,
+      "checkpoint_sha256": "6a1a77a6d1a01928e7e8343ab3d3e003e08bbe4163065ee819d9c97256979666"
+    },
+    "last_result_sync": {
+      "state": "synced",
+      "branch": "results/swin-s2-namlab-train_20261209T125540Z_f1eb783a",
+      "commit": "2f633591ae86db14b1365fa45d52b395a8a0d07f"
+    },
+    "finished_at": "2026-12-10T02:55:25.595473+08:00",
+    "final_checkpoint": "/home/data2/XintongHu/SBA-Net-Swin-S2-NAMLab/runs/train_20261209T125540Z_f1eb783a/checkpoints/80-ckpt.pth",
+    "final_checkpoint_sha256": "6a1a77a6d1a01928e7e8343ab3d3e003e08bbe4163065ee819d9c97256979666",
+    "evaluation_metrics": null
+  },
+  "updated_at": "2026-12-10T02:55:25.596186+08:00",
+  "evaluation": "Not run; training loss is not a test SOD metric.",
+  "weights_uploaded": false
+}
+

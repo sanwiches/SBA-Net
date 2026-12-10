@@ -1,28 +1,48 @@
-Swin-S2 + NAMLab 独立实验
+# D2 固定末轮评价与可视化归档
 
-本目录由已经核验的S1与NAMLab源码快照组成。S1的Swin-Tiny、VGG浅层stem、BAM/DAS/解码器、原始边界监督保持不变，新增NAMLab附加监督。
+本分支以 D2 训练源码 `22b97446c7592069e0f0350ab28c3adf36c2b512` 为父提交，增加评价工具，不修改模型、训练器或损失。
 
-固定配方：L_S2=L_S1+0.10*L_coarse+0.15*L_middle+0.25*L_fine。原始损失系数为1；每层附加BCE仅在原涂鸦之外的有效扩展像素上归一化，空掩码为0且不重分配权重。混合前背景或无种子的区域不扩展。标签、掩码最近邻缩放，复用原有同一次水平翻转。
+- [已完成的训练评价与曲线](archive/README.md)：读取已归档的真实80轮训练记录。
+- `tools/evaluate_d2.py`：服务器后台推理、PySODMetrics 1.6.2评价、逐图诊断、S1/VGG配对复算、可视化与独立结果分支推送。
+- `tests/test_d2_evaluation.py`：空GT、保存灰度尺度、RGB GT、尺寸/选项歧义、训练状态和归档可重试性的合成测试。
 
-固定比较条件：352输入，batch4，训练1400张，80轮，seed10，Adam lr1e-4/weight_decay5e-4；epoch20完成后开始逐轮gamma0.9调度。目标评价固定epoch80的600张测试集，不按测试集挑选权重。S2从与S1相同的ImageNet初始化方案开始；不从S1第80轮权重继续训练。历史S1未记录初始全模型哈希，不能声称已证明两者历史初值逐字节相同。
+当前没有 D2 正式测试指标或预测图。云端工作区没有实验室服务器权重、测试集或 PyTorch；仅完成训练记录审计、图表生成、七项合成测试和语法检查。实际600图评价须在服务器运行。
 
-独立环境和真实B4前向/反向已通过，参见provenance/accepted_batch_check.json。正式训练入口为control_s2_training.py start；从全新模型、优化器和seed10开始，初始全模型及参数指纹必须与已通过检查的初始值完全一致。检查进程里的BN变化或梯度不带入正式训练。
+## 服务器一次启动
 
-独立资源：envs/swin_s2_namlab 由S1 Conda环境离线以--copy克隆；assets/weights、frozen_supervision/boundary和cache/region_targets是经指纹核对的物理副本。数据图像/涂鸦/gray与均值方差文件保持原路径只读访问。
+在已经训练完成的实验室服务器终端复制下列整段。使用现有 `personal` 远端认证，建立独立评价目录；后台运行，退出SSH后继续。
 
-运行检查：
-./envs/swin_s2_namlab/bin/python -I -B run_s2_check.py
-可用--gpu 2/3/4/5指定候选；仍需满足两次轻量查询均空闲、无计算进程及至少23000MiB空闲。GPU1禁止。选中后按GPU UUID限制可见设备，worker在初始化CUDA前再次检查。没有合适GPU时退出并留下报告。
+```bash
+D2_PROJECT=/home/data2/XintongHu/SBA-Net-Swin-S2-NAMLab
+D2_EVAL=/home/data2/XintongHu/SBA-Net-D2-Evaluation-20261210
+git clone --single-branch --branch analysis/swin-s2-evaluation-20261210 \
+  "$(git -C "$D2_PROJECT" remote get-url personal)" "$D2_EVAL" &&
+/usr/bin/python3 -B "$D2_EVAL/tools/evaluate_d2.py" start \
+  --project "$D2_PROJECT" \
+  --eval-python /home/data2/XintongHu/GeleNet/envs/sod_eval_162/bin/python \
+  --gpu 4 --push
+```
 
-源码分支：exp/swin-s2-namlab-20261205
-personal fetch：https://github.com/sanwiches/SBA-Net.git
-personal push：git@github-sbanet:sanwiches/SBA-Net.git
-训练启动前核对personal及精确分支后同步源码。正式训练epoch20/40/60/80和结束状态的摘要同步到独立results分支；网络失败只记录并等待后续重试，不上传数据和权重。数据、环境、缓存和权重均禁止入Git。
+按最新要求仅使用物理GPU4，需无计算进程、利用率不高于5%、至少8GB空余；CUDA初始化前再次核查。GPU4繁忙时停止，不切换其他显卡。仅显式传入 `--gpu cpu` 时使用CPU。不会停止其他任务，不改变现有环境。
 
-源码来源：ZhouHuang23/SBA-Net及本用户已审计的Swin-S1/NAMLab实验，见provenance/source_origins.json。保留了原源码注释与引用。
+自动发现历史预测：S1目录及指定VGG原运行目录中，ID严格匹配这600张的唯一预测目录。多份时停止并在status中说明，需要在新启动时用 `--s1-preds` / `--vgg-preds` 指定；缺失时报告该对照未完成。测试图像、GT和预测存在任何尺寸不一致都停止，不静默缩放。环境路径来自已归档的迁移记录。
 
-正式训练控制：
-./envs/swin_s2_namlab/bin/python -I -B control_s2_training.py start
-./envs/swin_s2_namlab/bin/python -I -B control_s2_training.py status
+## 查看进度和失败重试
 
-训练80轮，每轮350步，共28000次Adam更新；epoch20至80每轮保存检查点，先保存再执行gamma0.9调度，保持S1协议。启动时重新检查GPU2—5，禁止GPU1；已有本S2训练时不重复启动，不停止任何已有进程。后台训练启动后会输出回传ZIP。当前不自动评价，不生成或宣称S2测试指标。
+```bash
+/usr/bin/python3 -B /home/data2/XintongHu/SBA-Net-D2-Evaluation-20261210/tools/evaluate_d2.py status
+```
+
+状态按 preflight → infer → metrics → plot → archive → complete 推进。失败查看输出目录的 `controller.log` 或对应阶段日志；部分结果保留。不要反复运行首次clone命令。
+
+推送失败而评价已完成时，仅重试归档，不重新推理：
+
+```bash
+/usr/bin/python3 -B /home/data2/XintongHu/SBA-Net-D2-Evaluation-20261210/tools/evaluate_d2.py sync
+```
+
+只创建新的 `results/d2-evaluation-test600_...` 分支，不切换或重写任何训练分支。通过临时Git索引和commit-tree归档；推送后核对远端SHA。新结果目录README为入口，附正式九指标、原尺度CSV、配对差值、测试清单/输入哈希、展示图和逐案例六联图；完整600张预测、checkpoint和数据不作为Git文件上传。
+
+视觉观察状态保留为 `pending_human_visual_review`。自动候选不等于已确认细长结构修复，正式指标与原尺度诊断不混用。结果出来后读取 `metrics.json`、`diagnostics.json`、`comparison.json` 和展示图，再评价NAMLab的收益与代价。
+
+PySODMetrics API核对来源：[官方 v1.6.2](https://github.com/lartpang/PySODMetrics/tree/v1.6.2/py_sod_metrics)；可视化辅助函数沿用本仓库 [S1归档中的工具](https://github.com/sanwiches/SBA-Net/blob/9ef722855df0535b0b560435ea451cda4c38f7c2/tools/diagnostics/visualize_baseline.py)。
