@@ -8,9 +8,12 @@
   "scoring": "synthetic test600 and all four area buckets passed",
   "shared_gpu7": {
     "allocator_limit_mib": 19456,
-    "server_batch4_memory_check": "All four backward-only checks passed. P2T-B at 19 GiB estimated training peak 19540.954 MiB > 19456 MiB. New shared benchmark=False and Adam-sized buffer probe pending server execution.",
+    "server_batch4_memory_check": "Original backward-only checks passed for four models. P2T-B estimated training peak exceeded 19 GiB. Disabling benchmark and including Adam-sized buffers still produced OOM on the server. New activation checkpointing has passed CPU equivalence checks and is pending server CUDA verification.",
     "initial_state_backup": "CPU",
-    "cudnn_benchmark": false
+    "cudnn_benchmark": false,
+    "activation_checkpointing": true,
+    "activation_checkpointing_scope": "RFB0, RFB1, BEM and final high-resolution saliency refinement; same policy for every encoder in shared mode"
   },
-  "adam_memory_probe": "CPU regression verifies buffer sizes, zero optimizer updates, unchanged parameters and restoration of all model state"
+  "adam_memory_probe": "CPU regression verifies buffer sizes, zero optimizer updates, unchanged parameters and restoration of all model state",
+  "activation_checkpointing_cpu": "Real decoder and synthetic five-stage backbone, batch2 64x64 FP32: exact outputs and gradients, equal BatchNorm buffers and RNG, zero optimizer updates. Training and eval outputs compared against the pre-change decoder fixture. Saved-tensor bytes are diagnostic only, not CUDA peak measurements. See activation_checkpoint_cpu.json."
 }
