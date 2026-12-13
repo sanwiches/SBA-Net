@@ -126,9 +126,9 @@ class SharedMemoryBudgetTests(unittest.TestCase):
     def test_shared_allocator_budget_applies_to_logical_zero(self):
         from runtime import configure_cuda
         torch = self.torch_stub()
-        self.assertEqual(configure_cuda(torch,{"shared_gpu7":True,"index":7}),18432)
+        self.assertEqual(configure_cuda(torch,{"shared_gpu7":True,"index":7}),19456)
         torch.cuda.set_device.assert_called_once_with(0)
-        torch.cuda.set_per_process_memory_fraction.assert_called_once_with(.75,0)
+        torch.cuda.set_per_process_memory_fraction.assert_called_once_with(19/24,0)
         torch.cuda.reset_peak_memory_stats.assert_called_once_with(0)
 
     def test_idle_mode_keeps_original_allocator_behavior(self):
