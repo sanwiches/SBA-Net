@@ -108,7 +108,7 @@ def bootstrap(config, name, device, pretrained=True):
     torch.manual_seed(config["seed"])
     if device == "cuda":
         torch.cuda.manual_seed_all(config["seed"])
-        torch.backends.cudnn.benchmark = True
+        torch.backends.cudnn.benchmark = os.environ.get("SBANET_SHARE_GPU7", "0") != "1"
         torch.backends.cudnn.deterministic = False
     from prepare import ASSETS
     weights = ASSETS/"weights"/(name+".pth")
@@ -128,6 +128,24 @@ def bootstrap(config, name, device, pretrained=True):
     ref = HERE/"reference/trainer_loss_reference.py"
     loss = baseline_loss_function(ref, digest(ref))
     return torch, np, model, loader, generator, context, loss, MyTestDataSet
+
+
+def probe_adam_memory(torch, model, batch, context, loss_fn, optimizer):
+    """Hold Adam-sized buffers through a second backward without parameter updates."""
+    active_parameters = [p for p in model.parameters() if p.grad is not None]
+    state_buffers = []
+    for parameter in active_parameters:
+        state_buffers.extend([torch.zeros_like(parameter), torch.zeros_like(parameter)])
+    optimizer.zero_grad(set_to_none=True)
+    outputs = model(batch[0])
+    parts = loss_fn(context, batch[0], batch[1], batch[2], batch[3].squeeze(1), batch[4], *outputs)
+    if not torch.isfinite(parts["loss"]):
+        raise RuntimeError("Nonfinite loss during Adam memory probe")
+    parts["loss"].backward()
+    workspace_buffers = [torch.empty_like(p) for p in active_parameters]
+    # Retain these allocations until the caller records the peak statistics.
+    return {"outputs": outputs, "parts": parts, "state_buffers": state_buffers,
+            "workspace_buffers": workspace_buffers}
 
 
 def rng_state(torch, np, generator):
@@ -201,18 +219,24 @@ def main():
                            ("timm", "torchvision", "mmcv-lite", "mmengine", "numpy", "scipy", "Pillow", "opencv-python-headless")}
     torch, np, model, loader, generator, context, loss_fn, test_class = bootstrap(config, args.model, "cuda")
     resolved["pretrained"] = model.backbone.load_report
+    resolved["cudnn"] = {"benchmark": torch.backends.cudnn.benchmark,
+                         "deterministic": torch.backends.cudnn.deterministic}
     optimizer = torch.optim.Adam(model.parameters(), lr=1e-4, weight_decay=5e-4)
     scheduler = torch.optim.lr_scheduler.ExponentialLR(optimizer, gamma=0.9)
     scaler = torch.cuda.amp.GradScaler()
     initial = {name: value.detach().cpu().clone() for name, value in model.state_dict().items()}
     first = next(iter(loader))
     model.train()
-    outputs = model(first[0].cuda().float())
     batch = [x.cuda().float() for x in first]
+    outputs = model(batch[0])
     parts = loss_fn(context, batch[0], batch[1], batch[2], batch[3].squeeze(1), batch[4], *outputs)
     if not torch.isfinite(parts["loss"]):
         raise RuntimeError("Nonfinite baseline loss")
     parts["loss"].backward()
+    first_loss = float(parts["loss"].detach())
+    del outputs, parts
+    memory_probe = probe_adam_memory(torch, model, batch, context, loss_fn, optimizer)
+    outputs, parts = memory_probe["outputs"], memory_probe["parts"]
     for label, module in [("encoder", model.backbone.encoder), ("stem", model.backbone.spatial),
                           ("decoder", model.final_sal_seg), ("boundary", model.fc_boundary_out)]:
         grads = [v.grad for v in module.parameters() if v.grad is not None]
@@ -222,7 +246,10 @@ def main():
         if a.shape != b.shape:
             raise RuntimeError("Decoder output shape mismatch")
     resolved["check"] = {"state": "passed", "optimizer_updates": 0,
-                          "loss": float(parts["loss"].detach()), "batch_shape": list(batch[0].shape),
+                          "loss": first_loss, "batch_shape": list(batch[0].shape),
+                          "adam_memory_probe_loss": float(parts["loss"].detach()),
+                          "memory_probe_includes_adam_sized_buffers": True,
+                          "cudnn_benchmark": torch.backends.cudnn.benchmark,
                           "peak_allocated_mib": torch.cuda.max_memory_allocated(0) / 1024**2,
                           "peak_reserved_mib": torch.cuda.max_memory_reserved(0) / 1024**2,
                           "allocator_limit_mib": allocator_limit_mib}
@@ -230,16 +257,13 @@ def main():
     adam_headroom_mib = 3 * sum(p.numel() * p.element_size() for p in model.parameters()
                                 if p.requires_grad) / 1024**2
     resolved["check"]["estimated_adam_extra_mib"] = adam_headroom_mib
-    # Reserved cache can be reused by Adam. Estimate against live allocations,
-    # rather than adding new states to the entire reserved cache.
-    parameter_mib = adam_headroom_mib / 3
-    resolved["check"]["estimated_training_peak_mib"] = max(
-        resolved["check"]["peak_allocated_mib"] + 2 * parameter_mib,
-        torch.cuda.memory_allocated(0) / 1024**2 + adam_headroom_mib)
+    # The measured peak now includes two persistent Adam-sized states during
+    # backward plus a parameter-sized step temporary after backward.
+    resolved["check"]["estimated_training_peak_mib"] = resolved["check"]["peak_allocated_mib"]
     if allocator_limit_mib:
         resolved["check"]["estimated_within_allocator_budget"] = (
             resolved["check"]["estimated_training_peak_mib"] <= allocator_limit_mib)
-    del outputs, batch, parts, first
+    del outputs, batch, parts, first, memory_probe
     optimizer.zero_grad(set_to_none=True)
     model.load_state_dict(initial)
     del initial
@@ -255,7 +279,7 @@ def main():
         if not args.resume:
             raise FileExistsError("Existing run needs --resume: " + str(out))
         previous = json.loads((out/"resolved.json").read_text())
-        for key in ("config", "inputs", "model", "source_sha256", "torch", "numpy", "pretrained", "packages", "gpu_policy"):
+        for key in ("config", "inputs", "model", "source_sha256", "torch", "numpy", "pretrained", "packages", "gpu_policy", "cudnn"):
             if previous[key] != resolved[key]:
                 raise ValueError("Resume provenance differs: " + key)
         # This is this script's own locally generated checkpoint and contains NumPy RNG state.
