@@ -1,0 +1,11 @@
+{
+  "state": "passed",
+  "synthetic_images": 600,
+  "area_group_counts": [
+    150,
+    150,
+    150,
+    150
+  ],
+  "MAE": 0
+}

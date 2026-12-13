@@ -1,0 +1,29 @@
+{
+  "model": "p2t_base",
+  "state": "passed",
+  "device": "cpu",
+  "torch": "2.8.0+cu129",
+  "weights": "random for integration test",
+  "loss": 1.9249494075775146,
+  "gradient_l1": {
+    "encoder": 9183.320732683198,
+    "spatial": 469.86730897426605,
+    "decoder": 91.78635756671429,
+    "boundary": 1.526895814575255
+  },
+  "optimizer_updates": 0,
+  "output_shapes": [
+    [
+      2,
+      1,
+      352,
+      352
+    ],
+    [
+      2,
+      1,
+      352,
+      352
+    ]
+  ]
+}

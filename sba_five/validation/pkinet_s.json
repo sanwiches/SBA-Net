@@ -1,0 +1,29 @@
+{
+  "model": "pkinet_s",
+  "state": "passed",
+  "device": "cpu",
+  "torch": "2.8.0+cu129",
+  "weights": "random for integration test",
+  "loss": 1.8937857151031494,
+  "gradient_l1": {
+    "encoder": 8557.838184347842,
+    "spatial": 461.6319527029991,
+    "decoder": 97.34849229454994,
+    "boundary": 2.422532834112644
+  },
+  "optimizer_updates": 0,
+  "output_shapes": [
+    [
+      2,
+      1,
+      352,
+      352
+    ],
+    [
+      2,
+      1,
+      352,
+      352
+    ]
+  ]
+}

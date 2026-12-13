@@ -1,0 +1,29 @@
+{
+  "model": "pvtv2_b2",
+  "state": "passed",
+  "device": "cpu",
+  "torch": "2.8.0+cu129",
+  "weights": "random for integration test",
+  "loss": 1.92926824092865,
+  "gradient_l1": {
+    "encoder": 13120.672212674715,
+    "spatial": 522.8371099829674,
+    "decoder": 94.65081857144833,
+    "boundary": 5.190134584903717
+  },
+  "optimizer_updates": 0,
+  "output_shapes": [
+    [
+      2,
+      1,
+      352,
+      352
+    ],
+    [
+      2,
+      1,
+      352,
+      352
+    ]
+  ]
+}

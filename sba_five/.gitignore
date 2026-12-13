@@ -1,0 +1,8 @@
+assets/
+.venv/
+runs/
+__pycache__/
+*.pyc
+*.log
+environment.freeze.txt
+cpu_preflight.json

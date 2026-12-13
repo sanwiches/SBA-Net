@@ -1,0 +1,62 @@
+{
+  "source_commit": "d35a53bc91e5111f4bb834b1e01c09a1feee74d9",
+  "files": {
+    "config/config.py": {
+      "source": "config/config.py",
+      "sha256": "3ac2140259cfd54fb42f6669e2a7fd75700c1accfdf2d9450bb011fda1790a71",
+      "original_sha256": "ebe2cdcdc6ef63db31f42e9ef638f3458438265c674af0fdd2a575a24ff84fa5"
+    },
+    "config/S-EOR.yaml": {
+      "source": "config/S-EOR.yaml",
+      "sha256": "32d9cd95c47561fbc9d52370067f1e8973e5e75495ea1f050956d3b3921fb169",
+      "original_sha256": "d430cd8e6d4f5e0668aba51cb55d2176fd0df1d0da3c08c4dd0952de46981f5d"
+    },
+    "core/data/data_loader_fetch4.py": {
+      "source": "core/data/data_loader_fetch4.py",
+      "sha256": "ce4897e0e977abab1fb4bf6587c05666088e37270558b367d7e87ac931c768ba",
+      "original_sha256": "ce4897e0e977abab1fb4bf6587c05666088e37270558b367d7e87ac931c768ba"
+    },
+    "core/data/transform4cv2_fetch4.py": {
+      "source": "core/data/transform4cv2_fetch4.py",
+      "sha256": "0256448579082e057434126f29370b44260a322a5d7ebc6dc7f1da50c775090a",
+      "original_sha256": "0256448579082e057434126f29370b44260a322a5d7ebc6dc7f1da50c775090a"
+    },
+    "core/data/transform4cv2_fetch1.py": {
+      "source": "core/data/transform4cv2_fetch1.py",
+      "sha256": "37400bf1fec00c66e63cd927ed5403ca6670e7c64bc20193cc5acef9fef1af1a",
+      "original_sha256": "37400bf1fec00c66e63cd927ed5403ca6670e7c64bc20193cc5acef9fef1af1a"
+    },
+    "core/libs/logger.py": {
+      "source": "core/libs/logger.py",
+      "sha256": "87308df7bc012d154b47ca28ed6621c9ad7b87d9d5be6ddfdc04a7484c663514",
+      "original_sha256": "07b347a37a07c657171a0e64246ccf560ff103e3fb63b4092963874124e0a9aa"
+    },
+    "model/modules/model_libs.py": {
+      "source": "vendor/mit_source/model/modules/model_libs.py",
+      "sha256": "44906e75c6a3608c102f861fedd2747e2f963bf36528889c6165211e417ef422",
+      "original_sha256": "5fbf19bc51e0ebfaa7fd092008a3bceb4d76897fc7834133767e514837c69d57"
+    },
+    "model/loss_function/train_loss.py": {
+      "source": "vendor/mit_source/model/loss_function/train_loss.py",
+      "sha256": "3805494f7dd33cc551916149053c85e71e61db73c5cef37c45917452bf4f0306",
+      "original_sha256": "ba7f855877c2d4a97f1e209b09fbf582349cb031fa5f9fbda17e6dda1a8dca80"
+    },
+    "trainer_loss_reference.py": {
+      "source": "core/train/trainer_SSBANet.py",
+      "sha256": "61ceb352e089d20a47786686b4eb63f172b6a1a8707b927749b74e0ca808d5e1",
+      "original_sha256": "61ceb352e089d20a47786686b4eb63f172b6a1a8707b927749b74e0ca808d5e1"
+    },
+    "loss_extractor.py": {
+      "source": "namlab/losses.py",
+      "sha256": "033d155b5db5f1fceb29289d137ad72c886ff9cbd1ea08fe9202cc6efd155683",
+      "original_sha256": "033d155b5db5f1fceb29289d137ad72c886ff9cbd1ea08fe9202cc6efd155683"
+    }
+  },
+  "adaptations": [
+    "BEM Canny tensor uses input device",
+    "MiT network constructor takes common feature adapter",
+    "core.libs initializer exports logger only",
+    "Config stores device name without CUDA query at import",
+    "Smoothness filter tensors follow input device"
+  ]
+}

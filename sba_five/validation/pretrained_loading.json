@@ -1,0 +1,178 @@
+{
+  "smt_tiny": {
+    "features": [
+      [
+        1,
+        64,
+        352,
+        352
+      ],
+      [
+        1,
+        128,
+        176,
+        176
+      ],
+      [
+        1,
+        256,
+        88,
+        88
+      ],
+      [
+        1,
+        512,
+        44,
+        44
+      ],
+      [
+        1,
+        512,
+        22,
+        22
+      ]
+    ],
+    "weights": {
+      "path": "C:\\Users\\sanwiches\\AppData\\Local\\Temp\\sba_five_assets\\weights\\smt_tiny.pth",
+      "sha256": "3e3d011c81b809f3d4934d04e8a7012247a45c9ba269a00a178ef53bcc3f84e8",
+      "loaded_keys": 386,
+      "expected_keys": 386,
+      "unused_keys": [],
+      "feature_parameters_coverage": 1.0
+    },
+    "state": "passed",
+    "parameters": 13908416
+  },
+  "pvtv2_b2": {
+    "features": [
+      [
+        1,
+        64,
+        352,
+        352
+      ],
+      [
+        1,
+        128,
+        176,
+        176
+      ],
+      [
+        1,
+        256,
+        88,
+        88
+      ],
+      [
+        1,
+        512,
+        44,
+        44
+      ],
+      [
+        1,
+        512,
+        22,
+        22
+      ]
+    ],
+    "weights": {
+      "path": "C:\\Users\\sanwiches\\AppData\\Local\\Temp\\sba_five_assets\\weights\\pvtv2_b2.pth",
+      "sha256": "1614415163a59a25b403cf0833d37f332208c90ba645685e138401db1f58d217",
+      "loaded_keys": 334,
+      "expected_keys": 334,
+      "unused_keys": [],
+      "feature_parameters_coverage": 1.0
+    },
+    "state": "passed",
+    "parameters": 27797504
+  },
+  "transnext_micro": {
+    "features": [
+      [
+        1,
+        64,
+        352,
+        352
+      ],
+      [
+        1,
+        128,
+        176,
+        176
+      ],
+      [
+        1,
+        256,
+        88,
+        88
+      ],
+      [
+        1,
+        512,
+        44,
+        44
+      ],
+      [
+        1,
+        512,
+        22,
+        22
+      ]
+    ],
+    "weights": {
+      "path": "C:\\Users\\sanwiches\\AppData\\Local\\Temp\\sba_five_assets\\weights\\transnext_micro.pth",
+      "sha256": "18dbc88e9c1eb3b3f7801f91f61ef25db56a276a2ee85c4ae3e940c832410d8f",
+      "loaded_keys": 617,
+      "expected_keys": 617,
+      "unused_keys": [],
+      "feature_parameters_coverage": 1.0
+    },
+    "state": "passed",
+    "parameters": 15220400
+  },
+  "p2t_base": {
+    "features": [
+      [
+        1,
+        64,
+        352,
+        352
+      ],
+      [
+        1,
+        128,
+        176,
+        176
+      ],
+      [
+        1,
+        256,
+        88,
+        88
+      ],
+      [
+        1,
+        512,
+        44,
+        44
+      ],
+      [
+        1,
+        512,
+        22,
+        22
+      ]
+    ],
+    "weights": {
+      "path": "C:\\Users\\sanwiches\\AppData\\Local\\Temp\\sba_five_assets\\weights\\p2t_base.pth",
+      "sha256": "438da7b808f975fe90e90a4212dd4b9a0e1d555c995229c44bbcd5659d13e983",
+      "loaded_keys": 554,
+      "expected_keys": 554,
+      "unused_keys": [],
+      "feature_parameters_coverage": 1.0
+    },
+    "state": "passed",
+    "parameters": 38501056
+  }
+}

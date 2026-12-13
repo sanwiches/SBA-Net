@@ -1,0 +1,29 @@
+{
+  "model": "transnext_micro",
+  "state": "passed",
+  "device": "cpu",
+  "torch": "2.8.0+cu129",
+  "weights": "random for integration test",
+  "loss": 1.9904730319976807,
+  "gradient_l1": {
+    "encoder": 8848.110364351296,
+    "spatial": 603.3130766749382,
+    "decoder": 118.51623369939625,
+    "boundary": 2.295027881860733
+  },
+  "optimizer_updates": 0,
+  "output_shapes": [
+    [
+      2,
+      1,
+      352,
+      352
+    ],
+    [
+      2,
+      1,
+      352,
+      352
+    ]
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "model": "smt_tiny",
+  "state": "passed",
+  "device": "cpu",
+  "torch": "2.8.0+cu129",
+  "weights": "random for integration test",
+  "loss": 1.8968535661697388,
+  "gradient_l1": {
+    "encoder": 8918.323372935614,
+    "spatial": 393.97191110253334,
+    "decoder": 94.52542895730585,
+    "boundary": 1.8231786899268627
+  },
+  "optimizer_updates": 0,
+  "output_shapes": [
+    [
+      2,
+      1,
+      352,
+      352
+    ],
+    [
+      2,
+      1,
+      352,
+      352
+    ]
+  ]
+}
