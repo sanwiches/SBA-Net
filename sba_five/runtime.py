@@ -1,6 +1,5 @@
 """Baseline-loss training, exact epoch-boundary resume and fixed-epoch inference."""
 import argparse
-import copy
 import hashlib
 import json
 import os
@@ -10,6 +9,22 @@ import sys
 import time
 
 HERE = Path(__file__).resolve().parent
+
+
+def configure_cuda(torch, gpu):
+    if not torch.cuda.is_available() or torch.cuda.device_count() != 1:
+        raise RuntimeError("Expected exactly one visible CUDA device")
+    torch.cuda.set_device(0)
+    allocator_limit_mib = None
+    if gpu["shared_gpu7"]:
+        if gpu["index"] != 7:
+            raise RuntimeError("Shared memory budget is authorized only for physical GPU 7")
+        from gpu import SHARED_GPU7_ALLOCATOR_LIMIT_MIB
+        allocator_limit_mib = SHARED_GPU7_ALLOCATOR_LIMIT_MIB
+        total_bytes = torch.cuda.get_device_properties(0).total_memory
+        torch.cuda.set_per_process_memory_fraction(allocator_limit_mib * 1024**2 / total_bytes, 0)
+    torch.cuda.reset_peak_memory_stats(0)
+    return allocator_limit_mib
 
 
 def write_json(path, value):
@@ -170,9 +185,7 @@ def main():
     from gpu import worker_guard
     gpu = worker_guard()  # executed before importing torch or allocating CUDA
     import torch
-    if not torch.cuda.is_available() or torch.cuda.device_count() != 1:
-        raise RuntimeError("Expected exactly one visible CUDA device")
-    torch.cuda.set_device(0)
+    allocator_limit_mib = configure_cuda(torch, gpu)
     config = json.loads(Path(args.config).read_text())
     out = Path(args.output).resolve()
     out.mkdir(parents=True, exist_ok=True)
@@ -181,7 +194,8 @@ def main():
             if not any(k in f.parts for k in ("assets", ".venv", "__pycache__"))}
     resolved = {"config": config, "inputs": inputs, "model": args.model, "source_sha256": code,
                 "torch": torch.__version__, "numpy": __import__("numpy").__version__,
-                "gpu": gpu, "mode": "check" if args.check_only else "train"}
+                "gpu": gpu, "mode": "check" if args.check_only else "train",
+                "gpu_policy": {"shared_gpu7": gpu["shared_gpu7"], "allocator_limit_mib": allocator_limit_mib}}
     import importlib.metadata
     resolved["packages"] = {name: importlib.metadata.version(name) for name in
                            ("timm", "torchvision", "mmcv-lite", "mmengine", "numpy", "scipy", "Pillow", "opencv-python-headless")}
@@ -190,7 +204,7 @@ def main():
     optimizer = torch.optim.Adam(model.parameters(), lr=1e-4, weight_decay=5e-4)
     scheduler = torch.optim.lr_scheduler.ExponentialLR(optimizer, gamma=0.9)
     scaler = torch.cuda.amp.GradScaler()
-    initial = copy.deepcopy(model.state_dict())
+    initial = {name: value.detach().cpu().clone() for name, value in model.state_dict().items()}
     first = next(iter(loader))
     model.train()
     outputs = model(first[0].cuda().float())
@@ -208,7 +222,18 @@ def main():
         if a.shape != b.shape:
             raise RuntimeError("Decoder output shape mismatch")
     resolved["check"] = {"state": "passed", "optimizer_updates": 0,
-                          "loss": float(parts["loss"].detach()), "batch_shape": list(batch[0].shape)}
+                          "loss": float(parts["loss"].detach()), "batch_shape": list(batch[0].shape),
+                          "peak_allocated_mib": torch.cuda.max_memory_allocated(0) / 1024**2,
+                          "peak_reserved_mib": torch.cuda.max_memory_reserved(0) / 1024**2,
+                          "allocator_limit_mib": allocator_limit_mib}
+    # Momentum, variance and a parameter-sized step temporary still need space after backward.
+    adam_headroom_mib = 3 * sum(p.numel() * p.element_size() for p in model.parameters()
+                                if p.requires_grad) / 1024**2
+    resolved["check"]["estimated_adam_extra_mib"] = adam_headroom_mib
+    if allocator_limit_mib and resolved["check"]["peak_reserved_mib"] + adam_headroom_mib > allocator_limit_mib:
+        resolved["check"]["state"] = "insufficient_memory_headroom"
+        write_json(out/"check_failed.json", resolved)
+        raise RuntimeError("Batch4 backward peak plus estimated Adam headroom exceeds the shared 18 GiB allocator budget")
     del outputs, batch, parts, first
     optimizer.zero_grad(set_to_none=True)
     model.load_state_dict(initial)
@@ -225,7 +250,7 @@ def main():
         if not args.resume:
             raise FileExistsError("Existing run needs --resume: " + str(out))
         previous = json.loads((out/"resolved.json").read_text())
-        for key in ("config", "inputs", "model", "source_sha256", "torch", "numpy", "pretrained", "packages"):
+        for key in ("config", "inputs", "model", "source_sha256", "torch", "numpy", "pretrained", "packages", "gpu_policy"):
             if previous[key] != resolved[key]:
                 raise ValueError("Resume provenance differs: " + key)
         # This is this script's own locally generated checkpoint and contains NumPy RNG state.
