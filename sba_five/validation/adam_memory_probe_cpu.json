@@ -1,0 +1,10 @@
+{
+  "state": "passed",
+  "device": "cpu",
+  "torch": "2.8.0+cu129",
+  "optimizer_updates": 0,
+  "adam_state_buffers": 8,
+  "step_workspace_buffers": 4,
+  "parameters_unchanged": true,
+  "all_model_state_restored": true
+}
