@@ -120,7 +120,7 @@ nohup .venv/bin/python -u launch.py --models smt_tiny pvtv2_b2 transnext_micro p
 
 用户已明确授权共享GPU 7。使用 --share-gpu7 后，仅选择物理GPU 7，允许已有计算进程驻留，启动时要求至少20480 MiB可用显存且利用率不超过5%，两次快照和子进程复查均须通过。普通模式仍采用前述空闲卡标准。
 
-共享模式给PyTorch分配器设置18 GiB上限。CUDA上下文和库的分配另有开销。零更新检查记录真实batch 4前后向的峰值已分配/保留显存，并估计Adam的额外空间。如果峰值保留显存与估计Adam空间之和超过18 GiB，检查会停止并保存check_failed.json。实际服务器检查结果以check.json或check_failed.json为准。
+共享模式给PyTorch分配器设置18 GiB上限。CUDA上下文和库的分配另有开销。零更新检查记录真实batch 4前后向的峰值已分配/保留显存，并估计Adam的额外空间。报告同时给出预计训练峰值和是否低于分配器预算。估计使用活跃分配量，考虑缓存复用。实际分配达到18 GiB上限时，由PyTorch抛出显存不足错误并停止该任务，错误尾部会显示在队列终端。实际服务器检查结果保存在check.json。
 
 更新时需一起同步 gpu.py、launch.py、runtime.py、check_gpu_policy.py。22项模拟回归检查覆盖了分配器预算及共享模式显式启用、只允许GPU 7、显存与利用率门槛、两次快照和精确UUID绑定。初始状态副本转存CPU以减少检查期间显存占用。
 
