@@ -8,7 +8,9 @@
   "scoring": "synthetic test600 and all four area buckets passed",
   "shared_gpu7": {
     "allocator_limit_mib": 19456,
-    "server_batch4_memory_check": "SMT-Tiny and PVTv2-B2 passed at 18 GiB. TransNeXt-M hit the 18 GiB allocator cap. TransNeXt-M and P2T-B checks at the new 19 GiB budget pending.",
-    "initial_state_backup": "CPU"
-  }
+    "server_batch4_memory_check": "All four backward-only checks passed. P2T-B at 19 GiB estimated training peak 19540.954 MiB > 19456 MiB. New shared benchmark=False and Adam-sized buffer probe pending server execution.",
+    "initial_state_backup": "CPU",
+    "cudnn_benchmark": false
+  },
+  "adam_memory_probe": "CPU regression verifies buffer sizes, zero optimizer updates, unchanged parameters and restoration of all model state"
 }
