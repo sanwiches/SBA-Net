@@ -1,8 +1,8 @@
 """Regression checks for selecting only idle, user-authorized GPUs."""
-import copy
 import os
 import unittest
-from unittest.mock import patch
+from unittest.mock import Mock, patch
+from types import SimpleNamespace
 import gpu
 
 
@@ -73,6 +73,77 @@ class GPUSelectionTests(unittest.TestCase):
         with patch("gpu.subprocess.check_output",side_effect=["malformed",""]):
             with self.assertRaises(RuntimeError):
                 gpu.inspect()
+
+    def test_authorized_sharing_accepts_gpu7_existing_processes(self):
+        sample = queries(overrides={7: {"used":2980, "free":21279, "util":0, "pids":[1686955,1688291]}})
+        with patch("gpu.subprocess.check_output",side_effect=sample*2), patch("gpu.time.sleep"):
+            card = gpu.require_idle(allowed_indices=(7,), share_gpu7=True)
+            self.assertEqual(card["index"],7)
+            self.assertTrue(card["shared_gpu7"])
+            self.assertEqual(len(card["compute_pids"]),2)
+
+    def test_sharing_requires_explicit_opt_in(self):
+        with patch("gpu.subprocess.check_output",side_effect=queries()):
+            with self.assertRaises(RuntimeError):
+                gpu.require_idle(allowed_indices=(7,))
+
+    def test_shared_mode_is_restricted_to_gpu7(self):
+        with self.assertRaises(ValueError):
+            gpu.require_idle(allowed_indices=(1,7),share_gpu7=True)
+
+    def test_shared_mode_rejects_low_free_memory(self):
+        with patch("gpu.subprocess.check_output",side_effect=queries(overrides={7:{"free":20479}})):
+            with self.assertRaises(RuntimeError):
+                gpu.require_idle(allowed_indices=(7,),share_gpu7=True)
+
+    def test_shared_mode_rejects_active_utilization(self):
+        with patch("gpu.subprocess.check_output",side_effect=queries(overrides={7:{"free":21279,"util":6}})):
+            with self.assertRaises(RuntimeError):
+                gpu.require_idle(allowed_indices=(7,),share_gpu7=True)
+
+    def test_shared_mode_checks_second_snapshot(self):
+        first = queries(overrides={7:{"free":21279,"util":0}})
+        second = queries(overrides={7:{"free":10000,"util":0}})
+        with patch("gpu.subprocess.check_output",side_effect=first+second), patch("gpu.time.sleep"):
+            with self.assertRaises(RuntimeError):
+                gpu.require_idle(allowed_indices=(7,),share_gpu7=True)
+
+    def test_worker_rechecks_authorized_shared_uuid(self):
+        sample = queries(overrides={7:{"free":21279,"util":0}})
+        with patch("gpu.subprocess.check_output",side_effect=sample*2), patch("gpu.time.sleep"), \
+             patch.dict(os.environ,CUDA_VISIBLE_DEVICES="GPU-7",SBANET_ALLOWED_GPU_IDS="7",SBANET_SHARE_GPU7="1"):
+            self.assertTrue(gpu.worker_guard()["shared_gpu7"])
+
+
+class SharedMemoryBudgetTests(unittest.TestCase):
+    def torch_stub(self):
+        cuda = Mock()
+        cuda.is_available.return_value = True
+        cuda.device_count.return_value = 1
+        cuda.get_device_properties.return_value = SimpleNamespace(total_memory=24*1024**3)
+        return SimpleNamespace(cuda=cuda)
+
+    def test_shared_allocator_budget_applies_to_logical_zero(self):
+        from runtime import configure_cuda
+        torch = self.torch_stub()
+        self.assertEqual(configure_cuda(torch,{"shared_gpu7":True,"index":7}),18432)
+        torch.cuda.set_device.assert_called_once_with(0)
+        torch.cuda.set_per_process_memory_fraction.assert_called_once_with(.75,0)
+        torch.cuda.reset_peak_memory_stats.assert_called_once_with(0)
+
+    def test_idle_mode_keeps_original_allocator_behavior(self):
+        from runtime import configure_cuda
+        torch = self.torch_stub()
+        self.assertIsNone(configure_cuda(torch,{"shared_gpu7":False,"index":1}))
+        torch.cuda.set_per_process_memory_fraction.assert_not_called()
+
+    def test_visible_device_count_is_restricted(self):
+        from runtime import configure_cuda
+        torch = self.torch_stub()
+        torch.cuda.device_count.return_value = 2
+        with self.assertRaises(RuntimeError):
+            configure_cuda(torch,{"shared_gpu7":True,"index":7})
+        torch.cuda.set_per_process_memory_fraction.assert_not_called()
 
 
 if __name__ == "__main__":
