@@ -1,22 +1,24 @@
-"""Independent SBA-Net using the verified MiT-B1 five-stage encoder.
+"""SBA-Net decoder accepting the common five-stage encoder adapter.
 
 The original decoder and boundary branch are retained from the supplied
 SSBANet_Vgg16 source. Only encoder construction and feature extraction change.
-The existing BoundaryEnhancementModule requires CUDA and input gradients
-are not requested because its Canny path converts the input to NumPy.
+Training may checkpoint common high-resolution blocks to save activations.
+Input gradients are not requested because the Canny path converts to NumPy.
 """
 import torch
 import torch.nn as nn
 import torch.nn.functional as F
+from activation_checkpoint import checkpoint_call
 from model.modules.model_libs import Edge_Module, _AtrousSpatialPyramidPoolingModule, RCAB, Conv3x3, Classifier, DoubleAttentionModule, BoundaryEnhancementModule, RFB_modified, Dense_Aggregation_input_3
 
 class SBANet(nn.Module):
 
-    def __init__(self, backbone, channel=32):
+    def __init__(self, backbone, channel=32, memory_checkpointing=False):
         super().__init__()
         if channel != 32:
             raise ValueError('The original decoder requires channel=32')
         self.backbone = backbone
+        self.memory_checkpointing = memory_checkpointing
         self.relu = nn.ReLU(inplace=True)
         self.dense_agg_3 = Dense_Aggregation_input_3(channel * 2)
         self.edge_lager = Edge_Module()
@@ -47,11 +49,19 @@ class SBANet(nn.Module):
         self.BEM = BoundaryEnhancementModule(in_chs=3, out_chs=channel)
         self.fc_boundary_out = nn.Conv2d(channel * 3, 1, 1, bias=True)
 
+    def _finish_saliency(self, agg3, x0_rbf, aspp_out):
+        agg3_up = F.interpolate(agg3, x0_rbf.size()[2:], mode='bilinear', align_corners=True)
+        aspp_out_up = F.interpolate(aspp_out, x0_rbf.size()[2:], mode='bilinear', align_corners=True)
+        agg3 = self.agg4_conv(torch.cat((agg3_up, x0_rbf, aspp_out_up), 1))
+        agg4 = self.rcab_agg4(agg3)
+        return self.final_sal_seg(agg4)
+
     def forward(self, x):
         x_size = x.size()
+        checkpointing = self.memory_checkpointing and self.training
         (x0, x1, x2, x3, x4) = self.backbone(x)
-        x0_rbf = self.rfb0(x0)
-        x1_rbf = self.rfb1(x1)
+        x0_rbf = checkpoint_call(self.rfb0, (self.rfb0,), x0, enabled=checkpointing)
+        x1_rbf = checkpoint_call(self.rfb1, (self.rfb1,), x1, enabled=checkpointing)
         x2_rbf = self.rfb2(x2)
         x3_rbf = self.rfb3(x3)
         x4_rbf = self.rfb4(x4)
@@ -59,7 +69,7 @@ class SBANet(nn.Module):
         da1 = self.DA1(x1_rbf)
         da0_ = F.interpolate(da0, x_size[2:], mode='bilinear', align_corners=True)
         da1_ = F.interpolate(da1, x_size[2:], mode='bilinear', align_corners=True)
-        bem_out = self.BEM(x)
+        bem_out = checkpoint_call(self.BEM, (self.BEM,), x, enabled=checkpointing)
         boundary_out = self.fc_boundary_out(torch.cat((da0_, da1_, bem_out), dim=1))
         boundary_out_s = torch.sigmoid(boundary_out)
         da3 = self.dense_agg_3(x2_rbf, x3_rbf, x4_rbf)
@@ -77,9 +87,7 @@ class SBANet(nn.Module):
         aspp_out_up = F.interpolate(aspp_out, x1_rbf.size()[2:], mode='bilinear', align_corners=True)
         agg3 = self.agg3_conv(torch.cat((agg2_up, x1_rbf, aspp_out_up), 1))
         agg3 = self.rcab_agg3(agg3)
-        agg3_up = F.interpolate(agg3, x0_rbf.size()[2:], mode='bilinear', align_corners=True)
-        aspp_out_up = F.interpolate(aspp_out, x0_rbf.size()[2:], mode='bilinear', align_corners=True)
-        agg3 = self.agg4_conv(torch.cat((agg3_up, x0_rbf, aspp_out_up), 1))
-        agg4 = self.rcab_agg4(agg3)
-        sal = self.final_sal_seg(agg4)
+        sal = checkpoint_call(self._finish_saliency,
+                              (self.agg4_conv, self.rcab_agg4, self.final_sal_seg),
+                              agg3, x0_rbf, aspp_out, enabled=checkpointing)
         return (boundary_out, sal)
