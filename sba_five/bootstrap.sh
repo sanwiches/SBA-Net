@@ -17,8 +17,13 @@ if [[ ! -v BASE_PYTHON ]]; then
         fi
     done
 fi
-"$BASE_PYTHON" -m venv --system-site-packages .venv
+"$BASE_PYTHON" -m venv --without-pip --system-site-packages .venv
 PY="$PWD/.venv/bin/python"
+"$PY" -c "import sys; assert sys.prefix != sys.base_prefix, 'Expected the private virtual environment'"
+if ! "$PY" -m pip --version >/dev/null 2>&1; then
+    "$PY" -c "import urllib.request; urllib.request.urlretrieve('https://bootstrap.pypa.io/pip/3.8/get-pip.py', '.venv/get-pip.py')"
+    "$PY" .venv/get-pip.py "pip==24.3.1"
+fi
 "$PY" -m pip install "pip<25.1"
 if ! "$PY" -c "import torch,torchvision; assert torch.__version__=='2.1.2+cu118' and torchvision.__version__=='0.16.2+cu118'"; then
     "$PY" -m pip install torch==2.1.2 torchvision==0.16.2 --index-url https://download.pytorch.org/whl/cu118
