@@ -114,3 +114,33 @@ nohup .venv/bin/python -u launch.py --models smt_tiny pvtv2_b2 transnext_micro p
 ## 更新 GPU 选择
 
 旧等待队列先按 Ctrl+C 退出，再同步 gpu.py 与 launch.py 后重启。GPU 选择的12项模拟回归检查见 check_gpu_policy.py，覆盖其他卡空闲、0利用率但有进程、启动竞争和已绑定UUID复查。外部程序同时启动造成的竞争仍由启动前复查尽量缩小。
+
+
+## GPU 7 共享模式
+
+用户已明确授权共享GPU 7。使用 --share-gpu7 后，仅选择物理GPU 7，允许已有计算进程驻留，启动时要求至少20480 MiB可用显存且利用率不超过5%，两次快照和子进程复查均须通过。普通模式仍采用前述空闲卡标准。
+
+共享模式给PyTorch分配器设置18 GiB上限。CUDA上下文和库的分配另有开销。零更新检查记录真实batch 4前后向的峰值已分配/保留显存，并估计Adam的额外空间。如果峰值保留显存与估计Adam空间之和超过18 GiB，检查会停止并保存check_failed.json。实际服务器检查结果以check.json或check_failed.json为准。
+
+更新时需一起同步 gpu.py、launch.py、runtime.py、check_gpu_policy.py。22项模拟回归检查覆盖了分配器预算及共享模式显式启用、只允许GPU 7、显存与利用率门槛、两次快照和精确UUID绑定。初始状态副本转存CPU以减少检查期间显存占用。
+
+首先单独检查SMT-Tiny。
+
+~~~bash
+.venv/bin/python -u launch.py --models smt_tiny --share-gpu7 --check-only --wait --suite runs/preflight_shared_gpu7_seed10
+~~~
+
+随后对其余三组做相同检查。
+
+~~~bash
+.venv/bin/python -u launch.py --models pvtv2_b2 transnext_micro p2t_base --share-gpu7 --check-only --wait --suite runs/preflight_shared_gpu7_seed10
+~~~
+
+四组检查通过后，共享GPU 7上的正式队列使用同一选项。
+
+~~~bash
+nohup .venv/bin/python -u launch.py --models smt_tiny pvtv2_b2 transnext_micro p2t_base --share-gpu7 --wait --suite runs/suite_shared_gpu7_seed10 > queue_shared_gpu7.log 2>&1 &
+~~~
+
+续训时在同一命令加入 --resume。共享策略、显存上限和代码版本都会纳入续训核对。
+
