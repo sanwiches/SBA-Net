@@ -11,6 +11,7 @@
 | 训练 | Adam，lr=1e-4，weight_decay=5e-4，80 轮 |
 | 学习率 | 沿用原代码，从第20轮结束开始每轮乘0.9 |
 | 数值 | FP32 前向与原训练损失，GradScaler，无 autocast |
+| cuDNN | 共享 GPU 7 时 benchmark=False，空闲独占模式沿用 benchmark=True |
 | 损失 | 原伪边界、部分交叉熵、0.3平滑项、LSC，额外区域权重为0 |
 | 浅层与接口 | 共同 SpatialPath 生成1×及1/2特征，语义骨干输出1/4至1/32，深层融合成1/16 |
 | 权重 | ImageNet-1K，逐个检查全部特征参数和缓冲区，缺失则停止 |
@@ -146,3 +147,17 @@ nohup .venv/bin/python -u launch.py --models smt_tiny pvtv2_b2 transnext_micro p
 
 
 共享模式预算根据服务器实测从18 GiB调整为19 GiB。18 GiB下SMT-Tiny、PVTv2-B2的真实batch4检查已通过，TransNeXt-M在解码器分配122 MiB时达到分配器上限，当时报错的物理GPU仍约有2.35 GiB空余。新19 GiB预算的TransNeXt-M及P2T-B检查等待服务器执行。启动门槛仍为至少20 GiB可用显存与利用率不超过5%。
+
+
+## 共享模式工作区与 Adam 显存检查
+
+服务器19 GiB下P2T-B的前后向峰值为19190.395 MiB，但原先估计的训练峰值为19540.954 MiB，超过19456 MiB预算。因此共享模式现统一关闭cuDNN卷积算法搜索，并在真实batch4检查中模拟Adam状态的占用。四种骨干使用同一设置，卷积算法及耗时可能与历史benchmark=True运行不同。来源见 https://docs.pytorch.org/docs/2.1/notes/randomness.html#cuda-convolution-benchmarking 。
+
+新版零更新检查先做一次前后向定位活动参数，再保留两份Adam状态大小的缓冲区做第二次前后向，之后分配一份参数大小的更新工作区。报告的峰值包含这些缓冲区。optimizer_updates仍为0，检查结束恢复初始模型状态及随机数状态。实际Adam内核的开销和后续训练峰值仍以服务器训练记录为准。
+
+此更新仅需同步runtime.py。共享模式结果应包含cudnn_benchmark=false和memory_probe_includes_adam_sized_buffers=true。先重查P2T-B，再用相同设置重查其他三组，结果保存到新的suite。
+
+~~~bash
+.venv/bin/python -u launch.py --models p2t_base --share-gpu7 --check-only --wait --suite runs/preflight_shared_gpu7_workspace_seed10
+.venv/bin/python -u launch.py --models smt_tiny pvtv2_b2 transnext_micro --share-gpu7 --check-only --wait --suite runs/preflight_shared_gpu7_workspace_seed10
+~~~
