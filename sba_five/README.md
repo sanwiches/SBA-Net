@@ -1,6 +1,6 @@
 # SBA-Net 五骨干替换实验
 
-本目录接入 SMT-Tiny、PVTv2-B2、PKINet-S、TransNeXt-Micro（TransNeXt-M）和 P2T-Base（P2T-B）。默认单卡串行执行。按照 2026-12-13 用户 GPU 快照，唯一允许的卡是物理 GPU 6，PCI 为 00000000:3F:00.0。启动器在每个任务前复查两次计算进程、显存与利用率，再以 UUID 设置 CUDA_VISIBLE_DEVICES，模型看到的逻辑设备为 cuda:0。
+本目录接入 SMT-Tiny、PVTv2-B2、PKINet-S、TransNeXt-Micro（TransNeXt-M）和 P2T-Base（P2T-B）。用户已授权使用物理 GPU 0–7 中任意空闲卡。启动器在每个串行任务前读取计算进程、显存和利用率，两次快照均满足无计算进程、已用显存不超过256 MiB、剩余显存至少22 GiB、利用率为0后，按UUID绑定一张卡。逻辑设备为cuda:0。
 
 ## 实验配方
 
@@ -55,7 +55,7 @@ bash bootstrap.sh smt_tiny pvtv2_b2 transnext_micro p2t_base 2>&1 | tee setup.lo
 .venv/bin/python -u launch.py --models smt_tiny pvtv2_b2 transnext_micro p2t_base --check-only --wait --suite runs/preflight_seed10
 ~~~
 
-再在 GPU 6 后台串行训练这四组，每组训练后自动生成预测并评分。
+再在选中的空闲 GPU 后台串行训练这四组，每组训练后自动生成预测并评分。
 
 ~~~bash
 nohup .venv/bin/python -u launch.py --models smt_tiny pvtv2_b2 transnext_micro p2t_base --wait --suite runs/suite_seed10 > queue_seed10.log 2>&1 &
@@ -63,7 +63,7 @@ echo $!
 tail -f queue_seed10.log
 ~~~
 
-当前任务日志在 runs/suite_seed10/骨干名/train.log。日志名含物理 GPU 6 对应的 UUID。GPU 6 被其他计算任务占用时，--wait 每30秒重查。若去掉 --wait，启动检查发现占用便退出。
+当前任务日志在 runs/suite_seed10/骨干名/train.log。启动记录包含实际物理 GPU 编号及 UUID。默认按0–7顺序选择，每个任务可以使用不同的空闲卡。没有符合条件的卡时，--wait 每30秒重查。若去掉 --wait，检查发现所有候选卡均忙时便退出。可用 --gpus 7 1 指定允许的卡及优先顺序。利用率暂时为0但有计算进程的卡仍被视为占用。子进程再次检查已绑定UUID，检测到占用时退出。
 
 取得 PKINet-S 权重后，使用同一目录和训练设置补跑第五组。
 
@@ -95,7 +95,7 @@ nohup .venv/bin/python -u launch.py --models smt_tiny pvtv2_b2 transnext_micro p
 - last.pth 包括网络、Adam、scheduler、GradScaler、Python/NumPy/PyTorch/CUDA和DataLoader随机状态，每轮原子保存。损坏的中间 .part 文件不参与恢复。
 - 80-ckpt.pth 和 predictions/ 是固定第80轮的模型和600张原尺寸掩膜。原始logit恢复到原尺寸后sigmoid，以uint8截断保存，无TTA或min-max归一化。
 - metrics.json 包括S、wF、Fmax/Favg/F-adaptive、Emax/Eavg/E-adaptive和MAE。test600.csv 用阈值128/255列出逐图TP/FP/FN，包含空前景、小/中/大整图前景占比分组。
-- 每个suite仅一个活动队列。/tmp/sbanet-five-gpu6.lock 由操作系统自动释放，文件存在本身不表示仍占用锁。
+- 本启动器以共享文件锁保证单个活动队列。为与之前已部署版本同步，锁路径保留为 /tmp/sbanet-five-gpu6.lock。锁由操作系统自动释放，文件存在本身不表示仍占用锁。
 - 服务器的CUDA、真实数据和80轮训练须通过以上命令检验。本地集成记录使用Windows CPU / PyTorch 2.8.0，详见 validation。训练服务器按原配方固定为PyTorch 2.1.2+cu118。
 
 ## 源码来源
@@ -109,3 +109,8 @@ nohup .venv/bin/python -u launch.py --models smt_tiny pvtv2_b2 transnext_micro p
 - https://github.com/PKINet/PKINet
 - https://github.com/DaiShiResearch/TransNeXt
 - https://github.com/yuhuan-wu/P2T
+
+
+## 更新 GPU 选择
+
+旧等待队列先按 Ctrl+C 退出，再同步 gpu.py 与 launch.py 后重启。GPU 选择的12项模拟回归检查见 check_gpu_policy.py，覆盖其他卡空闲、0利用率但有进程、启动竞争和已绑定UUID复查。外部程序同时启动造成的竞争仍由启动前复查尽量缩小。
