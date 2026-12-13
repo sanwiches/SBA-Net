@@ -115,7 +115,7 @@ def bootstrap(config, name, device, pretrained=True):
     adapter = FeatureAdapter(name, weights if pretrained else None, seed=config["seed"])
     with torch.random.fork_rng(devices=[]):
         torch.manual_seed(config["seed"])
-        model = SBANet(adapter)
+        model = SBANet(adapter, memory_checkpointing=os.environ.get("SBANET_SHARE_GPU7", "0") == "1")
     model.to(device)
     data = MyDataSet(str(Path(config["dataset_root"])/"train"))
     generator = torch.Generator().manual_seed(config["seed"])
@@ -221,6 +221,7 @@ def main():
     resolved["pretrained"] = model.backbone.load_report
     resolved["cudnn"] = {"benchmark": torch.backends.cudnn.benchmark,
                          "deterministic": torch.backends.cudnn.deterministic}
+    resolved["activation_checkpointing"] = model.memory_checkpointing
     optimizer = torch.optim.Adam(model.parameters(), lr=1e-4, weight_decay=5e-4)
     scheduler = torch.optim.lr_scheduler.ExponentialLR(optimizer, gamma=0.9)
     scaler = torch.cuda.amp.GradScaler()
@@ -249,6 +250,7 @@ def main():
                           "loss": first_loss, "batch_shape": list(batch[0].shape),
                           "adam_memory_probe_loss": float(parts["loss"].detach()),
                           "memory_probe_includes_adam_sized_buffers": True,
+                          "activation_checkpointing": model.memory_checkpointing,
                           "cudnn_benchmark": torch.backends.cudnn.benchmark,
                           "peak_allocated_mib": torch.cuda.max_memory_allocated(0) / 1024**2,
                           "peak_reserved_mib": torch.cuda.max_memory_reserved(0) / 1024**2,
@@ -279,7 +281,7 @@ def main():
         if not args.resume:
             raise FileExistsError("Existing run needs --resume: " + str(out))
         previous = json.loads((out/"resolved.json").read_text())
-        for key in ("config", "inputs", "model", "source_sha256", "torch", "numpy", "pretrained", "packages", "gpu_policy", "cudnn"):
+        for key in ("config", "inputs", "model", "source_sha256", "torch", "numpy", "pretrained", "packages", "gpu_policy", "cudnn", "activation_checkpointing"):
             if previous[key] != resolved[key]:
                 raise ValueError("Resume provenance differs: " + key)
         # This is this script's own locally generated checkpoint and contains NumPy RNG state.
