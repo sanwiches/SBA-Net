@@ -1,0 +1,13 @@
+{
+  "state": "passed",
+  "device": "cpu",
+  "torch": "2.8.0+cu129",
+  "output_max_abs_error": 0.0,
+  "gradient_max_abs_error": 0.0,
+  "batchnorm_buffers_equal": true,
+  "rng_equal": true,
+  "optimizer_updates": 0,
+  "saved_tensor_bytes_baseline": 398995576,
+  "saved_tensor_bytes_checkpointed": 71569744,
+  "saved_tensor_bytes_are_not_cuda_peak_measurements": true
+}
