@@ -57,6 +57,7 @@
     "MiT network constructor takes common feature adapter",
     "core.libs initializer exports logger only",
     "Config stores device name without CUDA query at import",
-    "Smoothness filter tensors follow input device"
+    "Smoothness filter tensors follow input device",
+    "Optional common high-resolution activation checkpointing uses non-reentrant replay and isolates BatchNorm running buffers; state_dict parameter names and forward operations are retained"
   ]
 }
