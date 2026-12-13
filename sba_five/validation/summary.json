@@ -2,7 +2,7 @@
   "cpu_integration": "five synthetic batch2 forward/backward checks, zero optimizer steps",
   "pretrained": "four official ImageNet files: complete feature coverage, PKINet-S file unavailable",
   "hardware": "Windows CPU, PyTorch 2.8.0+cu129. Ubuntu batch4/CUDA checks execute through launch.py.",
-  "gpu_policy": "six mocked regression checks passed",
+  "gpu_policy": "12 mocked checks passed: authorized indices 0-7, idle process/memory/utilization checks, double snapshots and exact worker UUID",
   "shell": "bootstrap.sh passed bash -n",
   "server_training_started": false,
   "scoring": "synthetic test600 and all four area buckets passed"
