@@ -114,50 +114,40 @@ nohup .venv/bin/python -u launch.py --models smt_tiny pvtv2_b2 transnext_micro p
 
 ## 更新 GPU 选择
 
-旧等待队列先按 Ctrl+C 退出，再同步 gpu.py 与 launch.py 后重启。GPU 选择的12项模拟回归检查见 check_gpu_policy.py，覆盖其他卡空闲、0利用率但有进程、启动竞争和已绑定UUID复查。外部程序同时启动造成的竞争仍由启动前复查尽量缩小。
+旧等待队列先按 Ctrl+C 退出，再同步 gpu.py 与 launch.py 后重启。GPU 选择的22项模拟回归检查见 check_gpu_policy.py，覆盖其他卡空闲、0利用率但有进程、启动竞争和已绑定UUID复查。外部程序同时启动造成的竞争仍由启动前复查尽量缩小。
 
 
-## GPU 7 共享模式
+## GPU 7 共享模式与显存检查
 
-用户已明确授权共享GPU 7。使用 --share-gpu7 后，仅选择物理GPU 7，允许已有计算进程驻留，启动时要求至少20480 MiB可用显存且利用率不超过5%，两次快照和子进程复查均须通过。普通模式仍采用前述空闲卡标准。
+用户已明确授权共享GPU 7。--share-gpu7 仅选择物理GPU 7，允许已有计算进程驻留，启动时要求至少20480 MiB可用显存且利用率不超过5%。两次快照和子进程复查均须通过，绑定精确UUID。默认模式仍要求无其他计算进程的空闲卡。
 
-共享模式给PyTorch分配器设置19 GiB上限。CUDA上下文和库的分配另有开销。零更新检查记录真实batch 4前后向的峰值已分配/保留显存，并估计Adam的额外空间。报告同时给出预计训练峰值和是否低于分配器预算。估计使用活跃分配量，考虑缓存复用。实际分配达到19 GiB上限时，由PyTorch抛出显存不足错误并停止该任务，错误尾部会显示在队列终端。实际服务器检查结果保存在check.json。
+共享模式保留19 GiB PyTorch分配器上限，关闭cuDNN benchmark。CUDA上下文和库另有开销。原版P2T-B虽然通过一次前后向，但包含Adam状态大小缓冲区的检查仍然OOM，不能据此前后向检查直接启动80轮训练。
 
-更新时需一起同步 gpu.py、launch.py、runtime.py、check_gpu_policy.py。22项模拟回归检查覆盖了分配器预算及共享模式显式启用、只允许GPU 7、显存与利用率门槛、两次快照和精确UUID绑定。初始状态副本转存CPU以减少检查期间显存占用。
+现在所有共享模式骨干统一对RFB0、RFB1、BEM和最终高分辨率显著图细化路径使用激活重计算。batch=4、352x352、FP32、损失和优化器设置保留。重计算用时间换显存，不增加学习参数，state_dict参数名兼容。采用use_reentrant=False、preserve_rng_state=True，并在重计算时使用BatchNorm统计量的私有副本，避免真实运行统计重复更新。评估和no_grad不进行重计算。实现依据 https://docs.pytorch.org/docs/2.1/checkpoint.html 。
 
-首先单独检查SMT-Tiny。
+本地CPU比较使用真实解码器和合成五阶段骨干，在batch2、64x64、FP32下，对照更新前解码器验证训练/评估输出、梯度、BatchNorm运行统计以及随机数状态。结果见validation/activation_checkpoint_cpu.json。CPU保存张量字节数只用于验证重计算机制，不能当作服务器CUDA峰值或涨点证据。服务器PyTorch 2.1.2兼容性与真实batch4显存检查仍需执行。
 
-~~~bash
-.venv/bin/python -u launch.py --models smt_tiny --share-gpu7 --check-only --wait --suite runs/preflight_shared_gpu7_seed10
-~~~
-
-随后对其余三组做相同检查。
+先验证CPU兼容性和GPU策略。
 
 ~~~bash
-.venv/bin/python -u launch.py --models pvtv2_b2 transnext_micro p2t_base --share-gpu7 --check-only --wait --suite runs/preflight_shared_gpu7_seed10
+.venv/bin/python check_activation_checkpoint.py && .venv/bin/python check_gpu_policy.py
 ~~~
 
-四组检查通过后，共享GPU 7上的正式队列使用同一选项。
+再单独检查P2T-B，成功后用同一策略重查其他三组。
 
 ~~~bash
-nohup .venv/bin/python -u launch.py --models smt_tiny pvtv2_b2 transnext_micro p2t_base --share-gpu7 --wait --suite runs/suite_shared_gpu7_seed10 > queue_shared_gpu7.log 2>&1 &
+.venv/bin/python -u launch.py --models p2t_base --share-gpu7 --check-only --wait --suite runs/preflight_shared_gpu7_checkpoint_seed10
+.venv/bin/python -u launch.py --models smt_tiny pvtv2_b2 transnext_micro --share-gpu7 --check-only --wait --suite runs/preflight_shared_gpu7_checkpoint_seed10
 ~~~
 
-续训时在同一命令加入 --resume。共享策略、显存上限和代码版本都会纳入续训核对。
+零更新检查先前后向定位活动参数，然后保留两份Adam状态大小缓冲区进行第二次前后向，再分配一份参数大小更新工作区。报告峰值包含这些缓冲区，但仍不执行optimizer.step。检查后恢复初始模型和随机状态。CPU上的初始状态副本减少GPU占用。实际Adam内核和后续数据批次的峰值仍以训练运行记录为准。
 
+新报告应包含activation_checkpointing=true、cudnn_benchmark=false、memory_probe_includes_adam_sized_buffers=true。分配器上限仍为19456 MiB，达到上限时报错并停止当前队列。22项策略回归检查覆盖显式共享、只允许GPU7、显存/利用率门槛、二次快照、UUID绑定及分配器预算。
 
-共享模式预算根据服务器实测从18 GiB调整为19 GiB。18 GiB下SMT-Tiny、PVTv2-B2的真实batch4检查已通过，TransNeXt-M在解码器分配122 MiB时达到分配器上限，当时报错的物理GPU仍约有2.35 GiB空余。新19 GiB预算的TransNeXt-M及P2T-B检查等待服务器执行。启动门槛仍为至少20 GiB可用显存与利用率不超过5%。
-
-
-## 共享模式工作区与 Adam 显存检查
-
-服务器19 GiB下P2T-B的前后向峰值为19190.395 MiB，但原先估计的训练峰值为19540.954 MiB，超过19456 MiB预算。因此共享模式现统一关闭cuDNN卷积算法搜索，并在真实batch4检查中模拟Adam状态的占用。四种骨干使用同一设置，卷积算法及耗时可能与历史benchmark=True运行不同。来源见 https://docs.pytorch.org/docs/2.1/notes/randomness.html#cuda-convolution-benchmarking 。
-
-新版零更新检查先做一次前后向定位活动参数，再保留两份Adam状态大小的缓冲区做第二次前后向，之后分配一份参数大小的更新工作区。报告的峰值包含这些缓冲区。optimizer_updates仍为0，检查结束恢复初始模型状态及随机数状态。实际Adam内核的开销和后续训练峰值仍以服务器训练记录为准。
-
-此更新仅需同步runtime.py。共享模式结果应包含cudnn_benchmark=false和memory_probe_includes_adam_sized_buffers=true。先重查P2T-B，再用相同设置重查其他三组，结果保存到新的suite。
+四组使用新策略检查通过后再启动正式队列。
 
 ~~~bash
-.venv/bin/python -u launch.py --models p2t_base --share-gpu7 --check-only --wait --suite runs/preflight_shared_gpu7_workspace_seed10
-.venv/bin/python -u launch.py --models smt_tiny pvtv2_b2 transnext_micro --share-gpu7 --check-only --wait --suite runs/preflight_shared_gpu7_workspace_seed10
+nohup .venv/bin/python -u launch.py --models smt_tiny pvtv2_b2 transnext_micro p2t_base --share-gpu7 --wait --suite runs/suite_shared_gpu7_checkpoint_seed10 > queue_shared_gpu7_checkpoint.log 2>&1 &
 ~~~
+
+续训时用相同suite加--resume。共享策略、重计算策略、显存上限和代码版本均参与核对。PKINet-S官方预训练权重仍待补齐。
