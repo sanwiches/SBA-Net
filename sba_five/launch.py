@@ -21,7 +21,7 @@ def main():
     p.add_argument("--gpus", nargs="+", type=int, choices=DEFAULT_INDICES,
                    help="Allowed physical GPU indices, in preference order (default: 0 through 7)")
     p.add_argument("--share-gpu7", action="store_true",
-                   help="Allow sharing physical GPU 7 with >=20 GiB free and <=5%% utilization; cap PyTorch allocator at 18 GiB")
+                   help="Allow sharing physical GPU 7 with >=20 GiB free and <=5%% utilization; cap PyTorch allocator at 19 GiB")
     p.add_argument("--wait", action="store_true", help="Wait until an allowed GPU becomes idle")
     p.add_argument("--resume", action="store_true")
     args = p.parse_args()
