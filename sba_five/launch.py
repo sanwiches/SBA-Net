@@ -1,4 +1,4 @@
-"""Run the five experiments serially on an idle, user-authorized GPU."""
+"""Run experiments serially with idle GPU selection or explicit GPU 7 sharing."""
 import argparse
 import json
 import os
@@ -18,11 +18,19 @@ def main():
     p.add_argument("--suite", default=str(HERE/"runs/suite_seed10"))
     p.add_argument("--config", default=str(HERE/"experiment.json"))
     p.add_argument("--check-only", action="store_true")
-    p.add_argument("--gpus", nargs="+", type=int, choices=DEFAULT_INDICES, default=list(DEFAULT_INDICES),
+    p.add_argument("--gpus", nargs="+", type=int, choices=DEFAULT_INDICES,
                    help="Allowed physical GPU indices, in preference order (default: 0 through 7)")
+    p.add_argument("--share-gpu7", action="store_true",
+                   help="Allow sharing physical GPU 7 with >=20 GiB free and <=5%% utilization; cap PyTorch allocator at 18 GiB")
     p.add_argument("--wait", action="store_true", help="Wait until an allowed GPU becomes idle")
     p.add_argument("--resume", action="store_true")
     args = p.parse_args()
+    if args.share_gpu7:
+        if args.gpus not in (None, [7]):
+            p.error("--share-gpu7 permits only --gpus 7")
+        args.gpus = [7]
+    elif args.gpus is None:
+        args.gpus = list(DEFAULT_INDICES)
     if len(set(args.gpus)) != len(args.gpus):
         p.error("--gpus must contain unique indices")
     if os.name != "posix":
@@ -53,9 +61,10 @@ def main():
                                env=dict(os.environ, CUDA_VISIBLE_DEVICES="-1"))
                 print("Completed, skipping:", name, flush=True)
                 continue
-            gpu = require_idle(wait=args.wait, allowed_indices=args.gpus)
+            gpu = require_idle(wait=args.wait, allowed_indices=args.gpus, share_gpu7=args.share_gpu7)
             env = dict(os.environ, CUDA_DEVICE_ORDER="PCI_BUS_ID", CUDA_VISIBLE_DEVICES=gpu["uuid"],
                        SBANET_ALLOWED_GPU_IDS=",".join(str(i) for i in args.gpus),
+                       SBANET_SHARE_GPU7="1" if args.share_gpu7 else "0",
                        PYTHONUNBUFFERED="1", OMP_NUM_THREADS="4", MKL_NUM_THREADS="4")
             cmd = [sys.executable, "-u", str(HERE/"runtime.py"), "--model", name,
                    "--output", str(out), "--config", str(Path(args.config).resolve())]
@@ -70,7 +79,11 @@ def main():
                 print("Starting", name, "on physical GPU", gpu["index"], gpu["uuid"], "log", log.name, flush=True)
                 result = subprocess.run(cmd, env=env, stdout=log, stderr=subprocess.STDOUT)
             if result.returncode:
+                print("\n".join(Path(log.name).read_text(errors="replace").splitlines()[-30:]), flush=True)
                 sys.exit("{} failed ({}). Inspect {}".format(name, result.returncode, log.name))
+            if args.check_only:
+                report = json.loads((out/"check.json").read_text())
+                print("CHECK PASSED", name, json.dumps(report["check"]), flush=True)
             if not args.check_only:
                 score_env = dict(os.environ, CUDA_VISIBLE_DEVICES="")
                 subprocess.run([sys.executable, str(HERE/"score.py"), str(out)],
