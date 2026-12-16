@@ -1,0 +1,39 @@
+{
+  "metrics": {
+    "S-measure": 0.8380507872004975,
+    "Weighted-F": 0.6163366795941843,
+    "Fmax": 0.8294709293329615,
+    "Favg": 0.8046008405992519,
+    "F-adaptive": 0.7334092424757696,
+    "Emax": 0.945587748088408,
+    "Eavg": 0.9305441198077493,
+    "E-adaptive": 0.8938996217903002,
+    "MAE": 0.015882032203450375
+  },
+  "area_groups": {
+    "empty": {
+      "count": 18,
+      "mean_iou": 0.0,
+      "low_recall_count": 18,
+      "FP_pixels": 10
+    },
+    "small": {
+      "count": 217,
+      "mean_iou": 0.6918907778275947,
+      "low_recall_count": 5,
+      "FP_pixels": 171511
+    },
+    "medium": {
+      "count": 284,
+      "mean_iou": 0.8029577930457504,
+      "low_recall_count": 8,
+      "FP_pixels": 189142
+    },
+    "large": {
+      "count": 81,
+      "mean_iou": 0.8421218185795274,
+      "low_recall_count": 7,
+      "FP_pixels": 193107
+    }
+  }
+}

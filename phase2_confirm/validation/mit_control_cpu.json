@@ -1,0 +1,43 @@
+{
+  "state": "passed",
+  "device": "cpu",
+  "torch": "2.8.0+cu129",
+  "features": [
+    [
+      1,
+      64,
+      352,
+      352
+    ],
+    [
+      1,
+      128,
+      176,
+      176
+    ],
+    [
+      1,
+      256,
+      88,
+      88
+    ],
+    [
+      1,
+      512,
+      44,
+      44
+    ],
+    [
+      1,
+      512,
+      22,
+      22
+    ]
+  ],
+  "optimizer_updates": 0,
+  "complete_tensor_loading_keys": 176,
+  "synthetic_roundtrip_output_equal": true,
+  "actual_imagenet_loading_verified": false,
+  "actual_pretrained_report": null,
+  "note": "Synthetic roundtrip verifies the loader, not ImageNet pretraining provenance."
+}

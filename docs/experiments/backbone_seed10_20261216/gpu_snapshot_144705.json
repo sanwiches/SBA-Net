@@ -1,0 +1,59 @@
+{
+  "observed_at": "2026-12-16 14:47:05 Asia/Shanghai",
+  "source": "user-pasted nvidia-smi",
+  "idle_cards": [],
+  "selection_policy": "No compute processes; 0% utilization alone does not qualify",
+  "cards": [
+    {
+      "index": 0,
+      "used_mib": 4017,
+      "utilization": 0,
+      "compute_process_count": 1
+    },
+    {
+      "index": 1,
+      "used_mib": 4017,
+      "utilization": 0,
+      "compute_process_count": 1
+    },
+    {
+      "index": 2,
+      "used_mib": 18181,
+      "utilization": 0,
+      "compute_process_count": 3
+    },
+    {
+      "index": 3,
+      "used_mib": 7606,
+      "utilization": 80,
+      "compute_process_count": 2
+    },
+    {
+      "index": 4,
+      "used_mib": 16707,
+      "utilization": 0,
+      "compute_process_count": 3
+    },
+    {
+      "index": 5,
+      "used_mib": 15869,
+      "utilization": 98,
+      "compute_process_count": 1
+    },
+    {
+      "index": 6,
+      "used_mib": 17258,
+      "utilization": 97,
+      "compute_process_count": 2
+    },
+    {
+      "index": 7,
+      "used_mib": 16277,
+      "utilization": 4,
+      "compute_process_count": 3
+    }
+  ],
+  "training_started_by_assistant": false,
+  "mit_weight_file_exists_reported": true,
+  "mit_weight_content_verified_on_server": false
+}
