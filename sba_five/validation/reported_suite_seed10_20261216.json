@@ -1,0 +1,176 @@
+{
+  "recorded_date": "2026-12-16",
+  "evidence": "User-pasted metrics.json and queue log ending with Requested experiment queue completed. SMT metrics were supplied on 2026-12-14. Server records, checkpoints and predictions have not been independently retrieved.",
+  "suite": "runs/suite_shared_gpu7_checkpoint_seed10",
+  "reported_status": "requested_four_model_queue_completed",
+  "physical_gpu": 7,
+  "fifth_model": {
+    "name": "pkinet_s",
+    "state": "not_run_pretrained_weights_unavailable"
+  },
+  "protocol": {
+    "input_size": 352,
+    "batch_size": 4,
+    "epochs": 80,
+    "seed": 10,
+    "activation_checkpointing": true,
+    "cudnn_benchmark": false,
+    "allocator_limit_mib": 19456
+  },
+  "historical_reference": {
+    "note": "Historical MiT-B1 control, not a MiT rerun in this four-backbone suite; cross-run reference only.",
+    "url": "https://github.com/sanwiches/SBA-Net/blob/d35a53bc91e5111f4bb834b1e01c09a1feee74d9/docs/d1/results_20261209/evaluation/R1/comparison.json",
+    "metrics": {
+      "Images": 600,
+      "S-measure": 0.8685193670586874,
+      "Weighted-F": 0.7771469508008662,
+      "Fmax": 0.81823868770141,
+      "Favg": 0.8020543120251376,
+      "F-adaptive": 0.7175995195368934,
+      "Emax": 0.9388501494089699,
+      "Eavg": 0.9287257217152123,
+      "E-adaptive": 0.8843965831071796,
+      "MAE": 0.011347448627689554
+    }
+  },
+  "models": {
+    "smt_tiny": {
+      "metrics": {
+        "S-measure": 0.8380507872004975,
+        "Weighted-F": 0.6163366795941843,
+        "Fmax": 0.8294709293329615,
+        "Favg": 0.8046008405992519,
+        "F-adaptive": 0.7334092424757696,
+        "Emax": 0.945587748088408,
+        "Eavg": 0.9305441198077493,
+        "E-adaptive": 0.8938996217903002,
+        "MAE": 0.015882032203450375
+      },
+      "reported_area_groups": {
+        "empty": {
+          "count": 18,
+          "mean_iou": 0,
+          "low_recall_count": 18,
+          "FP_pixels": 10
+        },
+        "small": {
+          "count": 217,
+          "mean_iou": 0.6918907778275947,
+          "low_recall_count": 5,
+          "FP_pixels": 171511
+        },
+        "medium": {
+          "count": 284,
+          "mean_iou": 0.8029577930457504,
+          "low_recall_count": 8,
+          "FP_pixels": 189142
+        },
+        "large": {
+          "count": 81,
+          "mean_iou": 0.8421218185795274,
+          "low_recall_count": 7,
+          "FP_pixels": 193107
+        }
+      },
+      "area_groups_received": true
+    },
+    "pvtv2_b2": {
+      "metrics": {
+        "S-measure": 0.8414036154423192,
+        "Weighted-F": 0.6428270532497137,
+        "Fmax": 0.8085515311602273,
+        "Favg": 0.7908507972420691,
+        "F-adaptive": 0.7355535542266929,
+        "Emax": 0.9322513700957823,
+        "Eavg": 0.9173264646305805,
+        "E-adaptive": 0.8971948485904913,
+        "MAE": 0.018489446243996007
+      },
+      "reported_area_groups": {
+        "empty": {
+          "count": 18,
+          "mean_iou": 0,
+          "low_recall_count": 18,
+          "FP_pixels": 0
+        },
+        "small": {
+          "count": 217,
+          "mean_iou": 0.6799881776545588,
+          "low_recall_count": 16,
+          "FP_pixels": 135511
+        },
+        "medium": {
+          "count": 284,
+          "mean_iou": 0.75860953179879,
+          "low_recall_count": 17,
+          "FP_pixels": 267758
+        },
+        "large": {
+          "count": 81,
+          "mean_iou": 0.8008827149409463,
+          "low_recall_count": 9,
+          "FP_pixels": 134934
+        }
+      },
+      "area_groups_received": true
+    },
+    "transnext_micro": {
+      "metrics": {
+        "S-measure": 0.8769346605429071,
+        "Weighted-F": 0.7968590623586789,
+        "Fmax": 0.8332716785953946,
+        "Favg": 0.8153306022817759,
+        "F-adaptive": 0.7374881750114808,
+        "Emax": 0.9476994963911096,
+        "Eavg": 0.9385401547328097,
+        "E-adaptive": 0.8973948519803511,
+        "MAE": 0.011237587273305375
+      },
+      "area_groups_received": false
+    },
+    "p2t_base": {
+      "metrics": {
+        "S-measure": 0.8248831994319983,
+        "Weighted-F": 0.5906094330934345,
+        "Fmax": 0.7995731304400675,
+        "Favg": 0.7828891347646253,
+        "F-adaptive": 0.7393730047591551,
+        "Emax": 0.9232927004216441,
+        "Eavg": 0.9085452286820888,
+        "E-adaptive": 0.9040241646596614,
+        "MAE": 0.025792377589239298
+      },
+      "area_groups_received": false
+    }
+  },
+  "area_group_correction_note": "score.py assigns recall=0 and IoU=0 to empty GT via denominator clamping. For the empty group, IoU and recall should be N/A; the low_recall_count of 18 is not a missed-object count. FP_pixels=10 remains meaningful. This grouping issue does not affect the independently computed nine PySODMetrics values.",
+  "limitations": [
+    "Single seed, no confidence interval or repeated training.",
+    "MiT reference is a historical run, not a paired rerun in this suite.",
+    "TransNeXt and P2T per-image and area-group records are pending retrieval.",
+    "Area groups use total foreground fraction in each image, not object instances."
+  ],
+  "delta_transnext_minus_historical_mit": {
+    "S-measure": 0.008415293484219766,
+    "Weighted-F": 0.019712111557812717,
+    "Fmax": 0.015032990893984688,
+    "Favg": 0.013276290256638346,
+    "F-adaptive": 0.019888655474587402,
+    "Emax": 0.008849346982139683,
+    "Eavg": 0.009814433017597435,
+    "E-adaptive": 0.012998268873171459,
+    "MAE": -0.00010986135438417928
+  },
+  "transnext_improved_metric_count": 9,
+  "best_model_by_metric": {
+    "S-measure": "transnext_micro",
+    "Weighted-F": "transnext_micro",
+    "Fmax": "transnext_micro",
+    "Favg": "transnext_micro",
+    "F-adaptive": "p2t_base",
+    "Emax": "transnext_micro",
+    "Eavg": "transnext_micro",
+    "E-adaptive": "p2t_base",
+    "MAE": "transnext_micro"
+  }
+}
